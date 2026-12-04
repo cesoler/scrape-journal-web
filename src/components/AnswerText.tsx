@@ -8,30 +8,49 @@ interface Props {
   validRefs: Set<string>
 }
 
-/** Renderiza a resposta transformando [N1] em link para o card da fonte. */
+/** Renderiza a resposta em parágrafos limpos, transformando [N1] em link para o card da fonte. */
 export function AnswerText({ text, validRefs }: Props) {
-  const parts: ReactNode[] = []
-  const re = /\[(N\d+)\]/g
-  let last = 0
-  let match: RegExpExecArray | null
+  const paragraphs = text
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean)
 
-  while ((match = re.exec(text)) !== null) {
-    if (match.index > last) parts.push(text.slice(last, match.index))
-    const ref = match[1]
-    parts.push(
-      validRefs.has(ref) ? (
-        <a key={match.index} href={`#fonte-${ref}`} className={badgeVariants({ variant: 'citation' })}>
-          {ref}
-        </a>
-      ) : (
-        <Badge key={match.index} variant="invalid" title="Fonte não encontrada">
-          {ref}
-        </Badge>
-      ),
-    )
-    last = re.lastIndex
-  }
-  if (last < text.length) parts.push(text.slice(last))
+  return (
+    <div className="space-y-3">
+      {paragraphs.map((paragraph, pIdx) => {
+        const parts: ReactNode[] = []
+        const re = /\[(N\d+)\]/g
+        let last = 0
+        let match: RegExpExecArray | null
 
-  return <p className="text-[1.05rem] leading-relaxed">{parts}</p>
+        while ((match = re.exec(paragraph)) !== null) {
+          if (match.index > last) parts.push(paragraph.slice(last, match.index))
+          const ref = match[1]
+          parts.push(
+            validRefs.has(ref) ? (
+              <a
+                key={`${pIdx}-${match.index}`}
+                href={`#fonte-${ref}`}
+                className={badgeVariants({ variant: 'citation' })}
+              >
+                {ref}
+              </a>
+            ) : (
+              <Badge key={`${pIdx}-${match.index}`} variant="invalid" title="Fonte não encontrada">
+                {ref}
+              </Badge>
+            ),
+          )
+          last = re.lastIndex
+        }
+        if (last < paragraph.length) parts.push(paragraph.slice(last))
+
+        return (
+          <p key={pIdx} className="text-[1.05rem] leading-relaxed">
+            {parts}
+          </p>
+        )
+      })}
+    </div>
+  )
 }

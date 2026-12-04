@@ -52,12 +52,11 @@ export function AboutSections() {
       </Section>
 
       <Section id="base" title="Base e técnicas">
-        {/* TODO: preencher com dados reais (Pessoas 1 e 2) */}
         <List
           items={[
-            'Notícias coletadas do globo.com: esportes, entretenimento e jornalismo.',
-            'Recuperação: a definir (busca da Unidade 3).',
-            'Geração: a definir (modelo e provedor).',
+            'Acervo de 1.368 notícias (títulos e subtítulos) coletadas do globo.com entre 22/06/2026 e 05/10/2026: jornalismo (472), entretenimento (453) e esporte (443).',
+            'Recuperação (Pessoa 1): TF-IDF Híbrido com similaridade do cosseno combinando palavras/bigramas, lemas da Unidade 3, radicais de caracteres (char_wb) e editorias extraídas da URL, preservando o texto original para o modelo.',
+            'Geração (Pessoa 2): Google Gemini (gemini-3.5-flash-lite) via API com baixa temperatura (0.2), prompt estruturado com citação obrigatória de fontes ([N1]–[N5]) e filtro de relevância mínima.',
           ]}
         />
       </Section>
