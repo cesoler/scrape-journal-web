@@ -5,15 +5,33 @@ Pergunta → busca → notícias → LLM → resposta com fontes.
 
 React 19 + TypeScript + Vite. Estilo com Tailwind CSS v4 + CVA (`class-variance-authority`).
 
-## Executar
+## Executar (Front-end + Back-end integrados)
+
+### 1. Back-end Python (Pessoa 1 — Busca + Pessoa 2 — LLM Gemini)
+
+```bash
+pip install -r backend/requirements.txt
+cp backend/.env.example backend/.env
+# Preencha GEMINI_API_KEY no arquivo backend/.env (nunca faça commit da chave)
+python3 backend/server.py    # http://localhost:3000 (GET /api/health | POST /api/ask)
+```
+
+### 2. Front-end React (Pessoa 3)
 
 ```bash
 npm install
-cp .env.example .env.local   # opcional
+cp .env.example .env.local
+# Em .env.local, defina VITE_USE_MOCK=false para usar o back-end real
 npm run dev                  # http://localhost:5173
 ```
 
 Outros scripts: `npm run build`, `npm run preview`, `npm run lint`.
+
+## Documentação das frentes
+
+- **Pessoa 1 (Base e recuperação):** [`backend/README_PESSOA1.md`](backend/README_PESSOA1.md) e [`backend/recuperador.py`](backend/recuperador.py)
+- **Pessoa 2 (LLM e prompts):** [`backend/README_PESSOA2.md`](backend/README_PESSOA2.md) e [`backend/gerador_rag.py`](backend/gerador_rag.py)
+- **API de integração:** [`backend/server.py`](backend/server.py) (compatível com `src/api/types.ts`)
 
 ## Mock x back real
 
