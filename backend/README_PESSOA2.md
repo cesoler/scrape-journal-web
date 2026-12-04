@@ -25,7 +25,8 @@ O módulo separa explicitamente `system_instruction` (regras do assistente), `<P
   2. Exige citação imediata `[N1]`, `[N2]` por afirmação + validação por regex em `extrair_fontes_citadas()`;
   3. Deixa claro o recorte temporal do acervo (`22/06/2026 a 05/10/2026`) e proíbe conhecimento externo;
   4. Combina limiar prévio de similaridade (`< 0.08`) com instrução de recusa clara para perguntas sem resposta;
-  5. Proteção contra *prompt injection* via delimitadores `<NOTICIAS_CONTEXTO>`.
+  5. Proteção contra *prompt injection* via delimitadores `<NOTICIAS_CONTEXTO>`;
+  6. **Ajuste de estilo pós-teste na interface:** Proíbe Markdown cru (`*`, `**`, listas mecânicas) e orienta síntese fluida em até 2 parágrafos agrupando fontes do mesmo tema (`[N1][N4]`), complementado por `limpar_markdown_resposta()`.
 
 ## 3. Configuração Segura (Sem Chaves no Repositório)
 
