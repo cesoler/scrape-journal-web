@@ -114,6 +114,6 @@ Reexecutamos somente a recuperação com as 22 perguntas e o código integrado, 
 
 Os resultados do híbrido coincidem com os históricos desse conjunto. Os da referência simples mudaram porque a implementação atual não reutiliza o índice enriquecido. A diferença não pode ser atribuída a uma melhoria do híbrido durante a integração. A amostra continua pequena e o gabarito da Pessoa 4 não foi reanotado nesta tarefa.
 
-A geração com as 22 perguntas ainda não foi reexecutada no prompt V4. Para isso, deve-se usar o servidor da versão desejada, executar `python avaliacao/avaliar.py rag URL --output PASTA_VAZIA` e revisar as novas respostas separadamente. O script agora protege os resultados existentes, para não apagar as avaliações preenchidas.
+A geração com as 22 perguntas foi reexecutada em produção com prompt V4 em 07/12/2026. A nova revisão e seus critérios estão em [AVALIACAO_V4_22_PERGUNTAS.md](AVALIACAO_V4_22_PERGUNTAS.md). Para isso, deve-se usar o servidor da versão desejada, executar `python avaliacao/avaliar.py rag URL --output PASTA_VAZIA` e revisar as novas respostas separadamente. O script agora protege os resultados existentes, para não apagar as avaliações preenchidas.
 
 Os problemas de estado de recusa, citações agrupadas e afirmações sobre o acervo inteiro já possuem correções na V4. Foi acrescentado tratamento específico para HTTP 402, sem recomendar que o visitante aguarde alguns segundos por uma restrição de saldo. O roteiro antigo da Pessoa 4 fica preservado por continuidade, mas não integra a entrega atual sem apresentação.

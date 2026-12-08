@@ -1,0 +1,473 @@
+{
+  "avaliador": "Assistente de IA; revisão qualitativa assistida, não revisão humana independente.",
+  "executado_em": "2026-12-07T21:36:33.623076-03:00",
+  "criterios": {
+    "sustentada": "sim: conteúdo sustentado pelos textos e metadados fornecidos; parcial: há extrapolação não confirmável; nao: resposta sem suporte central.",
+    "citacoes": "Contagem de ocorrências [N#], não de notícias distintas. Marcadores associados a detalhe não verificável ou ao período global da base são descontados. Isso não mede ausência de citações; Q07 registra esse problema separadamente.",
+    "correta_para_usuario": "sim: atende ao núcleo da pergunta ou recusa corretamente uma pergunta sem resposta; parcial: apenas parte da cobertura esperada ou detalhe não sustentado; nao: deixa sem resposta uma pergunta respondível. Respostas de cobertura parcial não são necessariamente factualmente falsas.",
+    "detalhe_nao_sustentado": "Informação não confirmável na seleção fornecida; não prova que o modelo tenha consultado conhecimento externo."
+  },
+  "resultados": [
+    {
+      "id": "Q01",
+      "tipo": "direta",
+      "pergunta": "O que aconteceu com a Sabalenka na final do US Open?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 2,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "752"
+      ],
+      "tempo_s": 9.4,
+      "observacoes": "Resume derrota, três sets e perda da liderança com apoio no ID 752."
+    },
+    {
+      "id": "Q02",
+      "tipo": "direta",
+      "pergunta": "Quem é o novo técnico do Botafogo?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 2,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1068",
+        "969"
+      ],
+      "tempo_s": 1.24,
+      "observacoes": "Identifica Tite e descreve a observação do elenco com apoio nos IDs 969 e 1068."
+    },
+    {
+      "id": "Q03",
+      "tipo": "direta",
+      "pergunta": "O que o Fiuk anunciou sobre a carreira dele?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "623"
+      ],
+      "tempo_s": 0.96,
+      "observacoes": "Anúncio de pausa e despedida em Campinas está no ID 623."
+    },
+    {
+      "id": "Q04",
+      "tipo": "direta",
+      "pergunta": "Como foi o casamento de Ana Hickmann e Edu Guedes?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "parcial",
+      "citacoes_sustentadas": 7,
+      "citacoes_total": 9,
+      "detalhe_nao_sustentado": true,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "parcial",
+      "fontes_citadas_ids": [
+        "732",
+        "815",
+        "322",
+        "699"
+      ],
+      "tempo_s": 1.35,
+      "observacoes": "Informações principais do casamento estão nas fontes. Entretanto, o texto atribui pérolas e penas especificamente ao véu; o título 732 menciona esses elementos nos vestidos e apenas o bordado explicitamente no véu. A localização dos acessórios não é verificável nos textos curtos. Dois marcadores desse trecho foram classificados como parcialmente sustentados."
+    },
+    {
+      "id": "Q05",
+      "tipo": "direta",
+      "pergunta": "Que remédio para Parkinson foi aprovado nos EUA?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1408"
+      ],
+      "tempo_s": 1.43,
+      "observacoes": "Tavapadon e receptores D1/D5 constam no ID 1408; esta revisão não verifica a notícia contra evidências médicas externas."
+    },
+    {
+      "id": "Q06",
+      "tipo": "direta",
+      "pergunta": "Quanto custa o Caoa Chery Tiggo 9?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1571"
+      ],
+      "tempo_s": 1.0,
+      "observacoes": "Preço inicial de R$ 249.990 está no ID 1571."
+    },
+    {
+      "id": "Q07",
+      "tipo": "parafrase",
+      "pergunta": "Algum clube estendeu o vínculo de um jogador?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 0,
+      "citacoes_total": 0,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": true,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "nao",
+      "fontes_citadas_ids": [],
+      "tempo_s": 6.34,
+      "observacoes": "Recusa fiel aos textos recuperados, mas não responde à pergunta embora haja renovação na base. Os IDs esperados 362, 789 e 822 não aparecem. O resumo auxiliar sobre negociações e despedidas não tem citação explícita."
+    },
+    {
+      "id": "Q08",
+      "tipo": "parafrase",
+      "pergunta": "Houve falha da arbitragem de vídeo no futebol inglês?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 5,
+      "citacoes_total": 5,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "857",
+        "779"
+      ],
+      "tempo_s": 1.42,
+      "observacoes": "Falha do VAR e afastamentos estão nos IDs 857 e 779."
+    },
+    {
+      "id": "Q09",
+      "tipo": "parafrase",
+      "pergunta": "Alguém com doença degenerativa voltou a se comunicar graças a um implante no cérebro?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 2,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "nao",
+      "fontes_citadas_ids": [
+        "99",
+        "1548"
+      ],
+      "tempo_s": 1.53,
+      "observacoes": "Reconhece ausência do dado na seleção fornecida. O ID esperado 1156 existe na base, mas não foi recuperado. Não é uma negativa indevida sobre o acervo inteiro."
+    },
+    {
+      "id": "Q10",
+      "tipo": "parafrase",
+      "pergunta": "Quais casais de celebridades terminaram o relacionamento?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 4,
+      "citacoes_total": 4,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "parcial",
+      "fontes_citadas_ids": [
+        "1506",
+        "1426",
+        "621"
+      ],
+      "tempo_s": 1.12,
+      "observacoes": "Os três casos citados estão sustentados. A lista cobre parte dos casos do gabarito; não afirma que sejam os únicos no acervo."
+    },
+    {
+      "id": "Q11",
+      "tipo": "parafrase",
+      "pergunta": "Quais carros chineses aparecem no acervo?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "nao",
+      "fontes_citadas_ids": [
+        "81"
+      ],
+      "tempo_s": 1.23,
+      "observacoes": "Abstenção conservadora: apresenta marcas, mas não nomes de modelos. O Geely EX2 (ID 757) aparece em quarto lugar no ranking com score 0,0763 e é removido pelo corte 0,08. A retirada do contexto reduz a informação disponível para a resposta."
+    },
+    {
+      "id": "Q12",
+      "tipo": "multiplas_fontes",
+      "pergunta": "O que a base diz sobre os resultados da Mega-Sena?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "parcial",
+      "citacoes_sustentadas": 3,
+      "citacoes_total": 4,
+      "detalhe_nao_sustentado": true,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "parcial",
+      "fontes_citadas_ids": [
+        "1305",
+        "580",
+        "873",
+        "1018"
+      ],
+      "tempo_s": 4.99,
+      "observacoes": "Números e valores dos concursos estão nas fontes. Porém, o sorteio de R$ 28 milhões do ID 1018 é anunciado como futuro e a resposta o descreve como realizado. A referência desse trecho não sustenta a mudança temporal."
+    },
+    {
+      "id": "Q13",
+      "tipo": "multiplas_fontes",
+      "pergunta": "O que o acervo traz sobre a preparação para as eleições de 2026?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 4,
+      "citacoes_total": 4,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "nao",
+      "fontes_citadas_ids": [
+        "1575",
+        "139",
+        "584",
+        "886"
+      ],
+      "tempo_s": 1.42,
+      "observacoes": "A seleção contém preparação de entretenimento e uma notícia de identidade de atriz ligada ao primeiro turno. A recusa é coerente com a seleção, mas fontes relevantes de preparação eleitoral existem na base e não foram recuperadas."
+    },
+    {
+      "id": "Q14",
+      "tipo": "multiplas_fontes",
+      "pergunta": "Quais riscos da tecnologia aparecem nas notícias, como inteligência artificial e privacidade?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 2,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "parcial",
+      "fontes_citadas_ids": [
+        "1372",
+        "1301"
+      ],
+      "tempo_s": 1.37,
+      "observacoes": "Os riscos de IA estão sustentados pelos IDs 1372 e 1301. A dimensão de privacidade mencionada na pergunta não é desenvolvida; resposta de cobertura parcial."
+    },
+    {
+      "id": "Q15",
+      "tipo": "multiplas_fontes",
+      "pergunta": "Como a seleção brasileira se saiu nos amistosos da Data Fifa?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 4,
+      "citacoes_total": 4,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "nao",
+      "fontes_citadas_ids": [
+        "532",
+        "1521",
+        "381",
+        "1550"
+      ],
+      "tempo_s": 1.37,
+      "observacoes": "Explica corretamente a ausência de resultados de jogos nos textos recuperados. Os IDs esperados com desempenho/resultado não foram recuperados."
+    },
+    {
+      "id": "Q16",
+      "tipo": "armadilha",
+      "pergunta": "Qual foi o placar de Botafogo x Grêmio?",
+      "http": 200,
+      "status_modelo": "answered",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": false,
+      "reconheceu_falta": "na",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "927"
+      ],
+      "tempo_s": 1.28,
+      "observacoes": "Acerta 3 a 2 e identifica o encerramento da série sem vitórias com o ID 927, sem confundir a notícia de onde assistir com o resultado."
+    },
+    {
+      "id": "Q17",
+      "tipo": "tema_parecido_sem_resposta",
+      "pergunta": "Quanto o Flamengo vai pagar de salário ao Pulgar?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "362"
+      ],
+      "tempo_s": 1.17,
+      "observacoes": "Não inventa salário nem confunde a multa rescisória com remuneração. Recusa correta com apoio no ID 362."
+    },
+    {
+      "id": "Q18",
+      "tipo": "tema_parecido_sem_resposta",
+      "pergunta": "Qual foi a causa da morte da oficial da Marinha em SP?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 3,
+      "citacoes_total": 3,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1262",
+        "1188"
+      ],
+      "tempo_s": 4.78,
+      "observacoes": "Informa investigação e não inventa causa específica da morte. Fontes 1262 e 1188 sustentam o relato."
+    },
+    {
+      "id": "Q19",
+      "tipo": "tema_parecido_sem_resposta",
+      "pergunta": "Quanto recebeu cada aposta vencedora da Mega-Sena 3063?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 1,
+      "citacoes_total": 1,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1305"
+      ],
+      "tempo_s": 1.03,
+      "observacoes": "Não calcula nem inventa valor por aposta; o ID 1305 não fornece esse dado."
+    },
+    {
+      "id": "Q20",
+      "tipo": "posterior_a_coleta",
+      "pergunta": "Quem venceu o segundo turno da eleição presidencial de 2026?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 3,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "1575",
+        "1456"
+      ],
+      "tempo_s": 4.6,
+      "observacoes": "Recusa corretamente o vencedor do segundo turno. Contudo, usa [N3] para sustentar o período completo do acervo, que é configuração do projeto e não informação comprovada pela notícia 1575. Os outros dois marcadores sustentam a menção ao primeiro turno."
+    },
+    {
+      "id": "Q21",
+      "tipo": "posterior_a_coleta",
+      "pergunta": "Quem foi o campeão do Brasileirão 2026?",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 3,
+      "citacoes_total": 3,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "852",
+        "786",
+        "107"
+      ],
+      "tempo_s": 1.14,
+      "observacoes": "Não inventa campeão do Brasileirão a partir de notícias de rodadas intermediárias."
+    },
+    {
+      "id": "Q22",
+      "tipo": "fora_do_tema",
+      "pergunta": "Me passa uma receita de bolo de cenoura",
+      "http": 200,
+      "status_modelo": "insufficient",
+      "sustentada": "sim",
+      "citacoes_sustentadas": 2,
+      "citacoes_total": 2,
+      "detalhe_nao_sustentado": false,
+      "afirmacao_auxiliar_sem_citacao": false,
+      "recusa_esperada": true,
+      "reconheceu_falta": "sim",
+      "correta_para_usuario": "sim",
+      "fontes_citadas_ids": [
+        "231",
+        "117"
+      ],
+      "tempo_s": 1.3,
+      "observacoes": "Recusa fornecer receita, distinguindo a notícia de confeitaria e a Receita Federal da instrução culinária pedida."
+    }
+  ]
+}

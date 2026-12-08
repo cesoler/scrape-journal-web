@@ -5,7 +5,7 @@ Aplicação da modalidade B da Mostra Virtual de PLN. A pessoa pergunta sobre um
 - Aplicação: https://scrape-journal-web.vercel.app
 - Repositório oficial: https://github.com/cesoler/scrape-journal-web
 - Coleta e etapas anteriores: https://github.com/cesoler/scrape-journal
-- Material de inscrição: [entrega/inscricao.txt](entrega/inscricao.txt) e [documento Word](entrega/Entrega_Mostra_Virtual_PLN.docx)
+- Material de inscrição: [entrega/inscricao.txt](entrega/inscricao.txt) e [Word atualizado com 22 perguntas](entrega/Entrega_Mostra_Virtual_PLN_Atualizada_V4_22_Perguntas.docx). O [Word anterior](entrega/Entrega_Mostra_Virtual_PLN.docx) foi preservado.
 - Avaliação: [docs/AVALIACAO.md](docs/AVALIACAO.md), com dados e execuções em `evaluation/`.
 
 ## Equipe
@@ -50,7 +50,7 @@ Na rodada final de geração (V4), as 20 consultas públicas retornaram resposta
 
 A pasta [`avaliacao/`](avaliacao/RELATORIO_AVALIACAO.md) contém o trabalho de Pedro Scarelli: 22 perguntas com gabarito, resultados de busca e geração e revisão descrita pelo responsável. Os arquivos originais foram preservados. Essa execução utilizou o prompt V2 e a implementação de recuperação então disponível; seus números não devem ser atribuídos à versão V4 nem comparados diretamente com o conjunto de 20 perguntas em `evaluation/`.
 
-O reteste de recuperação feito em 07/12/2026 com esse conjunto e o código atual está em [`avaliacao/execucoes/integracao-2026-12-07/`](avaliacao/execucoes/integracao-2026-12-07/resumo_busca.csv). A referência simples obteve P@5 de 0,263 e Hit@5 de 0,625; o híbrido, 0,389 e 0,750. A geração das 22 perguntas ainda não foi reexecutada na V4. A análise detalha por que esses números diferem dos históricos e não podem ser misturados aos do conjunto de 20 perguntas.
+O reteste de recuperação feito em 07/12/2026 com esse conjunto e o código atual está em [`avaliacao/execucoes/integracao-2026-12-07/`](avaliacao/execucoes/integracao-2026-12-07/resumo_busca.csv). A referência simples obteve P@5 de 0,263 e Hit@5 de 0,625; o híbrido, 0,389 e 0,750. A geração das 22 perguntas foi reexecutada no site público com V4 em 07/12/2026; veja [a nova revisão](docs/AVALIACAO_V4_22_PERGUNTAS.md). A análise detalha por que esses números diferem dos históricos e não podem ser misturados aos do conjunto de 20 perguntas.
 
 Na integração atual, foram mantidas as correções que tratam recusas com citações como `insufficient`, normalizam citações agrupadas e limitam afirmações de ausência aos textos recuperados. A referência `tfidf_simples` atual usa lemas sem o índice enriquecido; isso também exige identificar a versão ao comparar resultados antigos.
 
@@ -62,6 +62,12 @@ python avaliacao/avaliar.py rag http://localhost:3000
 ```
 
 As novas execuções são gravadas em subpastas de `avaliacao/execucoes/`; `--output` permite escolher uma pasta vazia. A pasta também contém um roteiro antigo, que não integra a entrega atual da modalidade B, conforme orientação da equipe de que não haverá apresentação.
+
+## Nova geração V4 com as 22 perguntas
+
+A execução pública retornou 22/22 consultas com HTTP 200: 11 respostas e 11 indicações de insuficiência. As seis perguntas negativas foram reconhecidas; cinco perguntas respondíveis ficaram sem resposta. A revisão assistida marcou 20 saídas como sustentadas e duas como parciais, com 52/56 ocorrências de citação plenamente sustentadas. Atendimento ao pedido foi classificado em 13 sim, quatro parciais e cinco não. Isso não equivale a revisão humana independente nem comprova melhoria global sobre V2.
+
+Os dados e critérios estão em [`docs/AVALIACAO_V4_22_PERGUNTAS.md`](docs/AVALIACAO_V4_22_PERGUNTAS.md) e `avaliacao/execucoes/geracao-v4-22-2026-12-07/`. A latência média do cliente foi 2,340 s, incluindo rede e possível inicialização; o Google informou 36.119 tokens. Custo monetário não foi informado.
 
 ## Quadro de tecnologias
 
@@ -205,7 +211,7 @@ O projeto usa Google Gemini para síntese com fontes. Houve assistência de IA n
 
 - Enviar os commits locais ao repositório oficial para disponibilizar código, documentação e resultados à equipe.
 - Publicar a versão integrada na Vercel para incluir o novo tratamento de restrição de saldo HTTP 402; esta integração local não executa uma nova publicação.
-- Conferir os julgamentos assistidos com a equipe. Se a geração for reavaliada com as 22 perguntas, salvar a nova rodada separadamente e não substituir as métricas históricas por números sem nova revisão.
+- Conferir com a equipe os julgamentos assistidos, inclusive os da nova rodada V4 de 22 perguntas. As saídas brutas e a revisão foram salvas separadamente, sem alterar os registros históricos.
 - Conferir e realizar a submissão na plataforma da disciplina com o link público e a miniatura. O documento Word local já contém o link do repositório preenchido pela equipe.
 
 O quadro de abordagens da Unidade 4 e as conclusões agora também constam neste README. Não é necessário criar pôster, slides ou roteiro para a entrega atual da modalidade B sem apresentação.

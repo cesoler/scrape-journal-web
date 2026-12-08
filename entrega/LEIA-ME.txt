@@ -22,4 +22,5 @@ O Word local já contém o link do repositório preenchido pela equipe.
 A integração está salva em commits locais. Esta atualização não fez push ao GitHub
 nem uma nova publicação na Vercel. O envio dos commits e a publicação do ajuste
 HTTP 402 permanecem como próximos passos; a aplicação pública existente continua
-com o prompt V4. A geração das 22 perguntas ainda não foi reexecutada nessa versão.
+com o prompt V4. A geração das 22 perguntas foi reexecutada na versão V4; dados e revisão assistida ficam em avaliacao/execucoes/geracao-v4-22-2026-12-07/.
+O documento atualizado é Entrega_Mostra_Virtual_PLN_Atualizada_V4_22_Perguntas.docx. O documento anterior foi preservado.

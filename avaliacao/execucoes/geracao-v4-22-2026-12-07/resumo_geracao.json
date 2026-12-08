@@ -1,0 +1,39 @@
+{
+  "n_perguntas": 22,
+  "n_respondiveis": 16,
+  "n_sem_resposta_esperada": 6,
+  "estados": {
+    "answered": 11,
+    "insufficient": 11
+  },
+  "http_200": 22,
+  "fidelidade": {
+    "sim": 20,
+    "parcial": 2
+  },
+  "citacoes_sustentadas": 52,
+  "citacoes_total": 56,
+  "referencias_existentes": 56,
+  "recusas_corretas_negativas": 6,
+  "abstencoes_em_respondiveis": [
+    "Q07",
+    "Q09",
+    "Q11",
+    "Q13",
+    "Q15"
+  ],
+  "correta_para_usuario": {
+    "sim": 13,
+    "parcial": 4,
+    "nao": 5
+  },
+  "latencia_media_cliente_s": 2.34,
+  "latencia_mediana_cliente_s": 1.36,
+  "latencia_media_servidor_s": 1.701,
+  "tokens_totais": 36119,
+  "consultas_com_uso": 22,
+  "custo_monetario": null,
+  "prompt": "v4",
+  "modelo": "gemini-3.5-flash-lite",
+  "nota": "Revisão assistida por IA. As perguntas e resultados históricos da Pessoa 4 foram preservados. As métricas da revisão histórica V2 e desta revisão V4 têm avaliadores e critérios diferentes; não são evidência causal de melhoria."
+}
