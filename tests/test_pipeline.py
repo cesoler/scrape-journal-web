@@ -80,6 +80,14 @@ class PipelineTests(unittest.TestCase):
                 self.assertEqual(status,503);self.assertEqual(len(body['sources']),1)
                 self.assertNotIn('SECRET',json.dumps(body))
 
+    def test_billing_restriction_does_not_promise_temporary_retry(self):
+        with patch.object(rag, '_chamar_gemini_api', side_effect=SimpleApiError('SECRET', 402)):
+            result = rag.gerar_resposta_rag('Contrato?', NEWS, api_key='test')
+        self.assertEqual(result['status'], 'erro_api')
+        self.assertIn('saldo', result['resposta'])
+        self.assertNotIn('alguns segundos', result['resposta'])
+        self.assertEqual(len(result['noticias_recuperadas']), 1)
+
     def test_missing_key_keeps_sources(self):
         with patch.dict('os.environ',{'GEMINI_API_KEY':''}):
             result=rag.gerar_resposta_rag('Contrato?',NEWS)

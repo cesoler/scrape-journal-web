@@ -3,7 +3,7 @@
 export const project = {
   name: 'Scrape Journal',
   tagline: 'Assistente de consulta ao acervo de notícias com RAG',
-  repoUrl: 'https://github.com/ORG/REPO', // TODO: link do repositório
+  repoUrl: 'https://github.com/cesoler/scrape-journal-web',
   members: [
     { name: 'Maria Eduarda Nascimento', role: 'Base e recuperação das notícias' },
     { name: 'Helena Maria da Luz', role: 'Integração com o LLM e prompts' },

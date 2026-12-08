@@ -99,3 +99,21 @@ npm run test:ui
 ```
 
 Conserve pastas separadas para novas execuções. O script registra hashes dos dados e perguntas, configurações, versão do Python e horário com fuso de São Paulo. Resultados exploratórios não devem ser apresentados como experimento cego ou garantia de desempenho.
+
+
+## Integração com a avaliação da Pessoa 4 em 7 de dezembro de 2026
+
+O repositório recebeu a pasta `avaliacao/`, com 22 perguntas e uma execução histórica do prompt V2. As perguntas, respostas e tabelas originais foram preservadas byte a byte. O responsável registra revisão manual nessa execução; isso não transforma a revisão assistida de `evaluation/` em revisão humana nem corresponde a uma avaliação da V4.
+
+Reexecutamos somente a recuperação com as 22 perguntas e o código integrado, sem chamadas ao Gemini. As novas saídas estão em `avaliacao/execucoes/integracao-2026-12-07/`, com hashes da base, gabarito e código. Nesse conjunto, P@5 considera relevância temática em 19 perguntas; Hit@5 e MRR usam as 16 com resposta esperada. Esses critérios diferem da precisão estrita no pool do conjunto de 20 perguntas, de modo que os percentuais não são intercambiáveis.
+
+| Método atual no conjunto de 22 perguntas | P@5 | Hit@5 | MRR |
+| --- | ---: | ---: | ---: |
+| Referência simples com lemas sem enriquecimento | 0,263 | 0,625 | 0,479 |
+| TF-IDF híbrido | 0,389 | 0,750 | 0,635 |
+
+Os resultados do híbrido coincidem com os históricos desse conjunto. Os da referência simples mudaram porque a implementação atual não reutiliza o índice enriquecido. A diferença não pode ser atribuída a uma melhoria do híbrido durante a integração. A amostra continua pequena e o gabarito da Pessoa 4 não foi reanotado nesta tarefa.
+
+A geração com as 22 perguntas ainda não foi reexecutada no prompt V4. Para isso, deve-se usar o servidor da versão desejada, executar `python avaliacao/avaliar.py rag URL --output PASTA_VAZIA` e revisar as novas respostas separadamente. O script agora protege os resultados existentes, para não apagar as avaliações preenchidas.
+
+Os problemas de estado de recusa, citações agrupadas e afirmações sobre o acervo inteiro já possuem correções na V4. Foi acrescentado tratamento específico para HTTP 402, sem recomendar que o visitante aguarde alguns segundos por uma restrição de saldo. O roteiro antigo da Pessoa 4 fica preservado por continuidade, mas não integra a entrega atual sem apresentação.

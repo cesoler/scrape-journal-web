@@ -1,0 +1,17 @@
+tipo,metodo,n_perguntas,P@5_medio,Hit@5,MRR,score_top1_medio
+TODAS,tfidf_hibrido,22,0.389,0.750,0.635,0.216
+TODAS,tfidf_simples,22,0.263,0.625,0.479,0.278
+armadilha,tfidf_hibrido,1,0.800,1.000,0.333,0.268
+armadilha,tfidf_simples,1,0.600,1.000,0.333,0.327
+direta,tfidf_hibrido,6,0.333,1.000,1.000,0.270
+direta,tfidf_simples,6,0.333,1.000,0.917,0.383
+fora_do_tema,tfidf_hibrido,1,,,,0.132
+fora_do_tema,tfidf_simples,1,,,,0.242
+multiplas_fontes,tfidf_hibrido,4,0.600,0.500,0.375,0.214
+multiplas_fontes,tfidf_simples,4,0.300,0.250,0.125,0.249
+parafrase,tfidf_hibrido,5,0.280,0.600,0.467,0.186
+parafrase,tfidf_simples,5,0.120,0.400,0.267,0.183
+posterior_a_coleta,tfidf_hibrido,2,,,,0.148
+posterior_a_coleta,tfidf_simples,2,,,,0.245
+tema_parecido_sem_resposta,tfidf_hibrido,3,0.267,,,0.220
+tema_parecido_sem_resposta,tfidf_simples,3,0.200,,,0.283

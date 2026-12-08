@@ -23,7 +23,7 @@ import gerador_rag
 def salvar_csv(path, rows):
     if rows:
         with path.open('w', encoding='utf-8', newline='') as f:
-            writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+            writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
 

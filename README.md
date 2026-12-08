@@ -5,7 +5,7 @@ Aplicação da modalidade B da Mostra Virtual de PLN. A pessoa pergunta sobre um
 - Aplicação: https://scrape-journal-web.vercel.app
 - Repositório oficial: https://github.com/cesoler/scrape-journal-web
 - Coleta e etapas anteriores: https://github.com/cesoler/scrape-journal
-- Material de inscrição: [entrega/inscricao.txt](entrega/inscricao.txt)
+- Material de inscrição: [entrega/inscricao.txt](entrega/inscricao.txt) e [documento Word](entrega/Entrega_Mostra_Virtual_PLN.docx)
 - Avaliação: [docs/AVALIACAO.md](docs/AVALIACAO.md), com dados e execuções em `evaluation/`.
 
 ## Equipe
@@ -46,6 +46,23 @@ As perguntas e os julgamentos foram elaborados/revisados por assistente a partir
 
 Na rodada final de geração (V4), as 20 consultas públicas retornaram resposta da API: 14 com resposta e seis com informação insuficiente. As quatro perguntas negativas foram reconhecidas; duas perguntas respondíveis ficaram sem resposta porque a busca não encontrou a fonte esperada. A revisão qualitativa assistida aprovou fidelidade estrita em 18/20 respostas e detectou acréscimo de prenome não fornecido nos textos em duas respostas. Esse problema continua registrado como limitação, sem declarar fidelidade perfeita. A latência média observada nessa rodada foi de 1,194 s, sem incluir as pausas entre consultas. A comparação com V3 e seus denominadores está no relatório.
 
+## Avaliação da Pessoa 4 incorporada do repositório
+
+A pasta [`avaliacao/`](avaliacao/RELATORIO_AVALIACAO.md) contém o trabalho de Pedro Scarelli: 22 perguntas com gabarito, resultados de busca e geração e revisão descrita pelo responsável. Os arquivos originais foram preservados. Essa execução utilizou o prompt V2 e a implementação de recuperação então disponível; seus números não devem ser atribuídos à versão V4 nem comparados diretamente com o conjunto de 20 perguntas em `evaluation/`.
+
+O reteste de recuperação feito em 07/12/2026 com esse conjunto e o código atual está em [`avaliacao/execucoes/integracao-2026-12-07/`](avaliacao/execucoes/integracao-2026-12-07/resumo_busca.csv). A referência simples obteve P@5 de 0,263 e Hit@5 de 0,625; o híbrido, 0,389 e 0,750. A geração das 22 perguntas ainda não foi reexecutada na V4. A análise detalha por que esses números diferem dos históricos e não podem ser misturados aos do conjunto de 20 perguntas.
+
+Na integração atual, foram mantidas as correções que tratam recusas com citações como `insufficient`, normalizam citações agrupadas e limitam afirmações de ausência aos textos recuperados. A referência `tfidf_simples` atual usa lemas sem o índice enriquecido; isso também exige identificar a versão ao comparar resultados antigos.
+
+Para repetir a avaliação de 22 perguntas sem apagar as respostas e os julgamentos históricos:
+
+```bash
+python avaliacao/avaliar.py busca
+python avaliacao/avaliar.py rag http://localhost:3000
+```
+
+As novas execuções são gravadas em subpastas de `avaliacao/execucoes/`; `--output` permite escolher uma pasta vazia. A pasta também contém um roteiro antigo, que não integra a entrega atual da modalidade B, conforme orientação da equipe de que não haverá apresentação.
+
 ## Quadro de tecnologias
 
 | Camada | Tecnologia | Uso |
@@ -57,6 +74,24 @@ Na rodada final de geração (V4), as 20 consultas públicas retornaram resposta
 | Interface | React, TypeScript, Vite, Tailwind CSS | Pergunta, resposta, fontes e estados de erro |
 | Verificação | unittest, Oxlint, Playwright, axe-core | Contratos, compilação, navegador e acessibilidade automática |
 | Hospedagem | Vercel | Interface estática e funções Python |
+
+### Abordagens do quadro exigido na Unidade 4
+
+| Tecnologia ou abordagem | Utilizada | Aplicação ou justificativa |
+| --- | --- | --- |
+| LLMs e modelos de linguagem | Sim | Gemini sintetiza os textos recuperados e indica fontes. |
+| Prompt engineering e saídas estruturadas | Sim | Prompts V1 a V4 e saída JSON com estado, resposta e referências validadas. |
+| RAG e recuperação de informações | Sim | Busca no acervo e envio dos textos originais como contexto. |
+| Agentes e integração com ferramentas | Não | O fluxo é fixo; o modelo não escolhe ações nem executa ferramentas. |
+| Modelos locais ou quantizados | Não | A geração usa uma API; não houve execução ou avaliação local de modelos. |
+| Processamento multimodal | Não | O processamento usa texto; a miniatura não é entrada do modelo. |
+| Outras técnicas avançadas de PLN | Não | Não foram adicionadas abordagens avançadas além das anteriores. |
+
+## Conclusões e próximos passos
+
+O objetivo de consultar o acervo por perguntas, sintetizar respostas e permitir conferir fontes foi alcançado em uma aplicação pública. A busca híbrida foi mantida por sua cobertura no conjunto exploratório de 20 perguntas; a avaliação de 22 perguntas da Pessoa 4 acrescenta evidências com outros temas e deve ser interpretada com sua versão original. O LLM acrescenta a síntese, mas não explica o ganho de recuperação.
+
+Continuam as limitações de textos curtos, paráfrases, amostras pequenas, dependência da API e detalhes gerados sem apoio no contexto. Os próximos passos são revisar os julgamentos com a equipe, usar novas perguntas para avaliação independente, estudar recuperação semântica e melhorar a detecção de afirmações sem suporte. Os testes não permitem prometer fidelidade perfeita.
 
 ## Executar localmente
 
@@ -143,7 +178,7 @@ python evaluation/avaliar.py --output evaluation/resultados
 Para geração real sem copiar a chave da Vercel para sua máquina:
 
 ```bash
-python evaluation/avaliar.py --llm --endpoint https://scrape-journal-web.vercel.app --output evaluation/execucao-publica
+python evaluation/avaliar.py --llm --endpoint https://scrape-journal-web.vercel.app --output evaluation/nova-execucao
 ```
 
 Essa opção avalia a recuperação dos dois métodos localmente e a geração do método híbrido no servidor público. Com `--llm` sem `--endpoint`, usa a chave local e gera para ambos os métodos. São chamadas reais, sujeitas à cota; as revisões qualitativas não são preenchidas automaticamente como se fossem julgamentos humanos. Use nova pasta para preservar uma execução anterior.
@@ -164,3 +199,13 @@ Os textos curtos limitam os detalhes possíveis. Busca lexical pode falhar em pa
 As perguntas e notícias recuperadas são enviadas ao Google. Evite incluir informações pessoais. A chave permanece no servidor e não é solicitada ao visitante. O acervo é material jornalístico de terceiros; IDs e links permitem conferir sua origem e não transferem direitos sobre o conteúdo.
 
 O projeto usa Google Gemini para síntese com fontes. Houve assistência de IA na implementação, correções, documentação, elaboração de perguntas e revisão qualitativa. Prompts V1, V2, V3 e V4 estão preservados em `backend/gerador_rag.py`; detalhes de evolução, procedimentos e limites constam em [docs/USO_DE_IA.md](docs/USO_DE_IA.md).
+
+
+## Pendências após a integração de 7 de dezembro de 2026
+
+- Enviar os commits locais ao repositório oficial para disponibilizar código, documentação e resultados à equipe.
+- Publicar a versão integrada na Vercel para incluir o novo tratamento de restrição de saldo HTTP 402; esta integração local não executa uma nova publicação.
+- Conferir os julgamentos assistidos com a equipe. Se a geração for reavaliada com as 22 perguntas, salvar a nova rodada separadamente e não substituir as métricas históricas por números sem nova revisão.
+- Preencher o campo do link do repositório no documento Word e fazer a submissão na plataforma da disciplina com o link público e a miniatura. O campo foi mantido em branco conforme solicitado.
+
+O quadro de abordagens da Unidade 4 e as conclusões agora também constam neste README. Não é necessário criar pôster, slides ou roteiro para a entrega atual da modalidade B sem apresentação.

@@ -359,6 +359,8 @@ def gerar_resposta_rag(pergunta: str, noticias: Optional[List[Dict[str, Any]]], 
         resultado["erro"] = type(exc).__name__
         if str(codigo) == "429":
             aviso = "O limite temporário do Google Gemini foi atingido. Tente novamente mais tarde."
+        elif str(codigo) == "402":
+            aviso = "O serviço de geração está indisponível por uma restrição de saldo ou acesso do fornecedor."
         elif str(codigo) in ("401", "403"):
             aviso = "O serviço de geração está com um problema de autenticação."
         elif "timeout" in type(exc).__name__.lower():
