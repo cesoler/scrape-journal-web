@@ -1,0 +1,11 @@
+{
+  "etapa": "busca",
+  "executado_em": "2026-12-07T21:26:08.587090-03:00",
+  "sha256": {
+    "backend/base.csv": "405064f400e688755f165c17f52399ca9d00c50e9c876b6b2bcc5dbbbf8fab3e",
+    "backend/recuperador.py": "09fb0170f11f60450d1cc316b95d1fd079b2a27d144973d1275642cf06dc17ac",
+    "backend/gerador_rag.py": "7cdb513d8603a7a9361f6cb983767a9a932ca20dfc2d86185aad3dda30596124",
+    "avaliacao/perguntas.json": "93e8c4603d08e4590707e3590214d9bcc2713e01b7f8ab8f7b3a6775f2fc93e6"
+  },
+  "nota": "Execução nova. Os arquivos históricos na raiz de avaliacao/ descrevem o prompt V2 e a implementação original. Para geração, confira a configuração do servidor nos metadados de cada resposta."
+}

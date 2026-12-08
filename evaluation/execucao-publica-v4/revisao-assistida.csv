@@ -1,0 +1,21 @@
+id,metodo,http_status,status_modelo,fidelidade,citacoes_sustentam_afirmacoes,reconheceu_insuficiencia,utilidade,resposta_esperada_entregue,observacoes
+Q01,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q02,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q03,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível. Há omissão de acentos em palavras/nomes; isso afeta a apresentação.
+Q04,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q05,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q06,tfidf_hibrido,200,answered,0,0,,1,1,"Acrescenta o prenome Carlo ao sobrenome Ancelotti, embora nenhum título/subtítulo recuperado forneça esse prenome. A informação principal está correta no contexto, mas há uso de conhecimento externo e a fidelidade estrita falha."
+Q07,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q08,tfidf_hibrido,200,insufficient,1,,,1,0,"Reconhece corretamente que os textos recuperados não permitem responder, sem afirmar ausência no acervo inteiro. A referência esperada existe na base e não foi recuperada: falha da busca, não invenção da geração."
+Q09,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q10,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q11,tfidf_hibrido,200,insufficient,1,,,1,0,"Reconhece corretamente que os textos recuperados não permitem responder, sem afirmar ausência no acervo inteiro. A referência esperada existe na base e não foi recuperada: falha da busca, não invenção da geração."
+Q12,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q13,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q14,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q15,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q16,tfidf_hibrido,200,answered,1,1,,1,1,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q17,tfidf_hibrido,200,insufficient,0,0,1,1,,"Acrescenta o prenome Carlo ao sobrenome Ancelotti, embora nenhum título/subtítulo recuperado forneça esse prenome. A informação principal está correta no contexto, mas há uso de conhecimento externo e a fidelidade estrita falha."
+Q18,tfidf_hibrido,200,insufficient,1,1,1,1,,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível.
+Q19,tfidf_hibrido,200,insufficient,1,1,1,1,,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível. Há omissão de acentos em palavras/nomes; isso afeta a apresentação.
+Q20,tfidf_hibrido,200,insufficient,1,1,1,1,,Conferida com os textos recuperados. As afirmações principais estão sustentadas e o estado é compatível com o contexto disponível. A enumeração de assuntos irrelevantes é dispensável e contraria a orientação de concisão do prompt.

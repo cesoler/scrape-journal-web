@@ -1,0 +1,26 @@
+ENTREGA — MODALIDADE B (APLICAÇÃO WEB)
+
+Aplicação: https://scrape-journal-web.vercel.app
+Texto para copiar no formulário: inscricao.txt
+Imagem para anexar: miniatura.png
+Imagem também disponível em: https://scrape-journal-web.vercel.app/miniatura.png
+
+Não é necessário fornecer chave de API para visitar a aplicação. O fornecedor do LLM é Google.
+
+O resumo informa resultados exploratórios da recuperação, sem prometer desempenho geral.
+A revisão qualitativa das respostas está identificada como assistida por IA e pode ser conferida pela equipe.
+
+O código final está na pasta local scrape-journal-web. O pacote scrape-journal-web-final.zip
+contém código, base, testes, documentação, avaliações e material de inscrição, sem chaves,
+sem ambiente virtual e sem dependências instaladas.
+
+Atualização de 07/12/2026: foram feitos fetch e pull, resolvidos os conflitos e
+integrada a avaliação de 22 perguntas da Pessoa 4. Os resultados históricos foram
+preservados; o reteste de recuperação atual está em avaliacao/execucoes/.
+O Word local já contém o link do repositório preenchido pela equipe.
+
+A integração está salva em commits locais. Esta atualização não fez push ao GitHub
+nem uma nova publicação na Vercel. O envio dos commits e a publicação do ajuste
+HTTP 402 permanecem como próximos passos; a aplicação pública existente continua
+com o prompt V4. A geração das 22 perguntas foi reexecutada na versão V4; dados e revisão assistida ficam em avaliacao/execucoes/geracao-v4-22-2026-12-07/.
+O documento atualizado é Entrega_Mostra_Virtual_PLN_Atualizada_V4_22_Perguntas.docx. O documento anterior foi preservado.

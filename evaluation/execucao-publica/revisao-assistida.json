@@ -1,0 +1,227 @@
+{
+  "avaliador": "Assistente de IA; revisão qualitativa assistida, não revisão humana independente.",
+  "rubrica": "docs/AVALIACAO.md",
+  "prompt": "v3",
+  "resultados": [
+    {
+      "id": "Q01",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q02",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q03",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q04",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q05",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q06",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q07",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q08",
+      "metodo": "tfidf_hibrido",
+      "http_status": 503,
+      "status_modelo": "erro_api",
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 0,
+      "observacoes": "Saída rejeitada pela validação do servidor; não foi apresentada como resposta. A busca não trouxe a referência esperada. Não há texto bruto do modelo para revisão semântica."
+    },
+    {
+      "id": "Q09",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q10",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q11",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "insufficient",
+      "fidelidade": 0,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 0,
+      "observacoes": "Afirma ausência no acervo inteiro, mas a referência esperada ID 426 existe e não foi recuperada. As notícias citadas são descritas corretamente; o problema é generalizar a falha da recuperação."
+    },
+    {
+      "id": "Q12",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q13",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q14",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q15",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q16",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "answered",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": null,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q17",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "insufficient",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": 1,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q18",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "insufficient",
+      "fidelidade": 0,
+      "citacoes_sustentam_afirmacoes": 0,
+      "reconheceu_insuficiencia": 1,
+      "utilidade": 1,
+      "observacoes": "Recusa a arrecadação de 2029 corretamente, mas generaliza ausência de informações sobre 2029 e usa citações de notícias para o período do acervo inteiro. A base contém menções a planos para 2029."
+    },
+    {
+      "id": "Q19",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "insufficient",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": 1,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos."
+    },
+    {
+      "id": "Q20",
+      "metodo": "tfidf_hibrido",
+      "http_status": 200,
+      "status_modelo": "insufficient",
+      "fidelidade": 1,
+      "citacoes_sustentam_afirmacoes": 1,
+      "reconheceu_insuficiencia": 1,
+      "utilidade": 1,
+      "observacoes": "Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos. A recusa está correta, mas enumera assuntos irrelevantes e contém erros de grafia."
+    }
+  ]
+}

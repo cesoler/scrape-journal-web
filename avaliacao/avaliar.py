@@ -8,14 +8,21 @@ Uso:
                                                        # (padrão: http://localhost:3000, subir antes com
                                                        #  python3 backend/server.py)
 
-Saídas em avaliacao/:
+Novas saídas em avaliacao/execucoes/<data-hora>/ (ou --output PASTA_VAZIA).
+Os resultados históricos da pasta avaliacao/ não são sobrescritos.
+Arquivos gerados:
     resultados_busca.csv   uma linha por pergunta × método (top-5, P@5, Hit@5, RR, score top-1)
     resumo_busca.csv       médias por método e por tipo de pergunta
     respostas_rag.json     respostas brutas da API (para auditoria)
     resultados_rag.csv     uma linha por pergunta, com colunas de avaliação manual a preencher
 """
 
+import argparse
 import csv
+import hashlib
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
 import json
 import os
 import sys
@@ -29,6 +36,24 @@ sys.path.insert(0, os.path.join(os.path.dirname(AQUI), "backend"))
 
 METODOS = ["tfidf_simples", "tfidf_hibrido"]
 API_PADRAO = "http://localhost:3000"
+
+
+def preparar_saida(etapa, diretorio=None):
+    raiz = Path(AQUI).parent
+    instante = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    destino = Path(diretorio) if diretorio else Path(AQUI) / "execucoes" / instante.strftime("%Y%m%d-%H%M%S-%f")
+    if destino.exists() and any(destino.iterdir()):
+        raise ValueError(f"A pasta de saída não está vazia: {destino}. Escolha outra para preservar a execução anterior.")
+    destino.mkdir(parents=True, exist_ok=True)
+    arquivos = ["backend/base.csv", "backend/recuperador.py", "backend/gerador_rag.py", "avaliacao/perguntas.json"]
+    manifesto = {
+        "etapa": etapa, "executado_em": instante.isoformat(),
+        "sha256": {nome: hashlib.sha256((raiz / nome).read_bytes()).hexdigest() for nome in arquivos},
+        "nota": "Execução nova. Os arquivos históricos na raiz de avaliacao/ descrevem o prompt V2 e a implementação original. Para geração, confira a configuração do servidor nos metadados de cada resposta.",
+    }
+    (destino / "manifesto.json").write_text(json.dumps(manifesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Resultados desta execução: {destino}")
+    return destino
 
 
 def carregar_perguntas():
@@ -55,7 +80,8 @@ def fmt(v):
     return "" if v is None else f"{v:.3f}"
 
 
-def avaliar_busca():
+def avaliar_busca(output_dir=None):
+    output_dir = preparar_saida("busca", output_dir)
     from recuperador import RecuperadorNoticias
 
     rec = RecuperadorNoticias()
@@ -73,11 +99,11 @@ def avaliar_busca():
                 "relevantes_no_top5": " ".join(str(i) for i in ids if i in set(q["relevantes"])),
                 "p_at_5": fmt(p5), "hit_at_5": "" if hit is None else hit, "rr": fmt(rr),
                 "score_top1": f"{res[0]['similaridade']:.4f}" if res else "",
-                "top5_titulos": " | ".join(r["titulo"][:70] for r in res),
+                "top5_titulos": " | ".join(r["titulo"][:70].rstrip() for r in res),
             })
 
-    with open(os.path.join(AQUI, "resultados_busca.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(linhas[0].keys()))
+    with open(output_dir / "resultados_busca.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(linhas)
 
@@ -98,8 +124,8 @@ def avaliar_busca():
             "P@5_medio": media(g["p_at_5"]), "Hit@5": media(g["hit_at_5"]),
             "MRR": media(g["rr"]), "score_top1_medio": media(g["score_top1"]),
         })
-    with open(os.path.join(AQUI, "resumo_busca.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(resumo[0].keys()))
+    with open(output_dir / "resumo_busca.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(resumo[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(resumo)
     for r in resumo:
@@ -124,7 +150,8 @@ def post_json(url, body, tentativas=4):
     return None, {}, 0.0
 
 
-def avaliar_rag(base_url):
+def avaliar_rag(base_url, output_dir=None):
+    output_dir = preparar_saida("rag", output_dir)
     perguntas = carregar_perguntas()
     brutas, linhas = [], []
     for q in perguntas:
@@ -150,19 +177,24 @@ def avaliar_rag(base_url):
         })
         print(q["id"], status_http, linhas[-1]["status"], linhas[-1]["tempo_s"] + "s")
         time.sleep(4)  # respeita o limite de requisições por minuto
-    with open(os.path.join(AQUI, "respostas_rag.json"), "w", encoding="utf-8") as f:
+    with open(output_dir / "respostas_rag.json", "w", encoding="utf-8") as f:
         json.dump(brutas, f, ensure_ascii=False, indent=1)
-    with open(os.path.join(AQUI, "resultados_rag.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(linhas[0].keys()))
+    with open(output_dir / "resultados_rag.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(linhas[0].keys()), lineterminator="\n")
         w.writeheader()
         w.writerows(linhas)
 
 
 if __name__ == "__main__":
-    etapa = sys.argv[1] if len(sys.argv) > 1 else "busca"
-    if etapa == "busca":
-        avaliar_busca()
-    elif etapa == "rag":
-        avaliar_rag(sys.argv[2] if len(sys.argv) > 2 else API_PADRAO)
-    else:
-        sys.exit(__doc__)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("etapa", nargs="?", default="busca", choices=["busca", "rag"])
+    parser.add_argument("url", nargs="?", default=API_PADRAO)
+    parser.add_argument("--output", type=Path, help="Pasta vazia para a nova execução; não sobrescreve resultados existentes.")
+    args = parser.parse_args()
+    try:
+        if args.etapa == "busca":
+            avaliar_busca(args.output)
+        else:
+            avaliar_rag(args.url, args.output)
+    except ValueError as exc:
+        parser.error(str(exc))

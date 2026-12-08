@@ -23,12 +23,13 @@ export function SourceCard({ source }: { source: Source }) {
       <header className="flex flex-wrap items-center gap-2 text-xs text-muted">
         <span className="font-bold text-accent">{source.ref}</span>
         <Badge>{source.category}</Badge>
+        {source.cited && <Badge>Citada na resposta</Badge>}
         {date && <time dateTime={source.published_at ?? undefined}>{date}</time>}
-        <span className="ml-auto" title="Similaridade com a pergunta">
-          {(source.score * 100).toFixed(0)}%
+        <span className="ml-auto" title="Similaridade lexical com a pergunta; não indica probabilidade de a resposta estar correta">
+          Similaridade: {source.score.toFixed(2)}
         </span>
       </header>
-      <h3 className="mt-2 font-semibold leading-snug">{source.title}</h3>
+      <h3 className="mt-2 font-semibold leading-snug break-words">{source.title}</h3>
       {source.subtitle && <p className="text-sm text-muted">{source.subtitle}</p>}
       <p className="my-2 text-sm">{source.excerpt}</p>
       {source.url ? (

@@ -59,7 +59,7 @@ import gerador_rag  # noqa: E402
 from recuperador import RecuperadorNoticias  # noqa: E402
 
 METODO_BUSCA_PADRAO = os.getenv("RETRIEVAL_METHOD", "tfidf_hibrido")
-VERSAO_PROMPT_PADRAO = os.getenv("PROMPT_VERSION", "v2")
+VERSAO_PROMPT_PADRAO = os.getenv("PROMPT_VERSION", "v4")
 CORS_ALLOW_ORIGIN = os.getenv("CORS_ALLOW_ORIGIN", "*")
 
 # Inicializa o índice da Pessoa 1 uma única vez na subida do servidor
@@ -97,17 +97,6 @@ def converter_para_contrato_front(
             }
         }
 
-    if status_interno in ("erro_configuracao", "erro_api"):
-        return HTTPStatus.SERVICE_UNAVAILABLE, {
-            "error": {
-                "code": "LLM_UNAVAILABLE",
-                "message": resultado_rag.get(
-                    "resposta",
-                    "O modelo de linguagem está indisponível no momento.",
-                ),
-            }
-        }
-
     citadas_set = set(resultado_rag.get("fontes_citadas") or [])
     noticias_recuperadas = resultado_rag.get("noticias_recuperadas") or []
 
@@ -134,10 +123,23 @@ def converter_para_contrato_front(
                 "cited": ref in citadas_set,
             })
 
+    meta = {
+        "model": resultado_rag.get("modelo", gerador_rag.MODELO_PADRAO),
+        "retrieval_method": metodo_busca, "elapsed_ms": elapsed_ms,
+        "prompt_version": resultado_rag.get("versao_prompt", VERSAO_PROMPT_PADRAO),
+        "usage": resultado_rag.get("usage"),
+    }
+    if status_interno in ("erro_configuracao", "erro_api", "resposta_invalida"):
+        return HTTPStatus.SERVICE_UNAVAILABLE, {
+            "error": {"code": "INVALID_RESPONSE" if status_interno == "resposta_invalida" else "LLM_UNAVAILABLE",
+                      "message": resultado_rag["resposta"]},
+            "sources": sources, "meta": meta,
+        }
+
     if status_interno == "sem_noticias_relevantes" or not sources:
         status_front = "no_results"
         sources = []
-    elif len(citadas_set) == 0:
+    elif status_interno == "insuficiente" or len(citadas_set) == 0:
         # Recuperou notícias, mas o LLM não citou nenhuma por não sustentarem a resposta
         status_front = "insufficient"
     else:
@@ -147,11 +149,7 @@ def converter_para_contrato_front(
         "status": status_front,
         "answer": str(resultado_rag.get("resposta", "")),
         "sources": sources,
-        "meta": {
-            "model": resultado_rag.get("modelo", gerador_rag.MODELO_PADRAO),
-            "retrieval_method": metodo_busca,
-            "elapsed_ms": elapsed_ms,
-        },
+        "meta": meta,
     }
 
 
@@ -160,24 +158,19 @@ def processar_ask(payload: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
     inicio = time.perf_counter()
 
     pergunta = payload.get("question")
-    if not isinstance(pergunta, str) or not pergunta.strip():
+    if not isinstance(pergunta, str) or not pergunta.strip() or len(pergunta.strip()) > 500:
         return HTTPStatus.BAD_REQUEST, {
             "error": {
                 "code": "INVALID_QUESTION",
-                "message": "O campo 'question' deve ser uma string não vazia.",
+                "message": "O campo 'question' deve conter entre 1 e 500 caracteres.",
             }
         }
 
     top_k_raw = payload.get("top_k", 5)
-    try:
-        top_k = max(1, min(int(top_k_raw), 10))
-    except (TypeError, ValueError):
-        return HTTPStatus.BAD_REQUEST, {
-            "error": {
-                "code": "INVALID_QUESTION",
-                "message": "O campo 'top_k' deve ser um número inteiro entre 1 e 10.",
-            }
-        }
+    if isinstance(top_k_raw, bool) or not isinstance(top_k_raw, int) or not 1 <= top_k_raw <= 10:
+        return HTTPStatus.BAD_REQUEST, {"error": {
+            "code": "INVALID_QUESTION", "message": "top_k deve ser um inteiro entre 1 e 10."}}
+    top_k = top_k_raw
 
     # Etapa 1 — Pessoa 1 (Recuperação de notícias)
     try:
@@ -186,11 +179,11 @@ def processar_ask(payload: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
             k=top_k,
             metodo=METODO_BUSCA_PADRAO,
         )
-    except Exception as exc:
+    except Exception:
         return HTTPStatus.INTERNAL_SERVER_ERROR, {
             "error": {
                 "code": "SEARCH_FAILED",
-                "message": f"Falha ao buscar notícias na base: {exc}",
+                "message": "Não foi possível consultar o acervo. Tente novamente.",
             }
         }
 
@@ -239,7 +232,7 @@ class RagRequestHandler(BaseHTTPRequestHandler):
                 "retrieval_method": METODO_BUSCA_PADRAO,
                 "model": gerador_rag.MODELO_PADRAO,
                 "prompt_version": VERSAO_PROMPT_PADRAO,
-                "api_key_configurada": bool(os.getenv("GEMINI_API_KEY")),
+                "api_key_configurada": bool(os.getenv("GEMINI_API_KEY")) and os.getenv("GEMINI_API_KEY") != "coloque_sua_chave_aqui",
             })
             return
 
@@ -247,7 +240,7 @@ class RagRequestHandler(BaseHTTPRequestHandler):
         if DIST_DIR.exists() and not caminho.startswith("/api/"):
             relativo = caminho.lstrip("/") or "index.html"
             alvo = (DIST_DIR / relativo).resolve()
-            if not str(alvo).startswith(str(DIST_DIR.resolve())) or not alvo.is_file():
+            if not alvo.is_relative_to(DIST_DIR.resolve()) or not alvo.is_file():
                 alvo = DIST_DIR / "index.html"
             if alvo.is_file():
                 conteudo = alvo.read_bytes()
@@ -308,11 +301,11 @@ class RagRequestHandler(BaseHTTPRequestHandler):
         try:
             status_code, resposta = processar_ask(payload)
             self._enviar_json(status_code, resposta)
-        except Exception as exc:
+        except Exception:
             self._enviar_json(HTTPStatus.INTERNAL_SERVER_ERROR, {
                 "error": {
                     "code": "INTERNAL",
-                    "message": f"Erro interno ao processar a pergunta: {exc}",
+                    "message": "Não foi possível processar a pergunta. Tente novamente.",
                 }
             })
 

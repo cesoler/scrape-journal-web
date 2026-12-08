@@ -2,7 +2,7 @@ import { ApiError } from './errors'
 import { mockAsk } from './mock'
 import type { ApiErrorBody, AskRequest, AskResponse } from './types'
 
-const USE_MOCK = import.meta.env.VITE_USE_MOCK !== 'false'
+const USE_MOCK = import.meta.env.DEV && import.meta.env.VITE_USE_MOCK === 'true'
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/$/, '')
 
 export async function ask(req: AskRequest, signal?: AbortSignal): Promise<AskResponse> {
@@ -26,6 +26,7 @@ export async function ask(req: AskRequest, signal?: AbortSignal): Promise<AskRes
     throw new ApiError(
       body?.error.code ?? 'INTERNAL',
       body?.error.message ?? `Erro inesperado (HTTP ${res.status}).`,
+      body?.sources ?? [],
     )
   }
 

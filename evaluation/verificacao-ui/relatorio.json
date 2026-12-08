@@ -1,0 +1,50 @@
+{
+  "baseURL": "https://scrape-journal-web.vercel.app",
+  "executedAt": "2026-12-06T21:25:37.371Z",
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1050
+      },
+      "realApiStatus": 200,
+      "overflow": false,
+      "javascriptErrors": [],
+      "fixtureStates": [
+        "answered",
+        "insufficient",
+        "no_results"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "realApiStatus": 200,
+      "overflow": false,
+      "javascriptErrors": [],
+      "fixtureStates": [
+        "answered",
+        "insufficient",
+        "no_results"
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1050
+      },
+      "violations": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "violations": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "executado_em": "2026-12-06T18:21:52.717977-03:00",
+  "python": "3.12.14",
+  "dataset_sha256": "59511c4a2c8108813efc356935e281220685cf8951177e1424ccca09ba7932ff",
+  "base_sha256": "405064f400e688755f165c17f52399ca9d00c50e9c876b6b2bcc5dbbbf8fab3e",
+  "total_perguntas": 20,
+  "tipos": {
+    "direta": 6,
+    "parafrase": 6,
+    "multifonte": 4,
+    "sem_resposta": 4
+  },
+  "metodos": {
+    "tfidf_simples": {
+      "perguntas_respondiveis": 16,
+      "media_precisao_pool_top5": 0.25,
+      "media_precisao_referencias_top5": 0.2375,
+      "media_cobertura_referencias": 0.75,
+      "taxa_sucesso_top5": 0.75,
+      "tempo_medio_ms": 3.014
+    },
+    "tfidf_hibrido": {
+      "perguntas_respondiveis": 16,
+      "media_precisao_pool_top5": 0.275,
+      "media_precisao_referencias_top5": 0.2625,
+      "media_cobertura_referencias": 0.875,
+      "taxa_sucesso_top5": 0.875,
+      "tempo_medio_ms": 6.975
+    }
+  },
+  "geracao_executada": true,
+  "limitacao": "P@5 usa julgamentos do pool unido dos dois top-5, revisados por assistente, sem ajuste posterior da busca. Referências esperadas são exemplos anotados, não todos os documentos relevantes do corpus. Precisão e cobertura são relativas a essas referências; não equivalem a precisão/recall exaustivos. Perguntas criadas a partir do acervo por assistente; requerem revisão da equipe. Resultados exploratórios, sem significância estatística.",
+  "endpoint": "https://scrape-journal-web.vercel.app",
+  "modelo": "gemini-3.5-flash-lite",
+  "prompt": "v3",
+  "limiar": 0.08,
+  "temperatura": 0.2,
+  "max_output_tokens": 1200,
+  "timeout_segundos": 30
+}

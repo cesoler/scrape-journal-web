@@ -2,6 +2,8 @@
 
 **Responsável:** Pedro Scarelli
 
+> **Contexto preservado da execução original:** este relatório e suas tabelas descrevem a implementação com prompt V2 avaliada pela Pessoa 4. A versão integrada usa V4, classificação explícita de insuficiência, normalização de citações e uma referência simples de recuperação corrigida. Os resultados abaixo não foram substituídos nem apresentados como nova execução. A avaliação da V4 está em [`docs/AVALIACAO.md`](../docs/AVALIACAO.md); novos testes deste conjunto ficam em `avaliacao/execucoes/`.
+
 Este relatório avalia **separadamente** a recuperação de notícias (Pessoa 1) e a resposta gerada (Pessoa 2), como pede o plano: a busca anterior entrega notícias; o RAG acrescenta uma resposta. Não assumimos melhoria só porque o texto ficou bem escrito.
 
 Arquivos desta pasta:

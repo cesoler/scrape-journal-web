@@ -1,0 +1,13 @@
+.git
+.venv
+.browser-tools
+node_modules
+evaluation
+tests
+docs
+entrega
+.env
+.env.*
+backend/.env
+backend/.env.*
+__pycache__

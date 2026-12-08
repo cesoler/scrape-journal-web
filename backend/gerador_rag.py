@@ -8,7 +8,7 @@ Responsabilidades deste módulo:
    lendo a chave exclusivamente de variável de ambiente (`GEMINI_API_KEY`), sem hardcoded secrets.
 2. Receber a pergunta do usuário e a lista de notícias recuperadas pela Pessoa 1 (`recuperador.py`).
 3. Montar o contexto separado por identificadores explícitos ([N1], [N2], ..., [Nk]).
-4. Manter versões documentadas do prompt (V1 inicial e V2 refinada) separando claramente:
+4. Manter versões documentadas do prompt (V1 inicial, V2, V3 e V4 refinadas) separando claramente:
    - instruções de sistema (regras do assistente);
    - pergunta do usuário;
    - notícias recuperadas tratadas estritamente como dados.
@@ -60,7 +60,7 @@ except ImportError:
 # ==============================================================================
 MODELO_PADRAO = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 TEMPERATURA_PADRAO = 0.2          # Baixa temperatura reduz criatividade e alucinações
-MAX_TOKENS_SAIDA = 600            # Respostas objetivas e bem fundamentadas
+MAX_TOKENS_SAIDA = 1200            # Respostas objetivas e bem fundamentadas
 TIMEOUT_SEGUNDOS = 30             # Limite de espera para evitar travamentos na interface
 LIMIAR_SIMILARIDADE_MINIMA = 0.08 # Abaixo disso consideramos que não há notícias relevantes
 
@@ -93,9 +93,43 @@ REGRAS OBRIGATÓRIAS:
    - Use no máximo 2 parágrafos curtos separados por uma linha em branco.
    - NÃO use nenhuma formatação Markdown: não use asteriscos (* ou **), marcadores de lista (- ou •), crases ou títulos (#). Escreva apenas texto puro com citações [N1], [N2]."""
 
+PROMPT_SISTEMA_V3 = PROMPT_SISTEMA_V2 + """
+7. ESTADO EXPLÍCITO: Retorne status=answered somente se os textos responderem à pergunta.
+Se a pergunta exigir informação ausente, status=insufficient, mesmo quando citar notícias
+para explicar a limitação. Uma resposta parcial deve explicitar o que falta e usar insufficient.
+8. SAÍDA JSON: Retorne um objeto com status (answered ou insufficient), answer (texto puro
+com citações) e cited_refs (lista dos identificadores efetivamente citados, sem colchetes).
+Não confunda uma menção ao tema com evidência da resposta. Não transforme rumores em fatos.
+"""
+
+SCHEMA_RESPOSTA = {
+    "type": "object",
+    "properties": {
+        "status": {"type": "string", "enum": ["answered", "insufficient"]},
+        "answer": {"type": "string"},
+        "cited_refs": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["status", "answer", "cited_refs"],
+}
+
+PROMPT_SISTEMA_V4 = PROMPT_SISTEMA_V3 + """
+9. ESCOPO DA RECUPERAÇÃO: Você recebeu apenas uma seleção de notícias. Se elas não
+responderem, diga 'os textos recuperados não permitem responder'. NUNCA conclua que
+uma informação inexiste no acervo inteiro só porque não apareceu nesta seleção.
+Não apresente notícias irrelevantes como evidência de ausência. Se não houver
+informação útil, explique a limitação de modo breve, sem listar assuntos alheios.
+10. CITAÇÕES E LIMITES: Use cada referência separadamente, como [N1][N2], nunca [N1, N2].
+A lista cited_refs deve conter exatamente as referências que aparecem no texto.
+O período geral do acervo é configuração do assistente, não uma afirmação sustentada
+por uma notícia específica. Não cite uma notícia para comprovar a cobertura total da base.
+Preserve a escrita natural em português, com acentos e nomes próprios corretos.
+"""
+
 PROMPTS_DISPONIVEIS = {
     "v1": PROMPT_SISTEMA_V1,
     "v2": PROMPT_SISTEMA_V2,
+    "v3": PROMPT_SISTEMA_V3,
+    "v4": PROMPT_SISTEMA_V4,
 }
 
 
@@ -164,7 +198,7 @@ def montar_prompt_usuario(pergunta: str, noticias: List[Dict[str, Any]]) -> str:
         f"{contexto}\n"
         "</NOTICIAS_CONTEXTO>\n\n"
         "Com base EXCLUSIVAMENTE nas notícias em <NOTICIAS_CONTEXTO>, responda à pergunta acima "
-        "citando os identificadores [N1], [N2], etc. correspondentes."
+        "citando somente identificadores presentes no contexto."
     )
 
 
@@ -204,240 +238,147 @@ def extrair_fontes_citadas(
 # Chamada à API do Google Gemini (SDK oficial `google-genai` + fallback REST)
 # ==============================================================================
 
-def _chamar_gemini_api(
-    prompt_sistema: str,
-    prompt_usuario: str,
-    api_key: str,
-    modelo: str = MODELO_PADRAO,
-    temperatura: float = TEMPERATURA_PADRAO,
-    max_tokens: int = MAX_TOKENS_SAIDA,
-    timeout: int = TIMEOUT_SEGUNDOS,
-) -> str:
-    """
-    Executa a chamada ao modelo Gemini via SDK `google-genai` (preferencial) ou via
-    REST API (fallback caso o SDK não esteja instalado no ambiente).
-    """
+class RespostaInvalida(ValueError):
+    """Saída sem contrato ou referências consistentes; não deve ser exibida como resposta."""
+
+
+def validar_resposta(dados: Any, noticias: List[Dict[str, Any]]) -> Dict[str, Any]:
+    if not isinstance(dados, dict) or dados.get("status") not in ("answered", "insufficient"):
+        raise RespostaInvalida("Estado da resposta inválido.")
+    answer, refs = dados.get("answer"), dados.get("cited_refs")
+    if not isinstance(answer, str) or not answer.strip():
+        raise RespostaInvalida("Resposta vazia.")
+    if not isinstance(refs, list) or any(not isinstance(r, str) for r in refs):
+        raise RespostaInvalida("Lista de referências inválida.")
+    # Aceita listas compactas do modelo e as transforma no formato clicável da interface.
+    # A validação abaixo continua rejeitando qualquer identificador inexistente.
+    answer = re.sub(r"\[(N\d+(?:\s*,\s*N\d+)+)\]",
+                    lambda m: "".join(f"[{ref}]" for ref in re.findall(r"N\d+", m[1])), answer)
+    validas = {n["identificador_rag"] for n in noticias}
+    citacoes = re.findall(r"\[(N\d+)\]", answer)
+    if set(refs) != set(citacoes) or not set(refs).issubset(validas):
+        raise RespostaInvalida("Referências inexistentes ou diferentes das citações no texto.")
+    if dados["status"] == "answered" and not citacoes:
+        raise RespostaInvalida("Resposta factual sem fontes.")
+    return {"status": dados["status"], "answer": limpar_markdown_resposta(answer),
+            "cited_refs": list(dict.fromkeys(citacoes))}
+
+
+def _chamar_gemini_api(prompt_sistema: str, prompt_usuario: str, api_key: str,
+                       modelo: str = MODELO_PADRAO, temperatura: float = TEMPERATURA_PADRAO,
+                       max_tokens: int = MAX_TOKENS_SAIDA,
+                       timeout: int = TIMEOUT_SEGUNDOS) -> Dict[str, Any]:
+    """Uma chamada, sem retries automáticos; timeout em ambos os transportes."""
     if TEM_SDK_GENAI:
-        cliente = genai.Client(api_key=api_key)
-        config = genai_types.GenerateContentConfig(
-            system_instruction=prompt_sistema,
-            temperature=temperatura,
-            max_output_tokens=max_tokens,
+        with genai.Client(api_key=api_key, http_options=genai_types.HttpOptions(
+            api_version="v1beta", timeout=timeout * 1000,
+            retry_options=genai_types.HttpRetryOptions(attempts=1),
+        )) as cliente:
+            resposta = cliente.models.generate_content(
+                model=modelo, contents=prompt_usuario,
+                config=genai_types.GenerateContentConfig(
+                    system_instruction=prompt_sistema, temperature=temperatura,
+                    max_output_tokens=max_tokens, response_mime_type="application/json",
+                    response_json_schema=SCHEMA_RESPOSTA,
+                ),
+            )
+            texto = getattr(resposta, "text", None)
+            uso = getattr(resposta, "usage_metadata", None)
+            usage = uso.model_dump(mode="json", exclude_none=True) if uso else None
+    else:
+        resp = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+            headers={"x-goog-api-key": api_key},
+            json={
+                "system_instruction": {"parts": [{"text": prompt_sistema}]},
+                "contents": [{"role": "user", "parts": [{"text": prompt_usuario}]}],
+                "generationConfig": {"temperature": temperatura, "maxOutputTokens": max_tokens,
+                                     "responseMimeType": "application/json",
+                                     "responseJsonSchema": SCHEMA_RESPOSTA},
+            }, timeout=timeout,
         )
-        resposta = cliente.models.generate_content(
-            model=modelo,
-            contents=prompt_usuario,
-            config=config,
-        )
-        texto = getattr(resposta, "text", None)
-        if not texto or not str(texto).strip():
-            raise RuntimeError("O modelo retornou uma resposta vazia.")
-        return str(texto).strip()
-
-    # Fallback via REST oficial da Gemini API (evita travar caso apenas `requests` exista)
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-    payload = {
-        "system_instruction": {"parts": [{"text": prompt_sistema}]},
-        "contents": [{"role": "user", "parts": [{"text": prompt_usuario}]}],
-        "generationConfig": {
-            "temperature": temperatura,
-            "maxOutputTokens": max_tokens,
-        },
-    }
-    resp = requests.post(
-        url,
-        params={"key": api_key},
-        json=payload,
-        timeout=timeout,
-    )
-    if resp.status_code == 429:
-        raise RuntimeError("LIMITE_COTA: Limite temporário de requisições da API atingido (HTTP 429).")
-    if resp.status_code in (401, 403):
-        raise RuntimeError("CHAVE_INVALIDA: Chave de API inválida ou sem permissão (HTTP 401/403).")
-    if resp.status_code >= 500:
-        raise RuntimeError(f"API_INDISPONIVEL: Serviço temporariamente indisponível (HTTP {resp.status_code}).")
-    resp.raise_for_status()
-
-    dados = resp.json()
-    candidatos = dados.get("candidates", [])
-    if not candidatos:
-        raise RuntimeError("A API não retornou candidatos de resposta.")
-    partes = candidatos[0].get("content", {}).get("parts", [])
-    texto = "".join(p.get("text", "") for p in partes).strip()
-    if not texto:
-        raise RuntimeError("O modelo retornou uma resposta vazia.")
-    return texto
-
-
-# ==============================================================================
-# Função Principal da Pessoa 2 — Integração com Pessoa 1 e Pessoa 3
-# ==============================================================================
-
-def gerar_resposta_rag(
-    pergunta: str,
-    noticias: Optional[List[Dict[str, Any]]],
-    *,
-    api_key: Optional[str] = None,
-    modelo: str = MODELO_PADRAO,
-    versao_prompt: str = "v2",
-    temperatura: float = TEMPERATURA_PADRAO,
-    limiar_similaridade: float = LIMIAR_SIMILARIDADE_MINIMA,
-) -> Dict[str, Any]:
-    """
-    Recebe a pergunta do usuário e a lista de notícias recuperadas pela Pessoa 1,
-    consulta o LLM (Gemini) e devolve a resposta acompanhada das fontes citadas.
-
-    Retorna um dicionário padronizado para integração com a Interface (Pessoa 3)
-    e com os scripts de avaliação (Pessoa 4).
-    """
-    inicio = time.perf_counter()
-
-    if versao_prompt not in PROMPTS_DISPONIVEIS:
-        raise ValueError(f"Versão de prompt inválida: '{versao_prompt}'. Use 'v1' ou 'v2'.")
-
-    if not pergunta or not str(pergunta).strip():
-        return {
-            "pergunta": "",
-            "resposta": "Por favor, informe uma pergunta para consultar o acervo do scrape-journal.",
-            "fontes_citadas": [],
-            "noticias_citadas": [],
-            "noticias_recuperadas": [],
-            "status": "pergunta_vazia",
-            "modelo": modelo,
-            "versao_prompt": versao_prompt,
-            "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-            "erro": None,
-        }
-
-    noticias_norm = normalizar_lista_noticias(noticias)
-
-    # 1. Tratamento de ausência de notícias relevantes (evita alucinação e economiza API)
-    melhor_sim = max((n["similaridade"] for n in noticias_norm), default=0.0)
-    if not noticias_norm or melhor_sim < limiar_similaridade:
-        return {
-            "pergunta": pergunta.strip(),
-            "resposta": (
-                "Não encontrei notícias suficientemente relacionadas a essa pergunta no acervo do "
-                f"scrape-journal. Vale lembrar que este assistente consulta apenas a base histórica "
-                f"coletada entre {PERIODO_ACERVO} (títulos e subtítulos) e não realiza buscas em "
-                "notícias recentes na internet."
-            ),
-            "fontes_citadas": [],
-            "noticias_citadas": [],
-            "noticias_recuperadas": noticias_norm,
-            "status": "sem_noticias_relevantes",
-            "modelo": modelo,
-            "versao_prompt": versao_prompt,
-            "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-            "erro": None,
-        }
-
-    # 2. Obter chave de API exclusivamente do ambiente ou parâmetro explícito (nunca hardcoded)
-    chave = api_key or os.getenv("GEMINI_API_KEY")
-    if not chave:
-        return {
-            "pergunta": pergunta.strip(),
-            "resposta": (
-                "Não foi possível gerar a resposta porque a chave de API do modelo (GEMINI_API_KEY) "
-                "não está configurada neste ambiente. Verifique o guia de configuração no repositório."
-            ),
-            "fontes_citadas": [],
-            "noticias_citadas": [],
-            "noticias_recuperadas": noticias_norm,
-            "status": "erro_configuracao",
-            "modelo": modelo,
-            "versao_prompt": versao_prompt,
-            "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-            "erro": "Variável de ambiente GEMINI_API_KEY ausente.",
-        }
-
-    # 3. Montar prompts separados (regras vs. pergunta + contexto de notícias)
-    prompt_sistema = PROMPTS_DISPONIVEIS[versao_prompt]
-    prompt_usuario = montar_prompt_usuario(pergunta, noticias_norm)
-
-    # 4. Chamar o LLM tratando indisponibilidade, timeout e limite de cota
+        resp.raise_for_status()
+        bruto = resp.json()
+        candidatos = bruto.get("candidates") or []
+        partes = candidatos[0].get("content", {}).get("parts", []) if candidatos else []
+        texto = "".join(p.get("text", "") for p in partes)
+        usage = bruto.get("usageMetadata")
     try:
-        texto_resposta = _chamar_gemini_api(
-            prompt_sistema=prompt_sistema,
-            prompt_usuario=prompt_usuario,
-            api_key=chave,
-            modelo=modelo,
-            temperatura=temperatura,
-        )
-    except requests.exceptions.Timeout:
-        return {
-            "pergunta": pergunta.strip(),
-            "resposta": (
-                "O serviço de geração de respostas demorou mais do que o esperado para responder. "
-                "Tente novamente em alguns instantes. Abaixo você ainda pode consultar as notícias "
-                "recuperadas diretamente da base."
-            ),
-            "fontes_citadas": [],
-            "noticias_citadas": [],
-            "noticias_recuperadas": noticias_norm,
-            "status": "erro_api",
-            "modelo": modelo,
-            "versao_prompt": versao_prompt,
-            "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-            "erro": f"Timeout após {TIMEOUT_SEGUNDOS}s ao consultar a Gemini API.",
-        }
+        dados = json.loads(texto or "")
+    except (ValueError, TypeError) as exc:
+        raise RespostaInvalida("O modelo não retornou JSON válido.") from exc
+    return {"output": dados, "usage": usage}
+
+
+def gerar_resposta_rag(pergunta: str, noticias: Optional[List[Dict[str, Any]]], *,
+                       api_key: Optional[str] = None, modelo: str = MODELO_PADRAO,
+                       versao_prompt: str = "v4", temperatura: float = TEMPERATURA_PADRAO,
+                       limiar_similaridade: float = LIMIAR_SIMILARIDADE_MINIMA) -> Dict[str, Any]:
+    inicio = time.perf_counter()
+    if versao_prompt not in PROMPTS_DISPONIVEIS:
+        raise ValueError("Versão de prompt inválida; use v1, v2, v3 ou v4.")
+    # O limiar é aplicado a cada notícia, não só à melhor pontuação.
+    noticias_norm = [n for n in normalizar_lista_noticias(noticias)
+                     if n["similaridade"] >= limiar_similaridade]
+    resultado = {"pergunta": (pergunta or "").strip(), "resposta": "", "fontes_citadas": [],
+                 "noticias_citadas": [], "noticias_recuperadas": noticias_norm,
+                 "status": "ok", "modelo": modelo, "versao_prompt": versao_prompt,
+                 "usage": None, "erro": None}
+
+    def finalizar(status: str, resposta: str) -> Dict[str, Any]:
+        resultado.update(status=status, resposta=resposta,
+                         tempo_resposta_segundos=round(time.perf_counter() - inicio, 3))
+        return resultado
+
+    if not pergunta or not pergunta.strip():
+        return finalizar("pergunta_vazia", "Informe uma pergunta para consultar o acervo.")
+    if not noticias_norm:
+        return finalizar("sem_noticias_relevantes",
+            "Não encontrei notícias suficientemente relacionadas à pergunta. "
+            f"Este assistente consulta somente títulos e subtítulos do acervo de {PERIODO_ACERVO}; "
+            "não busca notícias recentes na internet.")
+    chave = api_key or os.getenv("GEMINI_API_KEY")
+    if not chave or chave == "coloque_sua_chave_aqui":
+        return finalizar("erro_configuracao",
+            "A geração de respostas ainda não está configurada. Você pode consultar as notícias abaixo.")
+    try:
+        chamada = _chamar_gemini_api(PROMPTS_DISPONIVEIS[versao_prompt],
+                                     montar_prompt_usuario(pergunta, noticias_norm), chave,
+                                     modelo=modelo, temperatura=temperatura)
+        dados = validar_resposta(chamada["output"], noticias_norm)
+        resultado["usage"] = chamada.get("usage")
+    except RespostaInvalida:
+        return finalizar("resposta_invalida",
+            "A resposta do modelo não passou pela validação de formato e fontes. "
+            "Tente novamente ou consulte as notícias abaixo.")
     except Exception as exc:
-        msg_erro = str(exc)
-        if "429" in msg_erro or "RESOURCE_EXHAUSTED" in msg_erro or "LIMITE_COTA" in msg_erro:
-            aviso_usuario = (
-                "O limite temporário de consultas da API gratuita foi atingido. "
-                "Aguarde alguns segundos e tente novamente. As notícias recuperadas continuam "
-                "disponíveis abaixo para consulta direta."
-            )
-        elif "401" in msg_erro or "403" in msg_erro or "API_KEY_INVALID" in msg_erro or "CHAVE_INVALIDA" in msg_erro:
-            aviso_usuario = (
-                "Houve um problema de autenticação com a API do modelo de linguagem. "
-                "Verifique se a chave GEMINI_API_KEY configurada está válida."
-            )
+        # Não enviar exceções/URLs/credenciais ao navegador nem aos arquivos de avaliação.
+        codigo = getattr(exc, "code", None)
+        if codigo is None:
+            codigo = getattr(getattr(exc, "response", None), "status_code", None)
+        resultado["erro"] = type(exc).__name__
+        if str(codigo) == "429":
+            aviso = "O limite temporário do Google Gemini foi atingido. Tente novamente mais tarde."
+        elif str(codigo) == "402":
+            aviso = "O serviço de geração está indisponível por uma restrição de saldo ou acesso do fornecedor."
+        elif str(codigo) in ("401", "403"):
+            aviso = "O serviço de geração está com um problema de autenticação."
+        elif "timeout" in type(exc).__name__.lower():
+            aviso = "O modelo demorou mais que o esperado. Tente novamente em instantes."
         else:
-            aviso_usuario = (
-                "O serviço do modelo de linguagem está temporariamente indisponível. "
-                "Você pode tentar novamente em instantes ou ler diretamente as notícias recuperadas abaixo."
-            )
-
-        return {
-            "pergunta": pergunta.strip(),
-            "resposta": aviso_usuario,
-            "fontes_citadas": [],
-            "noticias_citadas": [],
-            "noticias_recuperadas": noticias_norm,
-            "status": "erro_api",
-            "modelo": modelo,
-            "versao_prompt": versao_prompt,
-            "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-            "erro": msg_erro,
-        }
-
-    # 5. Limpar Markdown residual, extrair identificadores citados e cruzar com a lista da Pessoa 1
-    texto_resposta = limpar_markdown_resposta(texto_resposta)
-    fontes_citadas = extrair_fontes_citadas(texto_resposta, noticias_norm)
-    mapa_noticias = {n["identificador_rag"]: n for n in noticias_norm}
-    noticias_citadas = [mapa_noticias[ident] for ident in fontes_citadas]
-
-    return {
-        "pergunta": pergunta.strip(),
-        "resposta": texto_resposta,
-        "fontes_citadas": fontes_citadas,
-        "noticias_citadas": noticias_citadas,
-        "noticias_recuperadas": noticias_norm,
-        "status": "ok",
-        "modelo": modelo,
-        "versao_prompt": versao_prompt,
-        "tempo_resposta_segundos": round(time.perf_counter() - inicio, 3),
-        "erro": None,
-    }
+            aviso = "O serviço de geração está temporariamente indisponível."
+        return finalizar("erro_api", aviso + " Você pode consultar as notícias abaixo.")
+    refs = dados["cited_refs"]
+    resultado["fontes_citadas"] = refs
+    resultado["noticias_citadas"] = [n for n in noticias_norm if n["identificador_rag"] in refs]
+    return finalizar("ok" if dados["status"] == "answered" else "insuficiente", dados["answer"])
 
 
 def responder_com_rag(
     pergunta: str,
     k: int = 5,
     metodo_busca: str = "tfidf_hibrido",
-    versao_prompt: str = "v2",
+    versao_prompt: str = "v4",
     api_key: Optional[str] = None,
     modelo: str = MODELO_PADRAO,
 ) -> Dict[str, Any]:
@@ -470,7 +411,7 @@ if __name__ == "__main__":
     for p in perguntas_demo:
         print("=" * 85)
         print(f"PERGUNTA: {p}")
-        resultado = responder_com_rag(p, k=5, versao_prompt="v2")
+        resultado = responder_com_rag(p, k=5, versao_prompt="v4")
         print(f"STATUS: {resultado['status']} | TEMPO: {resultado['tempo_resposta_segundos']}s")
         print(f"FONTES CITADAS: {resultado['fontes_citadas']}")
         print(f"RESPOSTA:\n{resultado['resposta']}\n")

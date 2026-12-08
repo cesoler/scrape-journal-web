@@ -26,9 +26,17 @@ export function ResultPanel({ state }: { state: AskState }) {
       )}
 
       {state.phase === 'error' && (
-        <Notice tone="danger" role="alert">
-          <strong>Não foi possível responder.</strong> {state.message}
-        </Notice>
+        <>
+          <Notice tone="danger" role="alert">
+            <strong>Não foi possível gerar a resposta.</strong> {state.message}
+          </Notice>
+          {state.sources.length > 0 && (
+            <div className="mt-6 grid gap-3">
+              <h2 className="text-lg font-semibold">Notícias recuperadas ({state.sources.length})</h2>
+              {state.sources.map((source) => <SourceCard key={source.ref} source={source} />)}
+            </div>
+          )}
+        </>
       )}
 
       {state.phase === 'success' && (
@@ -52,7 +60,7 @@ export function ResultPanel({ state }: { state: AskState }) {
           {state.data.sources.length > 0 && (
             <div className="mt-6">
               <h2 className="mb-2 text-lg font-semibold">
-                Notícias utilizadas ({state.data.sources.length})
+                Notícias recuperadas ({state.data.sources.length})
               </h2>
               <div className="grid gap-3">
                 {state.data.sources.map((s) => (

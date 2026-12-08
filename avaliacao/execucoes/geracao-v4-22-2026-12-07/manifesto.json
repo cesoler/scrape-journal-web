@@ -1,0 +1,24 @@
+{
+  "etapa": "rag",
+  "executado_em": "2026-12-07T21:30:41.164323-03:00",
+  "sha256": {
+    "backend/base.csv": "405064f400e688755f165c17f52399ca9d00c50e9c876b6b2bcc5dbbbf8fab3e",
+    "backend/recuperador.py": "09fb0170f11f60450d1cc316b95d1fd079b2a27d144973d1275642cf06dc17ac",
+    "backend/gerador_rag.py": "7cdb513d8603a7a9361f6cb983767a9a932ca20dfc2d86185aad3dda30596124",
+    "avaliacao/perguntas.json": "93e8c4603d08e4590707e3590214d9bcc2713e01b7f8ab8f7b3a6775f2fc93e6"
+  },
+  "nota": "Execução nova. Os arquivos históricos na raiz de avaliacao/ descrevem o prompt V2 e a implementação original. Para geração, confira a configuração do servidor nos metadados de cada resposta.",
+  "api_url": "https://scrape-journal-web.vercel.app",
+  "health": {
+    "status": "ok",
+    "total_noticias": 1368,
+    "periodo_inicio": "2026-06-22",
+    "periodo_fim": "2026-10-05",
+    "retrieval_method": "tfidf_hibrido",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v4",
+    "api_key_configurada": true
+  },
+  "tentativas_por_pergunta": 1,
+  "nota_versao": "Execução da versão publicada V4; os hashes registram a cópia local, que possui tratamento HTTP 402 adicional. O caminho de geração de respostas válidas usa o mesmo prompt e a mesma recuperação."
+}

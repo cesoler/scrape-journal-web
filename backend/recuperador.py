@@ -9,8 +9,7 @@ Responsabilidades deste módulo:
 3. Separar título e texto completo disponível (título + subtítulo) preservando o texto original
    para leitura pelo LLM (Pessoa 2) e exibição na interface (Pessoa 3).
 4. Implementar a busca e recuperação das Top-K notícias mais relevantes para uma pergunta,
-   suportando múltiplas estratégias (TF-IDF Híbrido Palavras+Caracteres, TF-IDF Clássico e
-   BERTimbau Semântico quando PyTorch/Transformers estiverem instalados).
+   com uma referência TF-IDF simples e uma combinação híbrida de palavras, lemas e caracteres.
 """
 
 from __future__ import annotations
@@ -154,9 +153,6 @@ def limpar_texto_para_busca(texto: str) -> str:
         t for t in tokens
         if t not in STOPWORDS_E_META_PERGUNTA and len(t) > 1
     ]
-    # Fallback: se a consulta inteira era formada por stopwords, mantém os tokens originais
-    if not tokens_filtrados:
-        return " ".join(tokens)
     return " ".join(tokens_filtrados)
 
 
@@ -183,14 +179,13 @@ def carregar_e_preparar_base(caminho_csv: str = CAMINHO_BASE_PADRAO) -> pd.DataF
     # 1. Preservar texto original (texto_bruto) e tratar registros vazios
     df["texto_original"] = (
         df["texto_bruto"]
-        .fillna(df.get("texto_limpo", ""))
         .fillna("")
         .astype(str)
         .str.strip()
     )
 
-    # Remove linhas cujo texto esteja vazio
-    df = df[df["texto_original"] != ""].copy()
+    # Não usar texto pré-processado como se fosse o original.
+    df = df[(df["texto_original"] != "") & df["id"].notna()].copy()
 
     # 2. Tratar duplicados preservando o primeiro registro e seu ID original
     df = df.drop_duplicates(subset=["id"], keep="first")
@@ -260,6 +255,12 @@ class RecuperadorNoticias:
         self.caminho_csv = caminho_csv
         self.df = carregar_e_preparar_base(caminho_csv)
 
+        # Referência simples: TF-IDF unigramas dos lemas exportados da Unidade 3,
+        # sem editoria, categoria, expansão ou n-gramas de caracteres.
+        self.vec_simples = TfidfVectorizer()
+        texto_referencia = self.df["texto_processado"].fillna("") if "texto_processado" in self.df else self.df["texto_original"]
+        self.mat_simples = self.vec_simples.fit_transform(texto_referencia)
+
         # Vetorizador 1: Palavras e bigramas no texto limpo sem stopwords/meta-termos
         self.vec_palavras = TfidfVectorizer(
             ngram_range=(1, 2),
@@ -310,6 +311,10 @@ class RecuperadorNoticias:
             ...
         ]
         """
+        if metodo not in ("tfidf_simples", "tfidf_hibrido"):
+            raise ValueError("Método de recuperação desconhecido.")
+        if isinstance(k, bool) or not isinstance(k, int) or not 1 <= k <= 10:
+            raise ValueError("k deve ser um inteiro entre 1 e 10.")
         if not pergunta or not str(pergunta).strip():
             return []
 
@@ -318,8 +323,8 @@ class RecuperadorNoticias:
             return []
 
         if metodo == "tfidf_simples":
-            v_pal = self.vec_palavras.transform([consulta_limpa])
-            similaridades = cosine_similarity(v_pal, self.mat_palavras)[0]
+            v_pal = self.vec_simples.transform([consulta_limpa])
+            similaridades = cosine_similarity(v_pal, self.mat_simples)[0]
         else:
             # Método padrão: TF-IDF Híbrido (50% palavras + 25% lemas + 25% radicais char_wb)
             consulta_expandida = expandir_termos_consulta(consulta_limpa)
@@ -339,7 +344,7 @@ class RecuperadorNoticias:
         resultados: List[Dict[str, Any]] = []
         for posicao, idx in enumerate(indices_ordenados, start=1):
             score = float(similaridades[idx])
-            if score < similaridade_minima:
+            if score <= 0 or score < similaridade_minima:
                 continue
 
             linha = self.df.iloc[idx]
