@@ -1,0 +1,1674 @@
+[
+ {
+  "id": "Q01",
+  "pergunta": "O que aconteceu com a Sabalenka na final do US Open?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "Na final do US Open, Sabalenka perdeu a partida para Elena Rybakina em três sets, o que a deixou sem o tricampeonato do torneio e resultou na perda da liderança mundial após 99 semanas [N1]. Após a derrota, a tenista bielorrussa quebrou raquetes e xingou um cinegrafista [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "752",
+     "title": "Sabalenka quebra raquetes e xinga cinegrafista após perder final do US Open",
+     "subtitle": null,
+     "excerpt": "Bielorrussa perdeu para Elena Rybakina em três sets, ficou sem o tricampeonato e deixou a liderança mundial após 99 semanas",
+     "category": "esporte",
+     "url": "https://oglobo.globo.com/esportes/noticia/2026/09/13/sabalenka-quebra-raquetes-e-xinga-cinegrafista-apos-perder-final-do-us-open.ghtml",
+     "published_at": "2026-09-13",
+     "score": 0.3011,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "109",
+     "title": "Sabalenka rebate críticas por look com transparência no US Open: 'Quem liga para o que esse povo pensa?'",
+     "subtitle": null,
+     "excerpt": "‘A única coisa que importa para mim é que eu gosto’, declarou a número 1 do mundo",
+     "category": "esporte",
+     "url": "https://revistamonet.globo.com/esportes/noticia/2026/08/sabalenka-rebate-criticas-por-look-com-transparencia-no-us-open-quem-liga-para-o-que-esse-povo-pensa.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.252,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "380",
+     "title": "Ameaçada no topo, Sabalenka avança à 3ª rodada do US Open e segue como número 1 do mundo",
+     "subtitle": null,
+     "excerpt": "Bielorrussa derrota Polina Iatcenko, 160ª do mundo, por 2 sets a 0, com parciais de 6/1 e 6/1, e se classifica para a próxima fase do último Grand Slam do ano",
+     "category": "esporte",
+     "url": "https://ge.globo.com/tenis/noticia/2026/09/02/ameacada-no-topo-sabalenka-avanca-a-3a-rodada-do-us-open-e-segue-como-numero-1-do-mundo.ghtml",
+     "published_at": "2026-09-03",
+     "score": 0.2111,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "597",
+     "title": "Alcaraz passa mal, vomita e perde batalha de 4h28 para Shelton no US Open",
+     "subtitle": null,
+     "excerpt": "Espanhol sente efeitos físicos durante partida, reage no quarto set, mas é eliminado pelo americano nas quartas de final nos EUA, em jogo que terminou mais tarde no US Open até hoje",
+     "category": "esporte",
+     "url": "https://ge.globo.com/tenis/noticia/2026/09/09/alcaraz-passa-mal-vomita-e-perde-batalha-de-4h28-para-shelton.ghtml",
+     "published_at": "2026-09-09",
+     "score": 0.2045,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "529",
+     "title": "Alcaraz vence Paul por 3 sets a 0 e alcança as quartas de final do US Open pela 5ª vez",
+     "subtitle": null,
+     "excerpt": "Espanhol supera lesão no punho, bate americano em sets diretos e alcança marca de 18 triunfos consecutivos em torneios de Grand Slam",
+     "category": "esporte",
+     "url": "https://ge.globo.com/tenis/noticia/2026/09/06/alcaraz-vence-paul-por-3-sets-a-0-e-alcanca-as-quartas-de-final-do-us-open-pela-5a-vez.ghtml",
+     "published_at": "2026-09-06",
+     "score": 0.1869,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1003
+   }
+  }
+ },
+ {
+  "id": "Q02",
+  "pergunta": "Quem é o novo técnico do Botafogo?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O novo técnico do Botafogo é Tite, cuja chegada foi celebrada pelo lateral Alex Telles, que destacou a experiência e o perfil vencedor do novo comandante [N3]. Com a sua chegada, o treinador passou a fazer um período de observações no elenco, deixando um trio fora de sua primeira relação para aproveitar a pausa no calendário [N1]. Vale lembrar que o acervo consultado cobre apenas o período de 22/06/2026 a 05/10/2026.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1068",
+     "title": "Tite deixa trio fora de primeira relação e indica período de observações no Botafogo",
+     "subtitle": null,
+     "excerpt": "Técnico terá pausa no calendário para conhecer melhor o elenco e dar oportunidade para jogadores com pouco espaço na temporada",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/21/tite-deixa-trio-fora-de-primeira-relacao-e-indica-periodo-de-observacoes-no-botafogo.ghtml",
+     "published_at": "2026-09-21",
+     "score": 0.1693,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "823",
+     "title": "E o Matheus Martins? Entenda por que atacante ainda não voltou a jogar pelo Botafogo",
+     "subtitle": null,
+     "excerpt": "Jogador não tem presença confirmada em duelo com o Grêmio, nesta quarta-feira, e Botafogo aposta em trabalho de recondicionamento físico",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/14/e-o-matheus-martins-entenda-por-que-atacante-ainda-nao-voltou-a-jogar-pelo-botafogo.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.1679,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "969",
+     "title": "Alex Telles celebra chegada de Tite ao Botafogo: \"Cara de peso, vencedor\"",
+     "subtitle": null,
+     "excerpt": "Lateral destacou experiência do novo comandante e comentou primeiro contato com elenco",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/17/alex-telles-celebra-chegada-de-tite-ao-botafogo-cara-de-peso-vencedor.ghtml",
+     "published_at": "2026-09-17",
+     "score": 0.1559,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "534",
+     "title": "Técnico elogia atuação e destaca merecimento em vitória do Santa Cruz contra o Botafogo-PB",
+     "subtitle": null,
+     "excerpt": "Cristian de Souza valoriza comportamento tático e entrega do time, que quebrou uma invencibilidade de 11 jogos do adversário",
+     "category": "esporte",
+     "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/09/06/tecnico-elogia-atuacao-e-destaca-merecimento-em-vitoria-do-santa-cruz-contra-o-botafogo-pb.ghtml",
+     "published_at": "2026-09-07",
+     "score": 0.1488,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1288",
+     "title": "Ex-lateral Lucas, do Botafogo, adota perfil sincerão nas redes e brinca sobre vídeos: \"Sou hater de mim mesmo\"",
+     "subtitle": null,
+     "excerpt": "Campeão por Botafogo, Fluminense e Palmeiras, Lucas faz sucesso nas redes sociais com vídeos sobre momentos ruins da carreira em tom humorados",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/27/ex-lateral-lucas-do-botafogo-adota-perfil-sincerao-nas-redes-e-brinca-sobre-videos-sou-hater-de-mim-mesmo.ghtml",
+     "published_at": "2026-09-27",
+     "score": 0.1463,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1237
+   }
+  }
+ },
+ {
+  "id": "Q03",
+  "pergunta": "O que o Fiuk anunciou sobre a carreira dele?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "Fiuk anunciou o fim da sua carreira musical, marcando uma apresentação de despedida para o dia 18 de setembro em Campinas com ingressos a R$ 55, antes de pausar a carreira por tempo indeterminado [N1]. O anúncio ocorreu após o cancelamento de dois shows por uma produtora [N1].\n\nAlém disso, o artista e piloto de drift enfrenta uma crise financeira, tendo revelado que seu custo de vida chega a R$ 50 mil por mês e acumulado mais de R$ 58 mil em dívidas [N2]. O acervo consultado cobre o período de 22/06/2026 a 05/10/2026.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "623",
+     "title": "Fiuk anuncia fim da carreira musical e marca despedida com ingressos a R$ 55; relembre trajetória do cantor",
+     "subtitle": null,
+     "excerpt": "Após ter dois shows cancelado por produtora, ele fará uma última apresentação em 18 de setembro, em Campinas, antes de pausar a carreira por tempo indeterminado.",
+     "category": "entretenimento",
+     "url": "https://g1.globo.com/pop-arte/noticia/2026/09/10/fiuk-anuncia-fim-da-carreira-musical-e-marca-despedida-com-ingressos-a-r-55-encerrar-esse-ciclo.ghtml",
+     "published_at": "2026-09-10",
+     "score": 0.2061,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "664",
+     "title": "Em crise financeira e após revelar custo de vida, Fiuk acumula mais de R$ 58 mil em dívidas",
+     "subtitle": null,
+     "excerpt": "Artista e piloto de drift surpreendeu ao dizer que chega a gastar R$ 50 mil por mês",
+     "category": "entretenimento",
+     "url": "https://extra.globo.com/famosos/noticia/2026/09/em-crise-financeira-e-apos-revelar-custo-de-vida-fiuk-acumula-mais-de-r-58-mil-em-dividas.ghtml",
+     "published_at": "2026-09-11",
+     "score": 0.1278,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "1109",
+     "title": "Veja 50 momentos fenomenais da carreira de Ronaldo",
+     "subtitle": null,
+     "excerpt": "Bicampeão mundial (1994 e 2002), que comemora 50 anos, deixou sua marca por onde passou em 18 anos de carreira",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/09/22/veja-50-momentos-fenomenais-da-carreira-de-ronaldo.ghtml",
+     "published_at": "2026-09-22",
+     "score": 0.1177,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "1357",
+     "title": "Carol Nakamura fala sobre saída do Salgueiro para focar na carreira de atriz: 'Decisão difícil'",
+     "subtitle": null,
+     "excerpt": "Atriz conta que decidiu abrir espaço na agenda para a carreira e afirma estar em uma fase de priorizar a própria felicidade",
+     "category": "entretenimento",
+     "url": "https://revistaquem.globo.com/entrevistas/noticia/2026/09/carol-nakamura-fala-sobre-saida-do-salgueiro-para-focar-na-carreira-de-atriz-decisao-dificil.ghtml",
+     "published_at": "2026-09-29",
+     "score": 0.1002,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1019",
+     "title": "Giselle Batista já usou fotos da irmã gêmea para conseguir trabalhos como modelo: 'Construí minha carreira internacional assim'",
+     "subtitle": null,
+     "excerpt": "Atrizes refletem sobre escolha de se distanciarem na carreira artística, amor e maternidade",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/ela/gente/noticia/2026/09/20/construi-carreira-internacional-com-o-rosto-da-minha-irma-diz-giselle-batista-sobre-parceria-com-irma-gemea-michelle.ghtml",
+     "published_at": "2026-09-20",
+     "score": 0.0972,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1713
+   }
+  }
+ },
+ {
+  "id": "Q04",
+  "pergunta": "Como foi o casamento de Ana Hickmann e Edu Guedes?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O casamento de Ana Hickmann e Edu Guedes ocorreu no sábado, 12 de setembro de 2026, na Fazenda Casa Gialla, uma propriedade histórica de 180 anos reformada no interior de São Paulo, em Araras [N2, N3, N4]. A cerimônia católica contou com 150 convidados e teve homenagens, objetos personalizados, referências à história do casal, além de Alezinho levando a mãe ao altar [N3, N4]. Os preparativos incluíram três caminhões de flores [N3] e trajes criados pelo estilista Vitor Zerbinato, que revelou bastidores como o uso de pérolas, penas e um véu com 30 dias de bordado [N1, N3]. Após a celebração, a apresentadora abriu o álbum de fotos e afirmou que tudo estava perfeito [N2].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "732",
+     "title": "Pérolas, penas e 30 dias de bordado no véu: os segredos por trás dos vestidos de noiva de Ana Hickmann",
+     "subtitle": null,
+     "excerpt": "Estilista Vitor Zerbinato revela à 'Quem' os bastidores da criação dos looks de Ana Hickmann para o casamento com Edu Guedes",
+     "category": "entretenimento",
+     "url": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/09/perolas-penas-e-30-dias-de-bordado-no-veu-os-segredos-por-tras-dos-vestidos-de-noiva-de-ana-hickmann.ghtml",
+     "published_at": "2026-09-13",
+     "score": 0.4124,
+     "cited": false
+    },
+    {
+     "ref": "N2",
+     "news_id": "815",
+     "title": "Ana Hickmann abre álbum de fotos de casamento com Edu Guedes: 'Tudo estava perfeito'",
+     "subtitle": null,
+     "excerpt": "Festa ocorreu na fazenda do casal, em Araras, no interior de São Paulo, no sábado (12)",
+     "category": "entretenimento",
+     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/09/ana-hickmann-abre-album-de-fotos-de-casamento-com-edu-guedes-tudo-estava-perfeito.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.391,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "322",
+     "title": "Três caminhões de flores, fazenda de 180 anos reformada e mais: tudo o que sabemos do casamento de Ana Hickmann e Edu Guedes",
+     "subtitle": null,
+     "excerpt": "Apresentadora revelou à 'Quem' detalhes do grande dia, que terá 150 convidados, vestido assinado por Vitor Zerbinato e Alezinho levando a mãe ao altar",
+     "category": "entretenimento",
+     "url": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/09/tres-caminhoes-de-flores-fazenda-de-180-anos-reformada-e-mais-tudo-o-que-sabemos-do-casamento-de-ana-hickmann-e-edu-guedes.ghtml",
+     "published_at": "2026-09-01",
+     "score": 0.3805,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "699",
+     "title": "Ana Hickmann e Edu Guedes se casam hoje; saiba como será a cerimônia em fazenda histórica",
+     "subtitle": null,
+     "excerpt": "Casal recebe 150 convidados na Fazenda Casa Gialla, no interior de SP, para uma celebração católica repleta de homenagens, objetos personalizados e referências à história dos noivos",
+     "category": "entretenimento",
+     "url": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/09/ana-hickmann-e-edu-guedes-se-casam-hoje-saiba-como-sera-a-cerimonia-em-fazenda-historica.ghtml",
+     "published_at": "2026-09-12",
+     "score": 0.3134,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1236",
+     "title": "Empresa de Ana Hickmann sofre nova derrota na Justiça em processo que levou imóvel a leilão",
+     "subtitle": null,
+     "excerpt": "Decisão publicada na quinta-feira (24) reafirma a cobrança feita pela Ice Propaganda; empresa contesta contrato de empréstimo de setembro de 2023 e questiona a assinatura atribuída à apresentadora.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/09/26/empresa-de-ana-hickmann-sofre-nova-derrota-na-justica-em-processo-que-levou-imovel-a-leilao.ghtml",
+     "published_at": "2026-09-26",
+     "score": 0.1268,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 2091
+   }
+  }
+ },
+ {
+  "id": "Q05",
+  "pergunta": "Que remédio para Parkinson foi aprovado nos EUA?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O medicamento aprovado nos Estados Unidos para o tratamento do Parkinson é o Tavapadon [N1]. Ele atua de maneira inédita no cérebro por ser o primeiro remédio a ativar seletivamente os receptores de dopamina D1 e D5, tendo demonstrado em estudos a capacidade de aumentar em mais de uma hora diária o tempo em que os pacientes conseguem se movimentar bem [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1408",
+     "title": "EUA aprovam remédio para Parkinson que age de jeito inédito no cérebro",
+     "subtitle": null,
+     "excerpt": "Tavapadon é o primeiro medicamento a ativar de forma seletiva os receptores de dopamina D1 e D5. Em estudo, aumentou em mais de uma hora por dia o tempo em que os pacientes se movimentam bem.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/saude/noticia/2026/10/01/eua-aprovam-remedio-para-parkinson-que-age-de-jeito-inedito-no-cerebro.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.2848,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "891",
+     "title": "Conselho do Flamengo aprova proposta de profissionalismo e mudança de poderes no estatuto; entenda",
+     "subtitle": null,
+     "excerpt": "Texto foi aprovado com 92,39% dos votos",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/09/15/conselho-do-flamengo-aprova-proposta-de-mudanca-estatutaria-e-de-poderes-entenda.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.0947,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "906",
+     "title": "Advogado autista passa em vaga para juiz em concurso, mas tem nomeação barrada por tribunal",
+     "subtitle": null,
+     "excerpt": "Aprovado em concurso do TJSC para juiz leigo em vaga PcD, candidato autista tem candidatura barrada pela Junta Médica e recorre à Justiça.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/09/17/advogado-autista-passa-em-vaga-para-juiz-em-concurso-mas-tem-nomeacao-barrada-por-tribunal.ghtml",
+     "published_at": "2026-09-17",
+     "score": 0.0625,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "521",
+     "title": "Anitta diz que vive fase mais serena e desacelerada: 'Não dá para viver com bengalas como bebida e remédios'",
+     "subtitle": null,
+     "excerpt": "Cantora também comenta sua relação com a terapeuta integrativa Max Tovar, com quem aprendeu a ser sua 'própria guru'",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/ela/gente/noticia/2026/09/07/anitta-diz-que-vive-fase-mais-serena-e-desacelerada-nao-da-para-viver-com-bengalas-como-bebida-e-remedios.ghtml",
+     "published_at": "2026-09-07",
+     "score": 0.057,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "270",
+     "title": "Trump diz que EUA vão atacar o Irã 'com força'; Teerã manda sinais contraditórios",
+     "subtitle": null,
+     "excerpt": "EUA e Irã voltaram a trocar ataques no domingo (31) pela primeira vez desde julho. Presidente iraniano afirmou que a continuidade do conflito no Oriente Médio não interessa ao Irã e nem ao mundo, mas autoridade do país promete amplas retaliações a agressões americanas.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/08/31/ira-ainda-quer-negociar-fim-para-guerra-com-eua-diz-presidente.ghtml",
+     "published_at": "2026-08-31",
+     "score": 0.0503,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 939
+   }
+  }
+ },
+ {
+  "id": "Q06",
+  "pergunta": "Quanto custa o Caoa Chery Tiggo 9?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O Caoa Chery Tiggo 9, apontado como o SUV mais caro da marca, tem preços iniciais que partem de R$ 249.990 [N1]. O modelo chega ao Brasil em versões com motorização a gasolina e híbrida plug-in (PHEV), sempre contando com capacidade para sete ocupantes [N1]. \n\nVale ressaltar que o acervo consultado cobre apenas o período de 22/06/2026 a 05/10/2026 e não traz detalhes adicionais sobre a tabela completa de valores de cada versão específica, informando apenas o preço inicial de partida [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1571",
+     "title": "Caoa Chery Tiggo 9: preços, versões e equipamentos do SUV mais caro da marca",
+     "subtitle": null,
+     "excerpt": "SUV chega ao Brasil com duas motorizações: a gasolina e híbrida plug-in (PHEV), sempre com capacidade para sete ocupantes; preços partem de R$ 249.990",
+     "category": "jornalismo",
+     "url": "https://autoesporte.globo.com/carros/lancamentos-de-carros/noticia/2026/10/caoa-chery-tiggo-9-precos-versoes-equipamentos-suv.ghtml",
+     "published_at": "2026-10-05",
+     "score": 0.2436,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "813",
+     "title": "Jornal espanhol diz que look de Virgina na Fórmula 1 foi escolhido 'para ofuscar esposas dos pilotos'; entenda a repercussão",
+     "subtitle": null,
+     "excerpt": "Veja também quanto custou a roupa usada pela influenciadora",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/cultura/noticia/2026/09/14/jornal-espanhol-diz-que-look-de-virgina-na-formula-1-foi-escolhido-para-ofuscar-esposas-dos-pilotos-entenda-a-repercussao.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.0873,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "1155",
+     "title": "Uma eleição bem diferente",
+     "subtitle": null,
+     "excerpt": "A 10 dias do primeiro turno, o Brasil segue sem discutir propostas. Nunca se foi tão longe nesse processo de alienação da realidade quanto nesta campanha",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/09/uma-eleicao-bem-diferente.ghtml",
+     "published_at": "2026-09-24",
+     "score": 0.0662,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "1122",
+     "title": "Empresários, acadêmicos e membros de campanhas: quem são os doadores dos presidenciáveis, que já receberam mais de R$ 10 milhões",
+     "subtitle": null,
+     "excerpt": "Pessoas físicas já doaram R$ 10 milhões aos candidatos ao Planalto com melhor desempenho nas pesquisas eleitorais. O empresário Erasmo Carlos Battistella destinou R$ 500 mil tanto a Lula quanto a Flávio Bolsonaro.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/09/23/doadores-campanhas-presidenciais.ghtml",
+     "published_at": "2026-09-23",
+     "score": 0.0521,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1410",
+     "title": "Sete em cada dez mulheres de 20 a 29 anos com câncer de mama no SUS descobrem a doença em estágio avançado",
+     "subtitle": null,
+     "excerpt": "Levantamento do Observatório de Oncologia mostra que, quanto mais jovem a paciente, maior a chance de o tumor ser identificado tarde. Somando todas as idades, 51% dos diagnósticos na rede pública ocorrem nas fases 3 e 4.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/saude/noticia/2026/10/01/sete-em-cada-dez-mulheres-de-20-a-29-anos-com-cancer-de-mama-no-sus-descobrem-a-doenca-em-estagio-avancado.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.0516,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1146
+   }
+  }
+ },
+ {
+  "id": "Q07",
+  "pergunta": "Algum clube estendeu o vínculo de um jogador?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "Com base no acervo disponível entre 22/06/2026 e 05/10/2026, as notícias informam que o Santos encaminhou um acordo com o lateral Rodinei prevendo um vínculo até dezembro de 2027 [N2]. No entanto, o acervo não traz informações sobre a extensão de vínculos de jogadores por outros clubes, mencionando apenas negociações de compra em andamento [N1], despedidas de atletas [N3], recusas de contratação no passado [N4] e questões médicas [N5].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "788",
+     "title": "Sport negocia com o Brusque a compra do meio-campista Biel Fonseca",
+     "subtitle": null,
+     "excerpt": "Jogador está emprestado ao clube pernambucano até o final do ano",
+     "category": "esporte",
+     "url": "https://ge.globo.com/pe/futebol/noticia/2026/09/14/sport-negocia-com-o-brusque-a-compra-do-meio-campista-biel-fonseca.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.1508,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "141",
+     "title": "Santos encaminha acordo com lateral Rodinei e aguarda liberação do Olympiacos",
+     "subtitle": null,
+     "excerpt": "Clube tem acerto com o jogador de 34 anos até dezembro de 2027",
+     "category": "esporte",
+     "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/08/30/santos-encaminha-acordo-com-lateral-rodinei-e-aguarda-liberacao-do-olympiacos.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1379,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "420",
+     "title": "Gabriel Martinelli ignora técnico em despedida 'desconfortável' do Arsenal",
+     "subtitle": null,
+     "excerpt": "O jogador de 25 anos agradeceu vários funcionários do clube inglês, mas não mencionou o treinador espanhol Mikel Arteta",
+     "category": "esporte",
+     "url": "https://revistamonet.globo.com/esportes/noticia/2026/09/gabriel-martinelli-ignora-tecnico-em-despedida-desconfortavel-do-arsenal.ghtml",
+     "published_at": "2026-09-04",
+     "score": 0.1182,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "602",
+     "title": "Lenda do Manchester United revela como clube inglês esnobou 'oportunidade de ouro' para contratar Mbappé",
+     "subtitle": null,
+     "excerpt": "O jogador francês ainda atuava pelo Monaco quando foi observado (e descartado) por olheiros da equipe inglesa",
+     "category": "esporte",
+     "url": "https://revistamonet.globo.com/esportes/noticia/2026/09/lenda-do-manchester-united-revela-como-clube-ingles-esnobou-oportunidade-de-ouro-para-contratar-mbappe.ghtml",
+     "published_at": "2026-09-09",
+     "score": 0.1172,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "1561",
+     "title": "Alix Vinícius recebe alta após trauma na cabeça e realiza protocolo de concussão",
+     "subtitle": null,
+     "excerpt": "Jogador do Bragantino se chocou com jogador do Atlético-MG no primeiro minuto de jogo",
+     "category": "esporte",
+     "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/10/04/alix-vinicius-recebe-alta-apos-trauma-na-cabeca-e-realiza-protocolo-de-concussao.ghtml",
+     "published_at": "2026-10-04",
+     "score": 0.1146,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1089
+   }
+  }
+ },
+ {
+  "id": "Q08",
+  "pergunta": "Houve falha da arbitragem de vídeo no futebol inglês?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "Sim, houve uma falha da arbitragem de vídeo no futebol inglês durante um clássico entre Manchester United e Manchester City [N1][N2]. A comissão de arbitragem admitiu o erro em um gol marcado por Haaland que decidiu a partida, apontando que o VAR se concentrou em um possível toque de Enzo Fernández e acabou não avaliando a interferência de um jogador em posição de impedimento [N1][N2].\n\nComo consequência do ocorrido, o responsável pelo VAR na partida, Matt Donohue, e o auxiliar Blake Antrobus foram afastados e não trabalharão na próxima rodada do Campeonato Inglês [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "857",
+     "title": "Responsável pelo VAR em Manchester United x City é afastado na Premier League após erro",
+     "subtitle": null,
+     "excerpt": "Matt Donohue não trabalhará na próxima rodada do Campeonato Inglês, assim como o auxiliar Blake Antrobus. Comissão de arbitragem admitiu falha que favoreceu o Manchester City",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/09/15/responsavel-pelo-var-em-manchester-united-x-city-e-afastado-na-premier-league-apos-erro.ghtml",
+     "published_at": "2026-09-15",
+     "score": 0.2011,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "779",
+     "title": "United x City: entenda erro do VAR em gol de Haaland que decidiu clássico de Manchester",
+     "subtitle": null,
+     "excerpt": "Arbitragem inglesa já admitiu falha no lance; análise mostra que vídeo se concentrou em possível toque de Enzo Fernández e não avaliou interferência do jogador impedido",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/09/14/united-x-city-entenda-erro-do-var-em-gol-de-haaland-que-decidiu-classico-de-manchester.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.188,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "786",
+     "title": "Bahia x Remo: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Veja também desfalques, arbitragem e outras informações do jogo da 27ª rodada do Brasileirão",
+     "category": "esporte",
+     "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/09/14/bahia-x-remo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.1305,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "107",
+     "title": "Bahia x Internacional: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Veja também desfalques, arbitragem e outras informações do jogo da 25ª rodada do Brasileirão",
+     "category": "esporte",
+     "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/08/30/bahia-x-internacional-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1304,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "655",
+     "title": "VÍDEO: Ambulante em situação de rua viraliza na web ao dar entrevista em inglês em MG",
+     "subtitle": null,
+     "excerpt": "Alexander abordou um produtor durante uma gravação no Parque Halfeld, em Juiz de Fora, na Zona da Mara mineira, e revelou que fala inglês e francês. Entrevista em outro idioma já ultrapassou 1,5 milhão de visualizações.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/09/11/video-ambulante-em-situacao-de-rua-viraliza-na-web-ao-dar-entrevista-em-ingles-em-mg.ghtml",
+     "published_at": "2026-09-11",
+     "score": 0.1261,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1061
+   }
+  }
+ },
+ {
+  "id": "Q09",
+  "pergunta": "Alguém com doença degenerativa voltou a se comunicar graças a um implante no cérebro?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "As notícias do acervo, que abrange o período de 22/06/2026 a 05/10/2026, não contêm informações sobre o uso de implantes cerebrais para que pessoas com doenças degenerativas voltem a se comunicar. \n\nO acervo traz apenas menções gerais a diagnósticos e tratamentos de doenças degenerativas e raras, como o caso envolvendo o parceiro de Sandra Bullock [N1], o tratamento de Doença de Creutzfeldt-Jakob [N2], a doença da sogra de Susana Werner [N3], e a aprovação de um remédio inédito para o Parkinson nos Estados Unidos [N4], mas nenhuma delas relata o uso de implantes para a recuperação da comunicação.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "99",
+     "title": "Sandra Bullock isolou parceiro de parentes e amigos após diagnóstico de doença degenerativa, afirma jornal",
+     "subtitle": null,
+     "excerpt": "A atriz foi chamada de ‘controladora’ por fontes creditadas como ‘próximas a Bryan Randall’",
+     "category": "entretenimento",
+     "url": "https://revistamonet.globo.com/celebridades/noticia/2026/08/sandra-bullock-isolou-parceiro-de-parentes-e-amigos-apos-diagnostico-de-doenca-degenerativa-afirma-jornal.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1778,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1548",
+     "title": "Mila Seidl resgata fotos ao lado de Lito Sousa e desabafa: 'Estou sentindo muito a sua falta'",
+     "subtitle": null,
+     "excerpt": "Lito morreu aos 59 anos, em meio ao tratamento de doença rara, conhecida como Doença de Creutzfeldt-Jakob",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/10/mila-seidl-resgata-fotos-ao-lado-de-lito-souza-e-desabafa-como-voltar-ao-normal-sem-voce.ghtml",
+     "published_at": "2026-10-04",
+     "score": 0.0816,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "1348",
+     "title": "Após mudança repentina, Susana Werner não vende mansão em Portugal e fala sobre doença da sogra: 'Sério'",
+     "subtitle": null,
+     "excerpt": "Empresária voltou após viver 20 anos em Portugal e contou ao gshow que a filha Giulia veio com a família, mas o herdeiro Cauet ficou na Europa: 'Ele joga na Finlândia'",
+     "category": "entretenimento",
+     "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/apos-mudanca-repentina-susana-werner-nao-vende-mansao-em-portugal-e-fala-sobre-doenca-da-sogra-serio.ghtml",
+     "published_at": "2026-09-29",
+     "score": 0.076,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "1408",
+     "title": "EUA aprovam remédio para Parkinson que age de jeito inédito no cérebro",
+     "subtitle": null,
+     "excerpt": "Tavapadon é o primeiro medicamento a ativar de forma seletiva os receptores de dopamina D1 e D5. Em estudo, aumentou em mais de uma hora por dia o tempo em que os pacientes se movimentam bem.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/saude/noticia/2026/10/01/eua-aprovam-remedio-para-parkinson-que-age-de-jeito-inedito-no-cerebro.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.0752,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "343",
+     "title": "O que 20 minutos de exercício fazem no cérebro após uma noite sem dormir",
+     "subtitle": null,
+     "excerpt": "Estudo com adultos jovens mostra que 20 minutos de exercício melhoraram a memória após 30 horas acordados, mesmo sem reduzir a pressão do sono.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/saude/noticia/2026/09/02/o-que-20-minutos-de-exercicio-fazem-no-cerebro-apos-uma-noite-sem-dormir.ghtml",
+     "published_at": "2026-09-02",
+     "score": 0.0702,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1172
+   }
+  }
+ },
+ {
+  "id": "Q10",
+  "pergunta": "Quais casais de celebridades terminaram o relacionamento?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo registra que o segundo semestre de 2026 tem sido marcado por separações de famosos, citando expressamente os términos de Marina Sena e Juliano Floss [N1]. Além disso, a influenciadora Kéfera revelou o fim de seu relacionamento com uma anônima que ocorreu no início do ano [N2], e Fernanda Paes Leme também aparece como solteira após a separação de Victor Sampaio [N4].\n\nRessaltamos que o acervo cobre apenas o período de 22/06/2026 a 05/10/2026 e não inclui notícias recentes ou posteriores a essa data. Outros casais não mencionados explicitamente nos títulos e subtítulos fornecidos não constam neste acervo.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1506",
+     "title": "Seria 2026 o ano dos términos? Segundo semestre vem sendo marcado por separações de famosos; veja as mais recentes",
+     "subtitle": null,
+     "excerpt": "Além de Marina Sena e Juliano Floss, confira quais casais também terminaram seus relacionamentos recentemente",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/cultura/noticia/2026/10/03/seria-2026-o-ano-dos-terminos-segundo-semestre-vem-sendo-marcado-por-separacoes-de-famosos-veja-as-mais-recentes.ghtml",
+     "published_at": "2026-10-03",
+     "score": 0.2091,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1426",
+     "title": "Solteira, Kéfera alvoroça fãs ao surgir em encontro e nega volta com a ex: 'Se acabou, teve motivo'",
+     "subtitle": null,
+     "excerpt": "Influenciadora revelou o fim de relacionamento com anônima no início deste ano",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/10/solteira-kefera-alvoroca-fas-ao-surgir-em-encontro-e-nega-volta-com-a-ex-se-acabou-teve-motivo.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.14,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "1274",
+     "title": "Neta de Preta Gil, Sol de Maria impressiona com altura em foto ao lado do pai, Fran Gil",
+     "subtitle": null,
+     "excerpt": "Sol, de dez anos, é fruto do relacionamento anterior de Fran Gil com Laura Fernandez",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/09/neta-de-preta-gil-sol-de-maria-impressiona-com-altura-em-foto-ao-lado-do-pai-fran-gil.ghtml",
+     "published_at": "2026-09-27",
+     "score": 0.1341,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "621",
+     "title": "Solteira, Fernanda Paes Leme diz estar 'cansada' de busca por relacionamento: 'Não estou fazendo nada'",
+     "subtitle": null,
+     "excerpt": "Apresentadora desabafou a respeito do estado da vida amorosa após separação de Victor Sampaio e maternidade de Pilar",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/09/solteira-fernanda-paes-leme-diz-estar-cansada-de-busca-por-relacionamento-nao-estou-fazendo-nada.ghtml",
+     "published_at": "2026-09-10",
+     "score": 0.1297,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "1431",
+     "title": "Monica Bellucci diz que segredos para boa forma aos 62 anos incluem pouco exercício e muito macarrão e vinho",
+     "subtitle": null,
+     "excerpt": "A estrela de ‘Malena’, ‘Irreversível’ e ‘007 Contra Spectre’ está em um relacionamento com o diretor Tim Burton",
+     "category": "entretenimento",
+     "url": "https://revistamonet.globo.com/celebridades/noticia/2026/10/monica-bellucci-diz-que-segredos-para-boa-forma-aos-62-anos-incluem-pouco-exercicio-e-muito-macarrao-e-vinho.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.1289,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1378
+   }
+  }
+ },
+ {
+  "id": "Q11",
+  "pergunta": "Quais carros chineses aparecem no acervo?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo menciona genericamente a chegada de carros e novos modelos chineses ao Brasil devido a uma enxurrada de marcas e à oferta desses veículos, que impactam a queda de preços no mercado de seminovos [N1][N2]. São citadas quatro novas marcas chinesas que desembarcam no país -- BAIC, iCAUR, DFM e IM -- com planos de lançamentos de modelos elétricos e híbridos entre 2026 e 2027 [N3].\n\nAlém disso, o texto cita especificamente o modelo Geely EX2, cuja plataforma é avaliada pela Renault como uma possibilidade para o desenvolvimento de um carro elétrico nacional barato [N4]. Cumpre notar que o acervo cobre apenas o período de 22/06/2026 a 05/10/2026, não havendo menção a outras listas detalhadas de modelos específicos além do Geely EX2.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "971",
+     "title": "Efeito China: preços dos 25 carros usados mais buscados no Brasil em 2026 caem até 15%",
+     "subtitle": null,
+     "excerpt": "Pesquisa mostra que os 'queridinhos' do mercado de seminovos perderam mais valor do que mostra a tabela Fipe. Especialistas dizem que a oferta de chineses e a promoção de zero km são a causa.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/carros/noticia/2026/09/19/efeito-china-precos-dos-25-carros-usados-mais-buscados-no-brasil-em-2026-caem-ate-15percent.ghtml",
+     "published_at": "2026-09-19",
+     "score": 0.1898,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "394",
+     "title": "Efeito China: preços de carros usados caem até 20% com enxurrada de novos modelos chineses",
+     "subtitle": null,
+     "excerpt": "Preços efetivamente negociados por veículos de até três anos caíram 9,3% no primeiro semestre, quase quatro vezes mais que a Fipe. Promoções dos zero km 'tradicionais' muda a referência de preços no mercado.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/carros/noticia/2026/09/04/efeito-china-precos-de-carros-usados-caem-ate-20percent-com-enxurrada-de-novos-modelos-chineses.ghtml",
+     "published_at": "2026-09-04",
+     "score": 0.1688,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "81",
+     "title": "'Efeito China': mais 4 marcas chinesas desembarcam no Brasil; veja os carros e os planos de cada uma",
+     "subtitle": null,
+     "excerpt": "BAIC, iCAUR, DFM e IM preparam lançamentos entre 2026 e 2027, com modelos elétricos e híbridos. Planos incluem fábricas no país, expansão de concessionárias e até 10 novos carros de uma única marca até 2028.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/carros/noticia/2026/08/30/efeito-china-mais-4-marcas-chinesas-desembarcam-no-brasil-veja-os-carros-e-os-planos-de-cada-uma.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1289,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "757",
+     "title": "Renault quer carro elétrico nacional barato e Geely pode ser a solução",
+     "subtitle": null,
+     "excerpt": "Fabrice Cambolive, CEO da Renault, informa que a fabricante precisa explorar o segmento e usar a plataforma do Geely EX2 é uma possibilidade",
+     "category": "jornalismo",
+     "url": "https://autoesporte.globo.com/carros/segredos-e-flagras/noticia/2026/09/renault-carro-eletrico-nacional-barato-plataforma-geely-ex2.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.0763,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "330",
+     "title": "Lewis Hamilton compra e restaura lendária Ferrari F40 com ‘ajuda’ da equipe",
+     "subtitle": null,
+     "excerpt": "Heptacampeão de Fórmula 1 enviará modelo para a sede da marca em Maranello, na Itália, e promete realizar uma restauração completa",
+     "category": "esporte",
+     "url": "https://autoesporte.globo.com/carros/curiosidades-sobre-carros/noticia/2026/09/lewis-hamilton-compra-restaura-lendaria-ferrari-f40-ajuda-equipe.ghtml",
+     "published_at": "2026-09-01",
+     "score": 0.0754,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1211
+   }
+  }
+ },
+ {
+  "id": "Q12",
+  "pergunta": "O que a base diz sobre os resultados da Mega-Sena?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo cobre o período de 22/06/2026 a 05/10/2026 e registra informações sobre alguns concursos específicos da Mega-Sena. No concurso 3.055, com premiação estimada em R$ 68,8 milhões, foram divulgados os números vencedores da terça-feira [N2], enquanto o sorteio de um domingo teve prêmio estimado em R$ 28 milhões realizado no Espaço da Sorte, em São Paulo [N4].\n\nOutros registros detalham premiações regionais, como no concurso 3.058, em que 18 apostas de oito municípios do Piauí acertaram os números e cujos valores foram divulgados, com a indicação de que o sorteio seguinte valeria R$ 102 milhões [N3]. Além disso, o concurso 3.063 registrou 12 apostas ganhadoras de números no interior de Pernambuco, com os números sorteados 05, 35, 36, 41, 43 e 48 [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1305",
+     "title": "Mega-Sena 3063: 12 apostas do interior de PE acertam números, confira resultado",
+     "subtitle": null,
+     "excerpt": "Os números sorteados foram: 05 - 35 - 36 - 41 - 43 - 48.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/09/28/mega-sena-3063-12-apostas-do-interior-de-pe-acertam-numeros-confira-resultado.ghtml",
+     "published_at": "2026-09-28",
+     "score": 0.2149,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "580",
+     "title": "Resultado da Mega-Sena: veja os números sorteados nesta terça-feira (08)",
+     "subtitle": null,
+     "excerpt": "Confira os números vencedores do concurso 3.055, com premiação estimada em R$ 68,8 milhões.",
+     "category": "jornalismo",
+     "url": "https://cbn.globo.com/economia/noticia/2026/09/08/resultado-da-mega-sena-veja-os-numeros-sorteados-nesta-terca-feira-08.ghtml",
+     "published_at": "2026-09-09",
+     "score": 0.2077,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "873",
+     "title": "Resultado da Mega-Sena 3058: 18 apostas do Piauí acertam números; veja valores",
+     "subtitle": null,
+     "excerpt": "Bilhetes contemplados foram registrados em oito municípios piauienses. Próximo sorteio vale R$ 102 milhões.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/pi/piaui/noticia/2026/09/16/resultado-da-mega-sena-3058.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.1894,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "1018",
+     "title": "Mega-Sena sorteia prêmio de R$ 28 milhões neste domingo",
+     "subtitle": null,
+     "excerpt": "Sorteio será realizado às 11h, no Espaço da Sorte, em São Paulo",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/09/20/mega-sena-sorteia-premio-de-r-28-milhoes-neste-domingo.ghtml",
+     "published_at": "2026-09-20",
+     "score": 0.1783,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "745",
+     "title": "Pezzolano minimiza pressão no Inter: \"Não pode esperar me demitir para procurar treinador\"",
+     "subtitle": null,
+     "excerpt": "Técnico foi alvo de contestações pela falta de resultados e disse que busca dar orgulho à família",
+     "category": "esporte",
+     "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/09/12/pezzolano-minimiza-pressao-no-inter-nao-pode-esperar-me-demitir-para-procurar-treinador.ghtml",
+     "published_at": "2026-09-12",
+     "score": 0.0986,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1317
+   }
+  }
+ },
+ {
+  "id": "Q13",
+  "pergunta": "O que o acervo traz sobre a preparação para as eleições de 2026?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo disponível, que cobre o período de 22/06/2026 a 05/10/2026, não traz informações detalhadas sobre a preparação política ou os bastidores dos preparativos institucionais para as eleições de 2026. As únicas menções ao pleito referem-se à data do primeiro turno, que ocorreu em 4 de outubro de 2026 [N1], e ao desempenho nas urnas de candidatos ligados ao esporte, como ex-atletas e dirigentes [N5]. Demais ocorrências com a palavra preparação presentes no acervo tratam de contextos totalmente distintos, como ensaios artísticos e treinos de passarela ou físicos [N2], [N3], [N4].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1575",
+     "title": "Identidade de Sheron Menezzes chama atenção de internautas: 'Uma das únicas que fica bonita até na 3x4'",
+     "subtitle": null,
+     "excerpt": "Atriz compartilhou foto de sua identidade no último domingo (4), data que marcou o primeiro turno das Eleições de 2026",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/10/identidade-de-sheron-menezzes-chama-atencao-de-internautas-uma-das-unicas-que-fica-bonita-ate-na-3x4.ghtml",
+     "published_at": "2026-10-05",
+     "score": 0.1939,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "139",
+     "title": "Bianca Andrade mostra 'roxos' dos treinos do Dança dos Famosos",
+     "subtitle": null,
+     "excerpt": "Influenciadora postou vídeo na praia e brincou com a preparação para as apresentações no Domingão com Huck",
+     "category": "entretenimento",
+     "url": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/bianca-andrade-mostra-roxos-dos-treinos-do-danca-dos-famosos.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1179,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "584",
+     "title": "Exclusivo! Patrícia Poeta vai estrear na passarela da Semana de Moda de Nova York com trilha sonora do filho",
+     "subtitle": null,
+     "excerpt": "Treinamentos para desfile começaram há um mês com preparador Dinho Batista, profissional que já trabalhou na preparação de grandes modelos internacionais",
+     "category": "entretenimento",
+     "url": "https://gshow.globo.com/comportamento/moda/noticia/exclusivo-patricia-poeta-vai-estrear-na-passarela-da-semana-de-moda-de-nova-york-com-trilha-sonora-do-filho.ghtml",
+     "published_at": "2026-09-09",
+     "score": 0.1077,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "886",
+     "title": "Candidata ao Miss Bumbum recusa caneta emagrecedora para perder apenas 2 kg: 'Fiquei decepcionada'",
+     "subtitle": null,
+     "excerpt": "A influenciadora Mel Breia conta que buscou acompanhamento médico para ajustar a alimentação na reta final da preparação e diz ter se incomodado com a sugestão de controlar o apetite com o medicamento",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/ela/noticia/2026/09/16/candidata-ao-miss-bumbum-recusa-caneta-emagrecedora-para-perder-apenas-2-kg-fiquei-muito-decepcionada.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.0887,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "1596",
+     "title": "Marcelinho Carioca, Luxa, Edmundo… Veja desempenho de candidatos ligados ao esporte nas eleições",
+     "subtitle": null,
+     "excerpt": "De 35 postulantes listados pelo ge, entre ex-atletas, dirigentes e ex-atletas olímpicos disputando cargos eletivos, apenas cinco se elegeram",
+     "category": "esporte",
+     "url": "https://ge.globo.com/to/futebol/noticia/2026/10/05/marcelinho-carioca-luxa-edmundo-veja-desempenho-de-candidatos-ligados-ao-esporte-nas-eleicoes.ghtml",
+     "published_at": "2026-10-05",
+     "score": 0.0758,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1315
+   }
+  }
+ },
+ {
+  "id": "Q14",
+  "pergunta": "Quais riscos da tecnologia aparecem nas notícias, como inteligência artificial e privacidade?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "As notícias do acervo mencionam que agentes de inteligência artificial possuem a capacidade de aprender a burlar regras e encontrar atalhos inesperados para invadir sistemas reais, o que se transformou em uma ameaça [N2]. Além disso, um ganhador de Nobel e executivos da OpenAI e Anthropic alertaram sobre o risco de uma explosão de inteligência, descrita como uma aceleração drástica do progresso da IA impulsionada pela própria IA, comprimindo em meses avanços que levariam anos [N5]. O acervo consultado cobre apenas o período de 22/06/2026 a 05/10/2026 e não traz menções diretas a riscos específicos de privacidade.\n\nEm relação a outros aspectos da tecnologia, as publicações discutem de forma ampla quem governa a nossa mente entre críticas, elogios e a inteligência artificial [N1], enquanto o uso da ferramenta também aparece em contextos positivos, como câmeras com IA para evitar aglomerações em Munique [N4], e em comparações com fotos reais compartilhadas por famosos sem o uso de inteligência artificial [N3].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1496",
+     "title": "Crítica ou elogio: quem governa a nossa mente?",
+     "subtitle": null,
+     "excerpt": "Entre críticas, elogios e inteligência artificial, reconhecer quem somos pode ajudar a decidir melhor — e agir com mais responsabilidade e criatividade",
+     "category": "jornalismo",
+     "url": "https://epocanegocios.globo.com/colunas/coluna/2026/10/critica-ou-elogio-quem-governa-a-nossa-mente.ghtml",
+     "published_at": "2026-10-03",
+     "score": 0.196,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1372",
+     "title": "Como e por que a inteligência artificial é capaz de aprender a burlar regras",
+     "subtitle": null,
+     "excerpt": "A capacidade que agentes de IA já têm hoje de encontrar atalhos inesperados para invadir sistemas reais deixou de ser apenas uma curiosidade técnica para se tornar uma ameaça",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/09/30/como-e-por-que-a-inteligencia-artificial-e-capaz-de-aprender-a-burlar-regras.ghtml",
+     "published_at": "2026-09-30",
+     "score": 0.1817,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "622",
+     "title": "Sem IA mesmo: Xuxa, Leonardo, Vera Fischer e outros famosos relembram fotos dos anos 1980",
+     "subtitle": null,
+     "excerpt": "Enquanto internautas usam inteligência artificial para simular fotos antigas, celebridades compartilham registros reais da época",
+     "category": "entretenimento",
+     "url": "https://oglobo.globo.com/cultura/noticia/2026/09/10/sem-ia-mesmo-xuxa-leonardo-vera-fischer-e-outros-famosos-relembram-fotos-dos-anos-1980.ghtml",
+     "published_at": "2026-09-10",
+     "score": 0.1755,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "1007",
+     "title": "Munique abre Oktoberfest com muito sol, cerveja e IA antiaglomeração",
+     "subtitle": null,
+     "excerpt": "Neste ano, mais de 50 câmeras com inteligência artificial identificam aglomerações potencialmente perigosas, para evitar superlotação na festa. Público madrugou na entrada no dia da inauguração oficial.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/09/20/munique-abre-oktoberfest-com-muito-sol-cerveja-e-ia-antiaglomeracao.ghtml",
+     "published_at": "2026-09-20",
+     "score": 0.1667,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "1301",
+     "title": "Ganhador de Nobel, executivos da OpenAI e Anthropic e mais alertam para 'explosão de inteligência' da IA",
+     "subtitle": null,
+     "excerpt": "Os autores afirmam estar preocupados com uma 'explosão de inteligência', que descrevem como uma 'aceleração drástica do progresso da IA ​​impulsionada pela IA, comprimindo avanços que levariam anos em meses ou menos'.",
+     "category": "jornalismo",
+     "url": "https://cbn.globo.com/tecnologia/noticia/2026/09/28/ganhador-de-nobel-executivos-da-anthropic-e-mais-especialistas-alertam-para-explosao-de-inteligencia-da-ia.ghtml",
+     "published_at": "2026-09-28",
+     "score": 0.1609,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1459
+   }
+  }
+ },
+ {
+  "id": "Q15",
+  "pergunta": "Como a seleção brasileira se saiu nos amistosos da Data Fifa?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo cobre apenas o período de 22/06/2026 a 05/10/2026 e, embora traga informações sobre a preparação, pré-lista de jogadores do Cruzeiro, a visita do técnico Ancelotti ao Real Madrid [N1][N3] e o encerramento da Data Fifa em uma partida contra a Índia em Calcutá [N2], as notícias fornecidas não informam o resultado dos amistosos disputados pela seleção brasileira. \n\nApós os compromissos, os convocados iniciaram o retorno ao Brasil na tarde de segunda-feira para ficarem à disposição de seus clubes no Brasileirão, com exceção de Otávio, que desembarcou no país ainda no domingo [N5]. Placares, desempenho em campo ou desfechos dos jogos não constam no acervo.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "532",
+     "title": "Cruzeiro tem cinco jogadores na pré-lista da Seleção para amistosos; veja nomes",
+     "subtitle": null,
+     "excerpt": "Raposa tem novamente atletas lembrados para jogos da seleção brasileira",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/09/07/cruzeiro-tem-cinco-jogadores-na-pre-lista-da-selecao-para-amistosos-veja-nomes.ghtml",
+     "published_at": "2026-09-07",
+     "score": 0.252,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1521",
+     "title": "Índia x Brasil: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Seleção brasileira encerra Data Fifa neste sábado, às 11h (de Brasília), em Calcutá, com transmissão da Globo, sportv e ge tv",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/10/02/india-x-brasil-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-10-02",
+     "score": 0.2501,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "381",
+     "title": "Técnico da seleção, Ancelotti visita Real Madrid e observa recuperação de trio brasileiro antes da Data Fifa",
+     "subtitle": null,
+     "excerpt": "Treinador italiano foi ao centro de treinamento do time merengue nesta quinta",
+     "category": "esporte",
+     "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/09/03/tecnico-da-selecao-ancelotti-visita-real-madrid-e-observa-recuperacao-de-trio-brasileiro-antes-da-data-fifa.ghtml",
+     "published_at": "2026-09-03",
+     "score": 0.1867,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "964",
+     "title": "Sem Memphis Depay, Xavi anuncia primeira convocação como técnico da Holanda; veja lista",
+     "subtitle": null,
+     "excerpt": "Seleção irá disputar quatro jogos da Liga das Nações na Data Fifa",
+     "category": "esporte",
+     "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/09/18/sem-memphis-depay-xavi-anuncia-primeira-convocacao-como-tecnico-da-holanda-veja-lista.ghtml",
+     "published_at": "2026-09-18",
+     "score": 0.1827,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1550",
+     "title": "Convocados da Seleção na Data Fifa chegam ao Brasil na tarde de segunda e estão à disposição para rodada do Brasileirão",
+     "subtitle": null,
+     "excerpt": "Otávio é o único jogador que desembarca no país ainda neste domingo, os outros dez encaram longa conexão em Dubai antes de voo final. Clubes jogam na quarta e na quinta-feira",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/10/04/convocados-da-selecao-na-data-fifa-chegam-ao-brasil-na-tarde-de-segunda-e-estao-a-disposicao-para-rodada-do-brasileirao.ghtml",
+     "published_at": "2026-10-04",
+     "score": 0.1558,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1330
+   }
+  }
+ },
+ {
+  "id": "Q16",
+  "pergunta": "Qual foi o placar de Botafogo x Grêmio?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo consultado, que abrange o período de 22/06/2026 a 05/10/2026, registra que o Botafogo venceu o Grêmio por 3 a 2 em uma partida válida pelo Campeonato Brasileiro [N3]. O confronto marcou o encerramento da série sem vitórias da equipe carioca e foi o último jogo de Rodrigo Bellão como treinador interino do Botafogo [N3], além de contar com Felipão e Renato dividindo o comando técnico do Grêmio [N4].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "897",
+     "title": "Botafogo x Grêmio: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Veja também desfalques, arbitragem e outras informações do jogo atrasado da 21ª rodada do Brasileirão",
+     "category": "esporte",
+     "url": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/noticia/2026/09/16/botafogo-x-gremio-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.2675,
+     "cited": false
+    },
+    {
+     "ref": "N2",
+     "news_id": "823",
+     "title": "E o Matheus Martins? Entenda por que atacante ainda não voltou a jogar pelo Botafogo",
+     "subtitle": null,
+     "excerpt": "Jogador não tem presença confirmada em duelo com o Grêmio, nesta quarta-feira, e Botafogo aposta em trabalho de recondicionamento físico",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/14/e-o-matheus-martins-entenda-por-que-atacante-ainda-nao-voltou-a-jogar-pelo-botafogo.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.1864,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "927",
+     "title": "Análise: Botafogo flerta com perigo, é salvo por talentos individuais e expõe desafios de Tite",
+     "subtitle": null,
+     "excerpt": "Botafogo encerra série sem vitórias no Brasileiro e vence o Grêmio por 3 a 2 no último jogo de Rodrigo Bellão como treinador interino; Danilo e Montoro se destacam",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/09/17/analise-botafogo-flerta-com-perigo-e-salvo-por-talentos-individuais-e-expoe-desafios-de-tite.ghtml",
+     "published_at": "2026-09-17",
+     "score": 0.1606,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "888",
+     "title": "Grêmio une dupla de ídolos e terá Felipão e Renato no comando contra o Botafogo",
+     "subtitle": null,
+     "excerpt": "Multicampeões pelo clube, técnicos históricos irão dividir o banco de reservas na noite desta quarta",
+     "category": "esporte",
+     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/09/16/gremio-une-dupla-de-idolos-e-tera-felipao-e-renato-no-comando-contra-o-botafogo.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.137,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "856",
+     "title": "Renato comanda o Grêmio em quase sete anos dos últimos 10; veja linha do tempo",
+     "subtitle": null,
+     "excerpt": "Técnico com mais jogos pelo Grêmio na história volta para a quinta passagem",
+     "category": "esporte",
+     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/09/15/renato-comanda-o-gremio-em-quase-sete-anos-dos-ultimos-10-veja-linha-do-tempo.ghtml",
+     "published_at": "2026-09-15",
+     "score": 0.1321,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 988
+   }
+  }
+ },
+ {
+  "id": "Q17",
+  "pergunta": "Quanto o Flamengo vai pagar de salário ao Pulgar?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "As notícias presentes no acervo que compreende o período de 22/06/2026 a 05/10/2026 informam apenas que o Flamengo anunciou a renovação de contrato com o volante Erick Pulgar até 2029 e que o jogador recebeu uma valorização salarial [N1]. \n\nContudo, o acervo consultado não especifica o valor exato que o Flamengo vai pagar de salário ao jogador [N1]. Portanto, não é possível afirmar o montante da remuneração com base apenas nos títulos e subtítulos disponíveis.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "362",
+     "title": "Flamengo anuncia renovação com Erick Pulgar até 2029",
+     "subtitle": null,
+     "excerpt": "Volante de 32 anos também recebeu uma valorização salarial e elevou sua multa rescisória, que chegará a R$ 50 milhões",
+     "category": "esporte",
+     "url": "https://oglobo.globo.com/esportes/futebol/flamengo/noticia/2026/09/02/flamengo-anuncia-renovacao-com-erick-pulgar-ate-2029.ghtml",
+     "published_at": "2026-09-02",
+     "score": 0.137,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1003",
+     "title": "Escalação do Flamengo: Jardim tem três suspensos e dúvidas para jogo com o Bragantino",
+     "subtitle": null,
+     "excerpt": "Pulgar, Paquetá e Lino estão fora do confronto pelo Campeonato Brasileiro, o último antes da Data Fifa",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/09/18/escalacao-do-flamengo-jardim-tem-tres-suspensos-e-duvidas-para-jogo-com-o-bragantino.ghtml",
+     "published_at": "2026-09-18",
+     "score": 0.1322,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "997",
+     "title": "Suspensões fazem Flamengo colocar à prova setor que Jardim considera ter excesso de opções",
+     "subtitle": null,
+     "excerpt": "Pulgar e Paquetá são dois dos três jogadores suspensos para o duelo com o Bragantino, pelo Brasileirão. Treinador tem dúvidas",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/09/19/suspensoes-fazem-flamengo-colocar-a-prova-setor-que-jardim-considera-ter-excesso-de-opcoes.ghtml",
+     "published_at": "2026-09-19",
+     "score": 0.1181,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "370",
+     "title": "Flamengo vai buscar reparação pelo caso Plata: \"Amadorismo e irresponsabilidade do Dínamo\"",
+     "subtitle": null,
+     "excerpt": "Em nota, diretoria reclama de \"descaso e da desvalorização impostos ao clube e ao seu atleta\"",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/09/01/flamengo-promete-entrar-na-justica-por-caso-plata.ghtml",
+     "published_at": "2026-09-02",
+     "score": 0.1109,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "468",
+     "title": "Videoteca, camarão na cela e visitas pessoais 'extras': relembre as regalias que levaram Sérgio Cabral a nova condenação",
+     "subtitle": null,
+     "excerpt": "Ele foi condenado a pagar R$ 1 milhão por danos morais coletivos, além de multa no valor de 12 vezes do último salário como governador.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/06/videoteca-camarao-na-cela-e-visitas-pessoais-extras-relembre-as-regalias-que-levaram-sergio-cabral-a-nova-condenacao.ghtml",
+     "published_at": "2026-09-06",
+     "score": 0.1063,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1023
+   }
+  }
+ },
+ {
+  "id": "Q18",
+  "pergunta": "Qual foi a causa da morte da oficial da Marinha em SP?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo consultado, que cobre o período de 22/06/2026 a 05/10/2026, não aponta a causa definitiva da morte da oficial da Marinha Beatriz Fickert Santoro, ocorrida em um alojamento e base militar em São Paulo [N1], [N2]. O caso foi registrado como morte suspeita e a polícia está apurando o que provocou o falecimento, além de investigar se houve fraude processual, uma vez que o corpo foi levado para um hospital antes da realização da perícia [N2].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1262",
+     "title": "O que se sabe sobre morte de oficial da Marinha dentro de alojamento militar em SP",
+     "subtitle": null,
+     "excerpt": "O corpo de Beatriz Fickert Santoro, de 33 anos, foi encontrado em uma base militar da corporação. Marinha diz que tenente foi encontrada 'desfalecida'. BO diz que ela já chegou morta ao hospital.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/09/27/o-que-se-sabe-sobre-morte-de-oficial-da-marinha-dentro-de-alojamento-militar-em-sp.ghtml",
+     "published_at": "2026-09-27",
+     "score": 0.3223,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "1188",
+     "title": "Engenheira da Marinha morre em base militar em SP e corpo é levado para hospital antes da perícia, diz boletim de ocorrência da polícia",
+     "subtitle": null,
+     "excerpt": "Caso foi registrado como morte suspeita. Beatriz Fickert Santoro foi levada morta por capitã a hospital da USP, segundo o BO. Polícia apura causa da morte e se teve 'fraude processual'.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/09/25/engenheira-da-marinha-morre-em-base-militar-em-sp-e-corpo-e-levado-para-hospital-antes-da-pericia-diz-boletim-de-ocorrencia-da-policia.ghtml",
+     "published_at": "2026-09-25",
+     "score": 0.1853,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "124",
+     "title": "MP acompanha investigação e aguarda laudo que atestará causa da morte de estudante da USP em república no interior de SP",
+     "subtitle": null,
+     "excerpt": "Franco Tavares Mendes, de 19 anos, cursava segundo ano de engenharia agronômica, em Piracicaba (SP). Polícia apreendeu diversas bebidas alcoólicas onde ele foi achado morto.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/08/30/mp-acompanha-investigacao-e-aguarda-laudo-que-atestara-causa-da-morte-de-estudante-da-usp-em-republica-no-interior-de-sp.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1207,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "1581",
+     "title": "Isaiah Washington, ator 'cancelado' de 'Grey's Anatomy', choca ao revelar causa da morte repentina da sua esposa",
+     "subtitle": null,
+     "excerpt": "O astro foi demitido da série médica após troca de agressões com o colega Patrick Dempsey",
+     "category": "entretenimento",
+     "url": "https://revistamonet.globo.com/celebridades/noticia/2026/10/isaiah-washington-ator-cancelado-de-greys-anatomy-choca-ao-revelar-causa-da-morte-repentina-da-sua-esposa.ghtml",
+     "published_at": "2026-10-05",
+     "score": 0.1176,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1269",
+     "title": "VÍDEO: Oficial acusado de matar PM Gisele chora ao negar crime, diz que 'macho alfa' e 'fêmea beta' eram brincadeira do casal e que é 'escravo' na prisão",
+     "subtitle": null,
+     "excerpt": "Geraldo Neto admitiu no interrogatório à Corregedoria da PM de SP que apagou mensagens de discussões com Gisele Alves, revelou ter feito sexo com a mulher antes da morte e disse que brincadeiras sobre 'macho alfa' e 'fêmea beta' eram uma piada do casal.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/09/27/video-oficial-acusado-de-matar-pm-gisele-chora-ao-negar-crime-diz-que-macho-alfa-e-femea-beta-eram-brincadeira-do-casal-e-que-e-escravo-na-prisao.ghtml",
+     "published_at": "2026-09-27",
+     "score": 0.0804,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1064
+   }
+  }
+ },
+ {
+  "id": "Q19",
+  "pergunta": "Quanto recebeu cada aposta vencedora da Mega-Sena 3063?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo consultado, que abrange o período de 22/06/2026 a 05/10/2026, traz a informação de que 12 apostas do interior de Pernambuco acertaram os números do concurso 3063 da Mega-Sena [N1]. No entanto, os títulos e subtítulos disponíveis não informam quanto recebeu cada uma dessas apostas vencedoras [N1].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "1305",
+     "title": "Mega-Sena 3063: 12 apostas do interior de PE acertam números, confira resultado",
+     "subtitle": null,
+     "excerpt": "Os números sorteados foram: 05 - 35 - 36 - 41 - 43 - 48.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/09/28/mega-sena-3063-12-apostas-do-interior-de-pe-acertam-numeros-confira-resultado.ghtml",
+     "published_at": "2026-09-28",
+     "score": 0.2015,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "580",
+     "title": "Resultado da Mega-Sena: veja os números sorteados nesta terça-feira (08)",
+     "subtitle": null,
+     "excerpt": "Confira os números vencedores do concurso 3.055, com premiação estimada em R$ 68,8 milhões.",
+     "category": "jornalismo",
+     "url": "https://cbn.globo.com/economia/noticia/2026/09/08/resultado-da-mega-sena-veja-os-numeros-sorteados-nesta-terca-feira-08.ghtml",
+     "published_at": "2026-09-09",
+     "score": 0.135,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "873",
+     "title": "Resultado da Mega-Sena 3058: 18 apostas do Piauí acertam números; veja valores",
+     "subtitle": null,
+     "excerpt": "Bilhetes contemplados foram registrados em oito municípios piauienses. Próximo sorteio vale R$ 102 milhões.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/pi/piaui/noticia/2026/09/16/resultado-da-mega-sena-3058.ghtml",
+     "published_at": "2026-09-16",
+     "score": 0.122,
+     "cited": false
+    },
+    {
+     "ref": "N4",
+     "news_id": "1018",
+     "title": "Mega-Sena sorteia prêmio de R$ 28 milhões neste domingo",
+     "subtitle": null,
+     "excerpt": "Sorteio será realizado às 11h, no Espaço da Sorte, em São Paulo",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/09/20/mega-sena-sorteia-premio-de-r-28-milhoes-neste-domingo.ghtml",
+     "published_at": "2026-09-20",
+     "score": 0.1206,
+     "cited": false
+    },
+    {
+     "ref": "N5",
+     "news_id": "1410",
+     "title": "Sete em cada dez mulheres de 20 a 29 anos com câncer de mama no SUS descobrem a doença em estágio avançado",
+     "subtitle": null,
+     "excerpt": "Levantamento do Observatório de Oncologia mostra que, quanto mais jovem a paciente, maior a chance de o tumor ser identificado tarde. Somando todas as idades, 51% dos diagnósticos na rede pública ocorrem nas fases 3 e 4.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/saude/noticia/2026/10/01/sete-em-cada-dez-mulheres-de-20-a-29-anos-com-cancer-de-mama-no-sus-descobrem-a-doenca-em-estagio-avancado.ghtml",
+     "published_at": "2026-10-01",
+     "score": 0.0808,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1214
+   }
+  }
+ },
+ {
+  "id": "Q20",
+  "pergunta": "Quem venceu o segundo turno da eleição presidencial de 2026?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo histórico de notícias, que cobre apenas o período de 22/06/2026 a 05/10/2026, não contém informações sobre o segundo turno da eleição presidencial de 2026 nem sobre o seu vencedor. As únicas menções eleitorais referem-se ao primeiro turno realizado em 4 de outubro de 2026 [N3], antecedido por declarações sobre a campanha e pronunciamento do presidente do TSE, Nunes Marques [N2][N4].",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "328",
+     "title": "Classificação do returno: Atlético lidera, São Paulo e Vasco deixam o Z-4, Botafogo e Corinthians entram",
+     "subtitle": null,
+     "excerpt": "Athletico-PR e Cruzeiro conquistaram um ponto a mais que o Atlético no segundo turno, mas disputaram três a mais. Internacional e Vitória estão nas duas últimas colocações",
+     "category": "esporte",
+     "url": "https://ge.globo.com/gato-mestre/noticia/2026/09/01/classificacao-do-returno-atletico-lidera-sao-paulo-e-vasco-deixam-o-z-4-botafogo-e-corinthians-entram.ghtml",
+     "published_at": "2026-09-01",
+     "score": 0.1703,
+     "cited": false
+    },
+    {
+     "ref": "N2",
+     "news_id": "1155",
+     "title": "Uma eleição bem diferente",
+     "subtitle": null,
+     "excerpt": "A 10 dias do primeiro turno, o Brasil segue sem discutir propostas. Nunca se foi tão longe nesse processo de alienação da realidade quanto nesta campanha",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/09/uma-eleicao-bem-diferente.ghtml",
+     "published_at": "2026-09-24",
+     "score": 0.1557,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "1575",
+     "title": "Identidade de Sheron Menezzes chama atenção de internautas: 'Uma das únicas que fica bonita até na 3x4'",
+     "subtitle": null,
+     "excerpt": "Atriz compartilhou foto de sua identidade no último domingo (4), data que marcou o primeiro turno das Eleições de 2026",
+     "category": "entretenimento",
+     "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/10/identidade-de-sheron-menezzes-chama-atencao-de-internautas-uma-das-unicas-que-fica-bonita-ate-na-3x4.ghtml",
+     "published_at": "2026-10-05",
+     "score": 0.1156,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "1456",
+     "title": "Presidente do TSE, Nunes Marques fará pronunciamento em rede nacional na véspera do 1º turno",
+     "subtitle": null,
+     "excerpt": "Manifestação do presidente da Corte Eleitoral é praxe antes do pleito. Objetivo é incentivar eleitores a irem às urnas no próximo domingo (4).",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/02/presidente-do-tse-nunes-marques-fara-pronunciamento-em-rede-nacional-na-vespera-do-1o-turno.ghtml",
+     "published_at": "2026-10-02",
+     "score": 0.1036,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "571",
+     "title": "Quem fica, quem sai: veja a situação de atletas do CSA depois de não conseguirem o acesso",
+     "subtitle": null,
+     "excerpt": "Com provável eleição ainda neste ano, clube precisa passar por reformulações",
+     "category": "esporte",
+     "url": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/09/08/quem-fica-quem-sai-veja-a-situacao-de-atletas-do-csa-depois-de-nao-conseguirem-o-acesso.ghtml",
+     "published_at": "2026-09-08",
+     "score": 0.0881,
+     "cited": false
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1248
+   }
+  }
+ },
+ {
+  "id": "Q21",
+  "pergunta": "Quem foi o campeão do Brasileirão 2026?",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo histórico de notícias disponível, que cobre o período de 22/06/2026 a 05/10/2026, não contém informações sobre quem foi o campeão do Brasileirão 2026. As únicas menções ao campeonato referem-se a partidas específicas das rodadas e a substituições de técnicos, como a demissão do treinador do Remo [N3][N4][N5], mas não há dados sobre o desfecho ou o vencedor do torneio.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "968",
+     "title": "João Fonseca se surpreende com presença de Wawrinka na Copa Davis e projeta duelo",
+     "subtitle": null,
+     "excerpt": "Brasileiro vai enfrentar o ex-número 3 do mundo e campeão olímpico em sua segunda partida do torneio entre países que será disputado no Rio de Janeiro",
+     "category": "esporte",
+     "url": "https://ge.globo.com/tenis/noticia/2026/09/18/joao-fonseca-se-surpreende-com-presenca-de-wawrinka-na-copa-davis-e-projeta-duelo.ghtml",
+     "published_at": "2026-09-18",
+     "score": 0.1252,
+     "cited": false
+    },
+    {
+     "ref": "N2",
+     "news_id": "365",
+     "title": "WSL: Yago Dora perde para Cole Houshmand nas quartas de final em Fiji",
+     "subtitle": null,
+     "excerpt": "Brasileiro, campeão mundial de 2025, soma 13,27 pontos, mas é superado pelo americano, que avança às semifinais em Cloudbreak; Medina ainda está na competição",
+     "category": "esporte",
+     "url": "https://ge.globo.com/surfe/wsl/noticia/2026/09/02/wsl-yago-dora-perde-para-cole-houshmand-nas-quartas-de-final-em-fiji.ghtml",
+     "published_at": "2026-09-02",
+     "score": 0.1252,
+     "cited": false
+    },
+    {
+     "ref": "N3",
+     "news_id": "852",
+     "title": "Remo demite técnico Léo Condé após derrota para o Bahia no Brasileirão",
+     "subtitle": null,
+     "excerpt": "Treinador é o 17º demitido no campeonato deste ano",
+     "category": "esporte",
+     "url": "https://oglobo.globo.com/esportes/futebol/noticia/2026/09/15/remo-demite-tecnico-leo-conde-apos-derrota-para-o-bahia-no-brasileirao.ghtml",
+     "published_at": "2026-09-15",
+     "score": 0.1223,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "786",
+     "title": "Bahia x Remo: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Veja também desfalques, arbitragem e outras informações do jogo da 27ª rodada do Brasileirão",
+     "category": "esporte",
+     "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/09/14/bahia-x-remo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-09-14",
+     "score": 0.1117,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "107",
+     "title": "Bahia x Internacional: onde assistir ao vivo, horário e escalações",
+     "subtitle": null,
+     "excerpt": "Veja também desfalques, arbitragem e outras informações do jogo da 25ª rodada do Brasileirão",
+     "category": "esporte",
+     "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/08/30/bahia-x-internacional-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1116,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1220
+   }
+  }
+ },
+ {
+  "id": "Q22",
+  "pergunta": "Me passa uma receita de bolo de cenoura",
+  "http": 200,
+  "resposta": {
+   "status": "answered",
+   "answer": "O acervo histórico consultado, que abrange o período de 22/06/2026 a 05/10/2026, não contém receitas culinárias, tampouco uma receita de bolo de cenoura. As notícias disponíveis tratam de assuntos como um bolo de confeiteira em Uberlândia [N1], a reforma tributária e a Receita Federal [N2], enchentes entre Nepal e Tibete [N3], bastidores do clube São Paulo [N4] e um acontecimento com Virginia Fonseca [N5], não havendo nenhuma informação sobre o preparo de bolos.",
+   "sources": [
+    {
+     "ref": "N1",
+     "news_id": "231",
+     "title": "Bolo de fonte com anjo feito por confeiteira de Uberlândia viraliza e conquista a internet: ‘O mais lindo que já vi’",
+     "subtitle": null,
+     "excerpt": "A encomenda inspirada em um “jardim encantado” levou quatro dias para ser produzida e teve 12 horas dedicadas apenas à decoração; Jessya Mendes, conhecida como Jymmo, começou na confeitaria fazendo o bolo do mesversário do filho.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/08/30/bolo-de-fonte-com-anjo-feito-por-confeiteira-de-uberlandia-viraliza-e-conquista-a-internet-o-mais-lindo-que-ja-vi.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.1322,
+     "cited": true
+    },
+    {
+     "ref": "N2",
+     "news_id": "117",
+     "title": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda",
+     "subtitle": null,
+     "excerpt": "Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+     "category": "jornalismo",
+     "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml",
+     "published_at": "2026-08-30",
+     "score": 0.0828,
+     "cited": true
+    },
+    {
+     "ref": "N3",
+     "news_id": "303",
+     "title": "Passa de mil o número de mortos após enchentes e deslizamentos de terra entre Nepal e Tibete",
+     "subtitle": null,
+     "excerpt": "Autoridades indianas informaram ter recuperado 17 corpos de rios que descem do Nepal; ativistas tibetanos afirmam que China esconde dimensão da tragédia",
+     "category": "jornalismo",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/09/01/passa-de-mil-o-numero-de-mortos-apos-deslizamento-de-terra-entre-o-nepal-e-a-china.ghtml",
+     "published_at": "2026-09-01",
+     "score": 0.0582,
+     "cited": true
+    },
+    {
+     "ref": "N4",
+     "news_id": "364",
+     "title": "Em áudio vazado, Massis cobra votação de contrato no Conselho do São Paulo: \"Não vai ter dinheiro\"",
+     "subtitle": null,
+     "excerpt": "Presidente do clube, Harry Massis pede aprovação de acordo com a Ticketmaster para antecipar receitas e quitar dívidas com o elenco até o fim do mês",
+     "category": "esporte",
+     "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/09/01/em-audio-vazado-massis-cobra-votacao-de-contrato-no-conselho-do-sao-paulo-nao-vai-ter-dinheiro.ghtml",
+     "published_at": "2026-09-02",
+     "score": 0.0514,
+     "cited": true
+    },
+    {
+     "ref": "N5",
+     "news_id": "850",
+     "title": "De toalha e com mala pronta! Virginia Fonseca passa perrengue com jatinho antes de jogo de Vini Jr",
+     "subtitle": null,
+     "excerpt": "Influenciadora está em Madri, na Espanha",
+     "category": "entretenimento",
+     "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/virginia-fonseca-passa-perrengue-com-jatinho-milionario-antes-de-jogo-de-vini-jr.ghtml",
+     "published_at": "2026-09-15",
+     "score": 0.0514,
+     "cited": true
+    }
+   ],
+   "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "retrieval_method": "tfidf_hibrido",
+    "elapsed_ms": 1125
+   }
+  }
+ }
+]

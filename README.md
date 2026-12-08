@@ -4,7 +4,7 @@ Aplicação web de **Geração Aumentada por Recuperação (RAG)** construída c
 
 O sistema permite que qualquer pessoa faça perguntas em linguagem natural sobre o acervo de notícias coletado pelo grupo, recupere as notícias mais relacionadas e receba uma síntese gerada por um LLM com **citação explícita das fontes (`[N1]`, `[N2]`…)** e links para conferência.
 
-> **Link público (Mostra Virtual):** *(a preencher após publicação final pela Pessoa 3)*  
+> **Execução:** local (ver [Passo a Passo](#passo-a-passo-para-instalar-e-executar-localmente)). O projeto não foi publicado, para não expor a chave da API do Gemini.  
 > **Repositório:** https://github.com/cesoler/scrape-journal-web
 
 ---
@@ -80,6 +80,7 @@ Mais detalhes em [`backend/README_PESSOA2.md`](backend/README_PESSOA2.md).
 | **Back-end HTTP** | Python `http.server.ThreadingHTTPServer` | API REST (`GET /api/health`, `POST /api/ask`), CORS e leitura de `.env` sem expor chaves. |
 | **Front-end (Pessoa 3)** | React 19, TypeScript, Vite 8, Tailwind CSS v4, CVA | Interface responsiva, citações clicáveis, cards de fontes e tratamento de estados. |
 | **Qualidade / Linting** | TypeScript (`tsc`), Oxlint | Verificação estática e build de produção do front-end. |
+| **Avaliação (Pessoa 4)** | Python (`avaliacao/avaliar.py`) | P@5, Hit@5 e MRR dos dois métodos de busca e coleta das respostas do RAG (back-end local) para avaliação manual. |
 
 ---
 
@@ -238,12 +239,48 @@ Resposta `200`:
 
 ---
 
+## Avaliação (Pessoa 4)
+
+Detalhes, gabarito e análise completa em [`avaliacao/RELATORIO_AVALIACAO.md`](avaliacao/RELATORIO_AVALIACAO.md). Roteiro da apresentação em [`avaliacao/ROTEIRO_APRESENTACAO.md`](avaliacao/ROTEIRO_APRESENTACAO.md).
+
+22 perguntas de teste (diretas, paráfrases, múltiplas fontes, armadilha, sem resposta, posteriores à coleta e fora do tema), escritas antes de ajustar o sistema. As perguntas de exemplo do plano ficaram de fora porque a busca híbrida foi ajustada com elas.
+
+| Busca (top-5) | P@5 | Hit@5 | MRR |
+| :--- | :---: | :---: | :---: |
+| `tfidf_simples` (Unidade 3) | 0,358 | 0,750 | 0,604 |
+| `tfidf_hibrido` (padrão) | 0,389 | 0,750 | 0,635 |
+
+- A busca híbrida melhora pouco: mais notícias do tema no top-5, mas encontra a resposta nas mesmas perguntas que o método antigo.
+- Perguntas diretas: a resposta veio em 1º lugar em todas. Paráfrases ("estendeu o vínculo" × "renovação") são o ponto fraco da busca lexical.
+- O limiar de 0,08 não barra nenhuma pergunta (até "receita de bolo" pontua 0,132), então a recusa depende do prompt.
+
+| Resposta gerada (22 perguntas, back-end local) | Resultado |
+| :--- | :--- |
+| Citações corretas | 78 de 78 |
+| Conhecimento externo | 0 de 22 |
+| Recusas corretas em perguntas sem resposta | 6 de 6 |
+| Resposta correta para o usuário | 15 sim, 5 parcial, 2 não |
+| Tempo médio (busca + LLM) | 1,25 s |
+
+- Os erros vêm da busca: quando a notícia certa não é recuperada, o modelo afirma que "o acervo não traz" a informação. Correção sugerida para o prompt: falar das "notícias recuperadas", não do acervo inteiro.
+- As 6 recusas corretas saíram com `status: "answered"`.
+- `extrair_fontes_citadas()` não reconhece citações no formato `[N2, N3]`, então a interface pode marcar como "não citada" uma fonte que foi citada.
+
+```bash
+python3 avaliacao/avaliar.py busca   # recuperação, sem chave
+python3 avaliacao/avaliar.py rag     # RAG completo (com python3 backend/server.py rodando)
+```
+
+---
+
 ## Limitações Conhecidas
 
 - **Acervo estático:** Contém apenas 1.368 notícias coletadas entre 22/06/2026 e 05/10/2026; fatos posteriores não constam na base.
 - **Textos curtos:** A base armazena títulos e subtítulos (não o corpo completo das reportagens), limitando o nível de detalhe que o assistente pode afirmar.
 - **Busca lexical híbrida:** Apesar de enriquecida com lemas, `char_wb` e editorias da URL, consultas muito abstratas sem sobreposição lexical podem ter menor revocação do que embeddings densos.
-- **Dependência de API externa:** O plano gratuito do Gemini possui limites de taxa (`429`), podendo exigir nova tentativa em momentos de uso intenso.
+- **Dependência de API externa:** O plano gratuito do Gemini possui limites de taxa (`429`), podendo exigir nova tentativa em momentos de uso intenso. Projetos com créditos pré-pagos param de responder (`402`) quando o saldo acaba.
+- **Limiar de relevância:** Na prática, o limiar de 0,08 não filtra perguntas fora do tema (ver avaliação); quem reconhece a falta de informação é o prompt.
+- **Campo `status`:** `insufficient` só aparece quando a resposta não cita nenhuma fonte. Uma recusa que cita as notícias encontradas sai como `answered`.
 
 ---
 
@@ -259,6 +296,7 @@ backend/
   .env.example         modelo de variáveis de ambiente (sem chaves)
   README_PESSOA1.md    documentação detalhada da Pessoa 1
   README_PESSOA2.md    documentação detalhada da Pessoa 2
+avaliacao/             perguntas de teste, script, resultados, relatório e roteiro (Pessoa 4)
 src/
   api/                 contrato (types), client HTTP, mock, erros
   hooks/               useAsk: estado da consulta (idle/loading/success/error)
