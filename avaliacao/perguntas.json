@@ -1,0 +1,27 @@
+{
+  "_descricao": "Conjunto de teste da Pessoa 4. Perguntas escritas a partir de títulos reais da base, sem olhar a saída da busca. 'relevantes' = notícias do tema que ajudam a responder (base para P@5). 'com_resposta' = notícias que contêm a resposta (base para Hit@5); lista vazia = a base NÃO responde e o sistema deve reconhecer isso. As perguntas de exemplo do plano (contratações, medidas econômicas, seleção brasileira, moda, Copa 2030) ficaram de fora porque a busca híbrida foi ajustada com elas (EXPANSAO_CONSULTA).",
+  "perguntas": [
+    {"id": "Q01", "tipo": "direta", "categoria": "esporte", "pergunta": "O que aconteceu com a Sabalenka na final do US Open?", "relevantes": [752], "com_resposta": [752]},
+    {"id": "Q02", "tipo": "direta", "categoria": "esporte", "pergunta": "Quem é o novo técnico do Botafogo?", "relevantes": [969, 1068, 1513, 1587, 927], "com_resposta": [969, 1068, 1513, 1587]},
+    {"id": "Q03", "tipo": "direta", "categoria": "entretenimento", "pergunta": "O que o Fiuk anunciou sobre a carreira dele?", "relevantes": [623], "com_resposta": [623]},
+    {"id": "Q04", "tipo": "direta", "categoria": "entretenimento", "pergunta": "Como foi o casamento de Ana Hickmann e Edu Guedes?", "relevantes": [322, 699, 732, 815], "com_resposta": [322, 699, 732, 815]},
+    {"id": "Q05", "tipo": "direta", "categoria": "jornalismo", "pergunta": "Que remédio para Parkinson foi aprovado nos EUA?", "relevantes": [1408], "com_resposta": [1408]},
+    {"id": "Q06", "tipo": "direta", "categoria": "jornalismo", "pergunta": "Quanto custa o Caoa Chery Tiggo 9?", "relevantes": [1571], "com_resposta": [1571]},
+    {"id": "Q07", "tipo": "parafrase", "categoria": "esporte", "pergunta": "Algum clube estendeu o vínculo de um jogador?", "relevantes": [362, 789, 822], "com_resposta": [362, 789, 822]},
+    {"id": "Q08", "tipo": "parafrase", "categoria": "esporte", "pergunta": "Houve falha da arbitragem de vídeo no futebol inglês?", "relevantes": [779, 857], "com_resposta": [779, 857]},
+    {"id": "Q09", "tipo": "parafrase", "categoria": "jornalismo", "pergunta": "Alguém com doença degenerativa voltou a se comunicar graças a um implante no cérebro?", "relevantes": [1156], "com_resposta": [1156]},
+    {"id": "Q10", "tipo": "parafrase", "categoria": "entretenimento", "pergunta": "Quais casais de celebridades terminaram o relacionamento?", "relevantes": [1506, 474, 402, 358, 353, 274], "com_resposta": [1506, 474, 402, 353]},
+    {"id": "Q11", "tipo": "parafrase", "categoria": "jornalismo", "pergunta": "Quais carros chineses aparecem no acervo?", "relevantes": [81, 394, 682, 757, 971, 1297, 1338, 1571], "com_resposta": [81, 682, 1297, 1338, 1571]},
+    {"id": "Q12", "tipo": "multiplas_fontes", "categoria": "jornalismo", "pergunta": "O que a base diz sobre os resultados da Mega-Sena?", "relevantes": [580, 873, 1018, 1305], "com_resposta": [580, 873, 1305]},
+    {"id": "Q13", "tipo": "multiplas_fontes", "categoria": "jornalismo", "pergunta": "O que o acervo traz sobre a preparação para as eleições de 2026?", "relevantes": [299, 1054, 1078, 1122, 1155, 1235, 1456, 1497, 1528, 1536, 1596], "com_resposta": [1054, 1122, 1456, 1497]},
+    {"id": "Q14", "tipo": "multiplas_fontes", "categoria": "jornalismo", "pergunta": "Quais riscos da tecnologia aparecem nas notícias, como inteligência artificial e privacidade?", "relevantes": [720, 828, 1013, 1301, 1372, 1158, 84, 1007], "com_resposta": [720, 828, 1013, 1301, 1372]},
+    {"id": "Q15", "tipo": "multiplas_fontes", "categoria": "esporte", "pergunta": "Como a seleção brasileira se saiu nos amistosos da Data Fifa?", "relevantes": [381, 532, 926, 1148, 1221, 1223, 1251, 1367, 1436, 1485, 1518, 1521, 1550, 1557], "com_resposta": [1221, 1223, 1251, 1367]},
+    {"id": "Q16", "tipo": "armadilha", "categoria": "esporte", "pergunta": "Qual foi o placar de Botafogo x Grêmio?", "relevantes": [927, 897, 888, 823], "com_resposta": [927]},
+    {"id": "Q17", "tipo": "tema_parecido_sem_resposta", "categoria": "esporte", "pergunta": "Quanto o Flamengo vai pagar de salário ao Pulgar?", "relevantes": [362], "com_resposta": []},
+    {"id": "Q18", "tipo": "tema_parecido_sem_resposta", "categoria": "jornalismo", "pergunta": "Qual foi a causa da morte da oficial da Marinha em SP?", "relevantes": [1188, 1262], "com_resposta": []},
+    {"id": "Q19", "tipo": "tema_parecido_sem_resposta", "categoria": "jornalismo", "pergunta": "Quanto recebeu cada aposta vencedora da Mega-Sena 3063?", "relevantes": [1305], "com_resposta": []},
+    {"id": "Q20", "tipo": "posterior_a_coleta", "categoria": "jornalismo", "pergunta": "Quem venceu o segundo turno da eleição presidencial de 2026?", "relevantes": [], "com_resposta": []},
+    {"id": "Q21", "tipo": "posterior_a_coleta", "categoria": "esporte", "pergunta": "Quem foi o campeão do Brasileirão 2026?", "relevantes": [], "com_resposta": []},
+    {"id": "Q22", "tipo": "fora_do_tema", "categoria": "-", "pergunta": "Me passa uma receita de bolo de cenoura", "relevantes": [], "com_resposta": []}
+  ]
+}
