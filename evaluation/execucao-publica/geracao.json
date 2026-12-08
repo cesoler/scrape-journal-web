@@ -1,0 +1,1884 @@
+[
+  {
+    "id": "Q01",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q01",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quando o split payment deve se tornar obrigatório?",
+    "esperado": "A Receita prevê obrigatoriedade em 2028; plataforma pronta no início de 2027.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "De acordo com a Receita Federal, a obrigatoriedade do sistema de split payment no âmbito da reforma tributária deve começar apenas em 2028 [N1]. Embora o sistema do governo que viabilizará a ferramenta deva estar pronto no início de 2027, a exigência oficial só passará a valer quando todos os meios de pagamento e as instituições responsáveis por eles estiverem integrados à plataforma [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "117",
+          "title": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda",
+          "subtitle": null,
+          "excerpt": "Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.4376,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "87",
+          "title": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos",
+          "subtitle": null,
+          "excerpt": "Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.1919,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 841,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 127,
+          "prompt_token_count": 1100,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1100
+            }
+          ],
+          "total_token_count": 1227
+        }
+      },
+      "tempo_resposta_segundos": 1.1
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q02",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q02",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual valor por transação o governo admite pagar aos bancos no split payment?",
+    "esperado": "R$ 0,39 por transação, decisão ainda não definitiva.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O governo admite pagar o valor de R$ 0,39 por transação aos bancos no sistema de split payment no âmbito da reforma tributária [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "87",
+          "title": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos",
+          "subtitle": null,
+          "excerpt": "Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.4246,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "117",
+          "title": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda",
+          "subtitle": null,
+          "excerpt": "Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.2604,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "468",
+          "title": "Videoteca, camarão na cela e visitas pessoais 'extras': relembre as regalias que levaram Sérgio Cabral a nova condenação",
+          "subtitle": null,
+          "excerpt": "Ele foi condenado a pagar R$ 1 milhão por danos morais coletivos, além de multa no valor de 12 vezes do último salário como governador.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/06/videoteca-camarao-na-cela-e-visitas-pessoais-extras-relembre-as-regalias-que-levaram-sergio-cabral-a-nova-condenacao.ghtml",
+          "published_at": "2026-09-06",
+          "score": 0.0832,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 737,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 69,
+          "prompt_token_count": 1239,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1239
+            }
+          ],
+          "total_token_count": 1308
+        }
+      },
+      "tempo_resposta_segundos": 0.97
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q03",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q03",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Para qual marca João Hilbert desfilou na estreia internacional?",
+    "esperado": "Gucci, na Semana de Moda de Milão.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "João Hilbert desfilou para a Gucci durante a sua estreia nas passarelas internacionais na Semana de Moda de Milão [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1202",
+          "title": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais",
+          "subtitle": null,
+          "excerpt": "Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+          "category": "entretenimento",
+          "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.417,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "525",
+          "title": "Mourinho pede cautela para estreia de Endrick na temporada: \"Pode jogar no máximo 10min\"",
+          "subtitle": null,
+          "excerpt": "Atacante se recuperou de lesão e será relacionado para a estreia do Real Madrid na Champions",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/times/real-madrid/noticia/2026/09/07/mourinho-pede-cautela-para-estreia-de-endrick-na-temporada-pode-jogar-no-maximo-10min.ghtml",
+          "published_at": "2026-09-07",
+          "score": 0.1377,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "484",
+          "title": "Ivete Sangalo beija muito o namorado, Tiago Maia, em show; assista",
+          "subtitle": null,
+          "excerpt": "Cantora se apresentou em Portugal, neste sábado (5), com estreia da turnê 'Clareou' em terras internacionais; vídeo",
+          "category": "entretenimento",
+          "url": "https://revistaquem.globo.com/noticias/noticia/2026/09/ivete-sangalo-troca-beijos-com-o-namorado-thiago-maia-em-intervalo-de-show.ghtml",
+          "published_at": "2026-09-06",
+          "score": 0.0901,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "635",
+          "title": "Da falência na 4ª divisão da Itália ao luxo na Champions: entenda o projeto que transformou o Como",
+          "subtitle": null,
+          "excerpt": "Com o ex-jogador e técnico Cesc Fàbregas no comando do time, clube italiano aposta forte na área comercial para continuar crescendo; estreia na Liga dos Campeões será contra o RB Leipzig",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/noticia/2026/09/10/da-falencia-na-4a-divisao-da-italia-ao-luxo-na-champions-entenda-o-projeto-que-transformou-o-como.ghtml",
+          "published_at": "2026-09-10",
+          "score": 0.0877,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "327",
+          "title": "Torcida do Monaco esgota ingressos em quatro minutos para o confronto com o PSG",
+          "subtitle": null,
+          "excerpt": "Jogo de sexta-feira marca o reencontro de Filipe Luís com o algoz do Flamengo na final da Copa Intercontinental",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/noticia/2026/09/01/torcida-do-monaco-esgota-ingressos-em-quatro-minutos-para-o-confronto-com-o-psg.ghtml",
+          "published_at": "2026-09-01",
+          "score": 0.0834,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 787,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 62,
+          "prompt_token_count": 1341,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1341
+            }
+          ],
+          "total_token_count": 1403
+        }
+      },
+      "tempo_resposta_segundos": 1.015
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q04",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q04",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quantas pessoas havia no primeiro show de Gusttavo Lima em Barretos em 2009?",
+    "esperado": "Segundo o cantor, oito pessoas.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "De acordo com o próprio cantor ao relembrar o episódio, havia 8 pessoas no seu primeiro show em Barretos em 2009 [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "101",
+          "title": "Gusttavo Lima relembra primeiro show em Barretos em 2009: 'Tinham 8 pessoas'",
+          "subtitle": null,
+          "excerpt": "Cantor promete fazer show até o amanhecer, fala de sonhos e recorda vida na roça: 'Não tinha o que comer e, hoje, abrir a geladeira e ver o tanto de comida'",
+          "category": "entretenimento",
+          "url": "https://gshow.globo.com/festivais/circuito-sertanejo/noticia/gusttavo-lima-relembra-primeiro-show-em-barretos-em-2008-tinham-8-pessoas.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.4164,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "740",
+          "title": "Gusttavo Lima posta sem camisa e ganha apelido de Marcos Mion",
+          "subtitle": null,
+          "excerpt": "Cantor surgiu na academia e deixou à mostra suas tatuagens",
+          "category": "entretenimento",
+          "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/gusttavo-lima-posta-sem-camisa-e-ganha-apelido-de-marcos-mion.ghtml",
+          "published_at": "2026-09-13",
+          "score": 0.195,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "692",
+          "title": "Leonardo brinca com funcionárias que pediram ingresso para show Buteco com Gusttavo Lima: ‘Falou até que eu estava mais bonito’",
+          "subtitle": null,
+          "excerpt": "Momento foi gravado por Poliana Rocha na casa do casal, em Goiânia. Sertanejo percebeu que elogios de uma das funcionárias tinham uma intenção: conseguir ingresso para o evento.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/go/goias/noticia/2026/09/11/leonardo-brinca-com-funcionarias-que-pediram-ingresso-para-show-buteco-com-gusttavo-lima-falou-ate-que-eu-estava-mais-bonito.ghtml",
+          "published_at": "2026-09-11",
+          "score": 0.1585,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 749,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 68,
+          "prompt_token_count": 1177,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1177
+            }
+          ],
+          "total_token_count": 1245
+        }
+      },
+      "tempo_resposta_segundos": 1.036
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q05",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q05",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual meia do Argentinos Juniors teve acerto anunciado pelo Vasco?",
+    "esperado": "Alan Lescano.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O meia do Argentinos Juniors que teve acerto anunciado pelo Vasco foi Alan Lescano [N1]. O jogador já havia dado sinal positivo para a transferência e aguardava a liberação de empréstimo anteriormente [N5], tendo realizado exames médicos na semana anterior ao anúncio [N1].",
+      "fontes_citadas": [
+        "N1",
+        "N5"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "600",
+          "title": "Vasco anuncia acerto com meia Alan Lescano, do Argentinos Juniors",
+          "subtitle": null,
+          "excerpt": "Jogador realizou exames médicos na última semana",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/09/09/vasco-anuncia-acerto-com-meia-alan-lescano-do-argentinos-juniors.ghtml",
+          "published_at": "2026-09-09",
+          "score": 0.4702,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1073",
+          "title": "Até aqui, Pedro Emanuel é o grande acerto de mercado do Vasco nesta reconstrução na temporada",
+          "subtitle": null,
+          "excerpt": "Hoje é possível ter mais convicção ao apostar na fuga do cruz-maltino do rebaixamento",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/esportes/carlos-eduardo-mansur/coluna/2026/09/ate-aqui-pedro-emanuel-e-o-grande-acerto-de-mercado-do-vasco-nesta-reconstrucao-na-temporada.ghtml",
+          "published_at": "2026-09-21",
+          "score": 0.1132,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "1585",
+          "title": "Justiça nega liminar do Vasco para levar jogo contra o Boca Juniors para o Maracanã",
+          "subtitle": null,
+          "excerpt": "Tribunal indeferiu pedido para obrigar o Consórcio a disponibilizar o estádio pela apresentação de laudos técnicos diferentes sobre questão do gramado",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/05/justica-nega-liminar-do-vasco-para-levar-jogo-contra-o-boca-juniors-para-o-maracana.ghtml",
+          "published_at": "2026-10-05",
+          "score": 0.1131,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "497",
+          "title": "\"Todas as nossas forças\": como Dorival planeja jogo contra o Boca Juniors pela Sul-Americana",
+          "subtitle": null,
+          "excerpt": "Treinador valoriza confrontos contra o time argentino valendo vaga na semifinal do torneio continental; no próximo sábado, o rival será o Palmeiras, fora de casa, pelo Brasileirão",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/09/06/todas-as-nossas-forcas-como-dorival-planeja-jogo-contra-o-boca-juniors-pela-sul-americana.ghtml",
+          "published_at": "2026-09-06",
+          "score": 0.0975,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "289",
+          "title": "Vasco aguarda liberação de empréstimo e tem otimismo por contratação de Alan Lescano",
+          "subtitle": null,
+          "excerpt": "Meia deu sinal positivo para transferência para o clube carioca",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/08/31/vasco-aguarda-liberacao-de-emprestimo-e-tem-otimismo-por-contratacao-de-alan-lescano.ghtml",
+          "published_at": "2026-08-31",
+          "score": 0.0872,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 849,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 103,
+          "prompt_token_count": 1312,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1312
+            }
+          ],
+          "total_token_count": 1415
+        }
+      },
+      "tempo_resposta_segundos": 1.034
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q06",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q06",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Até qual Copa do Mundo vai o contrato de Ancelotti com a seleção?",
+    "esperado": "Até a Copa do Mundo de 2030.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O contrato do treinador Ancelotti com a seleção brasileira vai até a Copa do Mundo de 2030 [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1475",
+          "title": "Ancelotti lidera lista de técnicos de seleções mais bem pagos; veja ranking",
+          "subtitle": null,
+          "excerpt": "Treinador italiano comanda o Brasil desde 2025 e assinou contrato até a Copa do Mundo de 2030",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/02/ancelotti-lidera-lista-de-tecnicos-de-selecoes-mais-bem-pago-veja-ranking.ghtml",
+          "published_at": "2026-10-02",
+          "score": 0.2848,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1251",
+          "title": "Urgência por resposta em campo mina paciência e aumenta dilemas de Ancelotti na Seleção",
+          "subtitle": null,
+          "excerpt": "Atuação ruim e repetição de erros da Copa contrastam com pedido de compreensão do treinador, que se divide entre desejo de renovação e necessidade de resultados",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/09/26/urgencia-por-resposta-em-campo-mina-paciencia-e-aumenta-dilemas-de-ancelotti-na-selecao.ghtml",
+          "published_at": "2026-09-26",
+          "score": 0.2173,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "1436",
+          "title": "Brasil x Índia: Estêvão pode ganhar vaga do cortado Raphinha no time titular da seleção brasileira",
+          "subtitle": null,
+          "excerpt": "Tendência é que Ancelotti mantenha contra a Índia, no sábado, esquema com três meias que fez seleção evoluir contra a Austrália",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/esportes/selecao-brasileira/noticia/2026/10/01/brasil-x-india-estevao-pode-ganhar-vaga-do-cortado-raphinha-no-time-titular-da-selecao-brasileira.ghtml",
+          "published_at": "2026-10-01",
+          "score": 0.1537,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "1522",
+          "title": "Proibição, logística ou desprezo? Entenda por que a Índia não disputou a Copa do Mundo de 1950, no Brasil",
+          "subtitle": null,
+          "excerpt": "Adversária da Seleção neste sábado só teve uma oportunidade de jogar o Mundial, mas abriu mão da vaga",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/03/proibicao-logistica-ou-desprezo-entenda-por-que-a-india-nao-disputou-a-copa-do-mundo-de-1950-no-brasil.ghtml",
+          "published_at": "2026-10-03",
+          "score": 0.1485,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "1148",
+          "title": "Escalação da Seleção: com grupo completo, Ancelotti mantém mistério sobre time que vai pegar a Austrália",
+          "subtitle": null,
+          "excerpt": "Treinador até dá indícios, mas deixa definição dos titulares para atividade de quinta-feira, antes da viagem para Townsville, palco da partida contra os australianos",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/09/23/escalacao-da-selecao-com-grupo-completo-ancelotti-mantem-misterio-sobre-time-que-vai-pegar-a-australia.ghtml",
+          "published_at": "2026-09-23",
+          "score": 0.1438,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 753,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 63,
+          "prompt_token_count": 1406,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1406
+            }
+          ],
+          "total_token_count": 1469
+        }
+      },
+      "tempo_resposta_segundos": 0.985
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q07",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q07",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quais praias de Santos estavam inadequadas para entrar no mar?",
+    "esperado": "Todas as praias de Santos estavam impróprias no boletim citado, que tem validade temporal.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O acervo registra que Santos tinha 100% das praias impróprias para banho, com sete pontos classificados dessa forma na região, conforme boletim da Cetesb [N1]. Os títulos e subtítulos fornecidos não especificam os nomes individuais de cada praia de Santos que estava inadequada para banho.",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "80",
+          "title": "Santos tem 100% das praias impróprias para banho; veja situação na Baixada Santista",
+          "subtitle": null,
+          "excerpt": "Sete dos 17 pontos classificados como impróprios na região ficam em Santos. Boletim da Cetesb é válido até a próxima atualização, prevista para quinta-feira (3).",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/08/30/santos-tem-100percent-das-praias-improprias-para-banho-veja-situacao-na-baixada-santista.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.1273,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1197",
+          "title": "Neymar envia novo vídeo de apoio a torcedora do Santos com câncer antes de sedação; VEJA",
+          "subtitle": null,
+          "excerpt": "Jogador enviou mensagem à torcedora do Santos FC um dia antes de ela entrar em sedação profunda. Namorado disse que apoio de amigos, fãs e ídolos tem sido importante no tratamento.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/09/25/neymar-envia-video-de-apoio-a-torcedora-do-santos-com-cancer-antes-de-sedacao-profunda-veja.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.1072,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "431",
+          "title": "Juiz é demitido em RO após tribunal apontar condutas inadequadas; defesa contesta decisão e alega racismo",
+          "subtitle": null,
+          "excerpt": "Robson José dos Santos perdeu o cargo após tribunal apontar 12 condutas irregulares. Defesa alega falhas processuais e diz que magistrado cotista foi vítima de perseguição.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/ro/rondonia/noticia/2026/09/05/juiz-e-demitido-em-ro-apos-tribunal-apontar-condutas-inadequadas-defesa-contesta-decisao-e-alega-racismo.ghtml",
+          "published_at": "2026-09-05",
+          "score": 0.0981,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "1459",
+          "title": "Elymar Santos vende cobertura duplex no m² mais caro do Brasil: 'Comprei por R$ 800 mil e vendi por R$ 30 milhões'",
+          "subtitle": null,
+          "excerpt": "Imóvel tem vista total do mar do Leblon; cantor está morando na Ilha do Governador",
+          "category": "entretenimento",
+          "url": "https://extra.globo.com/famosos/noticia/2026/10/elymar-santos-vende-cobertura-duplex-no-m-mais-caro-do-brasil-comprei-por-r-800-mil-e-vendi-por-r-30-milhoes.ghtml",
+          "published_at": "2026-10-02",
+          "score": 0.0867,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "1336",
+          "title": "VÍDEO mostra quando formanda indenizada se recusa a entrar em festa sem música ‘I Kissed a Girl’ em SC",
+          "subtitle": null,
+          "excerpt": "Jovem de 19 anos foi chamada três vezes para entrar na cerimônia, mas a canção de Katy Perry, escolhida por ela, não tocou. Isabel Alves levou caso para a Justiça.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/09/29/video-momento-formanda-indenizada-r-6-mil-recusa-entrar-festa-sem-musica-escolhida.ghtml",
+          "published_at": "2026-09-29",
+          "score": 0.0858,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 904,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 103,
+          "prompt_token_count": 1480,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1480
+            }
+          ],
+          "total_token_count": 1583
+        }
+      },
+      "tempo_resposta_segundos": 1.171
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q08",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q08",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Como a inteligência artificial está mudando a verificação de candidatos em entrevistas remotas?",
+    "esperado": "Empregadores pedem mãos levantadas e exibição do ambiente para verificar humanidade.",
+    "resultado": {
+      "http_status": 503,
+      "status": "erro_api",
+      "resposta": "A resposta do modelo não passou pela validação de formato e fontes. Tente novamente ou consulte as notícias abaixo.",
+      "fontes_citadas": [],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1496",
+          "title": "Crítica ou elogio: quem governa a nossa mente?",
+          "subtitle": null,
+          "excerpt": "Entre críticas, elogios e inteligência artificial, reconhecer quem somos pode ajudar a decidir melhor — e agir com mais responsabilidade e criatividade",
+          "category": "jornalismo",
+          "url": "https://epocanegocios.globo.com/colunas/coluna/2026/10/critica-ou-elogio-quem-governa-a-nossa-mente.ghtml",
+          "published_at": "2026-10-03",
+          "score": 0.2088,
+          "cited": false
+        },
+        {
+          "ref": "N2",
+          "news_id": "622",
+          "title": "Sem IA mesmo: Xuxa, Leonardo, Vera Fischer e outros famosos relembram fotos dos anos 1980",
+          "subtitle": null,
+          "excerpt": "Enquanto internautas usam inteligência artificial para simular fotos antigas, celebridades compartilham registros reais da época",
+          "category": "entretenimento",
+          "url": "https://oglobo.globo.com/cultura/noticia/2026/09/10/sem-ia-mesmo-xuxa-leonardo-vera-fischer-e-outros-famosos-relembram-fotos-dos-anos-1980.ghtml",
+          "published_at": "2026-09-10",
+          "score": 0.1958,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "1372",
+          "title": "Como e por que a inteligência artificial é capaz de aprender a burlar regras",
+          "subtitle": null,
+          "excerpt": "A capacidade que agentes de IA já têm hoje de encontrar atalhos inesperados para invadir sistemas reais deixou de ser apenas uma curiosidade técnica para se tornar uma ameaça",
+          "category": "jornalismo",
+          "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/09/30/como-e-por-que-a-inteligencia-artificial-e-capaz-de-aprender-a-burlar-regras.ghtml",
+          "published_at": "2026-09-30",
+          "score": 0.1897,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "1007",
+          "title": "Munique abre Oktoberfest com muito sol, cerveja e IA antiaglomeração",
+          "subtitle": null,
+          "excerpt": "Neste ano, mais de 50 câmeras com inteligência artificial identificam aglomerações potencialmente perigosas, para evitar superlotação na festa. Público madrugou na entrada no dia da inauguração oficial.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/09/20/munique-abre-oktoberfest-com-muito-sol-cerveja-e-ia-antiaglomeracao.ghtml",
+          "published_at": "2026-09-20",
+          "score": 0.1876,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "1584",
+          "title": "Ana Castela transforma mensagens do pai em música e recebe resposta bem-humorada: 'Vou colocar mais show nesta agenda'",
+          "subtitle": null,
+          "excerpt": "Cantora entrou na trend viral que transforma conversas em músicas com inteligência artificial e arrancou uma resposta divertida de Rodrigo Castela nos comentários",
+          "category": "entretenimento",
+          "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/ana-castela-transforma-mensagens-do-pai-em-musica-e-recebe-resposta-bem-humorada-vou-colocar-mais-show-nesta-agenda.ghtml",
+          "published_at": "2026-10-05",
+          "score": 0.1695,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1044,
+        "prompt_version": "v3",
+        "usage": null
+      },
+      "tempo_resposta_segundos": 1.25
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q09",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q09",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual cantora inspirou o acessório country de pescoço usado pelas peoas em Barretos?",
+    "esperado": "Ana Castela inspirou as gravatinhas country.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "A cantora que inspirou o uso das gravatinhas country, acessório de pescoço que virou hit entre as peoas na Festa do Peão de Barretos 2026, foi Ana Castela [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "93",
+          "title": "Efeito Ana Castela: gravatinhas country viram hit entre 'peoas' na Festa do Peão de Barretos 2026",
+          "subtitle": null,
+          "excerpt": "Acessório usado no pescoço é um dos preferidos da sertaneja para compor looks e inspira mulherada pelo Parque do Peão.",
+          "category": "entretenimento",
+          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/festa-do-peao-de-barretos/noticia/2026/08/29/efeito-ana-castela-gravatinhas-country-viram-hit-entre-peoas-na-festa-do-peao-de-barretos-2026.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.3577,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 698,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 87,
+          "prompt_token_count": 954,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 954
+            }
+          ],
+          "total_token_count": 1041
+        }
+      },
+      "tempo_resposta_segundos": 0.952
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q10",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q10",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual apresentadora decidiu preservar a imagem do filho pequeno nas redes?",
+    "esperado": "Titi Müller decidiu não postar mais o filho de seis anos.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "A apresentadora Titi Müller explicou a sua decisao de nao postar mais o filho de 6 anos na internet, citando o ECA digital, uma notificação da Meta e a preocupação de que o conteúdo publicado permaneça na rede para sempre sem a garantia de que a criança deseje isso no futuro [N4].",
+      "fontes_citadas": [
+        "N4"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1322",
+          "title": "Carol Peixinho curte dia em praia do Pernambuco com Thiaguinho e filho: 'A família amou'",
+          "subtitle": null,
+          "excerpt": "Os dois são pais do pequeno Bento, de 1 ano",
+          "category": "entretenimento",
+          "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/09/carol-peixinho-curte-dia-na-praia-com-thiaguinho-e-filho.ghtml",
+          "published_at": "2026-09-28",
+          "score": 0.1365,
+          "cited": false
+        },
+        {
+          "ref": "N2",
+          "news_id": "1529",
+          "title": "Arquivo Nacional e Museu da Imagem e do Som fazem campanhas para receber aparelhos de videocassete e filmes em DVD",
+          "subtitle": null,
+          "excerpt": "Ações com o objetivo de preservar a memória do audiovisual mobilizam interessados que colaboram de todos os cantos do país",
+          "category": "jornalismo",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/10/04/arquivo-nacional-e-museu-da-imagem-e-do-som-fazem-campanhas-para-receber-aparelhos-de-videocassete-e-filmes-em-dvd.ghtml",
+          "published_at": "2026-10-04",
+          "score": 0.1329,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "1275",
+          "title": "Angélica se define como sogra e relembra repercussão do namoro do filho: 'Não fiquei brava'",
+          "subtitle": null,
+          "excerpt": "Apresentadora se classifica como 'mãe leoa'",
+          "category": "entretenimento",
+          "url": "https://oglobo.globo.com/ela/gente/noticia/2026/09/27/angelica-se-define-como-sogra-e-relembra-repercussao-do-namoro-do-filho-nao-fiquei-brava.ghtml",
+          "published_at": "2026-09-27",
+          "score": 0.102,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "243",
+          "title": "Titi Müller explica a decisão de não postar mais o filho de 6 anos na Internet",
+          "subtitle": null,
+          "excerpt": "Apresentadora fala sobre o ECA digital, revela notificação da Meta e explica decisão: ‘Uma vez que tá na internet fica para sempre e eu não sei se, no futuro, ele vai querer que esteja registrado’",
+          "category": "entretenimento",
+          "url": "https://revistaquem.globo.com/entrevistas/noticia/2026/08/titi-muller-explica-a-decisao-de-nao-postar-mais-o-filho-de-6-anos-na-internet.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.0806,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 873,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 104,
+          "prompt_token_count": 1261,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1261
+            }
+          ],
+          "total_token_count": 1365
+        }
+      },
+      "tempo_resposta_segundos": 1.225
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q11",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q11",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Que defensor está mais perto de reforçar o time de São Januário?",
+    "esperado": "Gabriel Pereira; negociação em andamento, sem afirmar conclusão.",
+    "resultado": {
+      "http_status": 200,
+      "status": "insufficient",
+      "resposta": "O acervo histórico de notícias, que abrange o período de 22/06/2026 a 05/10/2026, não contém informações sobre negociações ou sobre qual defensor estaria mais perto de reforçar o time de São Januário. As notícias mencionam São Januário apenas em relação à semifinal da Copa do Brasil contra o Palmeiras [N1], à visita do empresário Lamacchia [N3] e a um jogo anterior contra o Vitória [N5], além da citação a um defensor da NFL [N2].",
+      "fontes_citadas": [
+        "N1",
+        "N2",
+        "N3",
+        "N5"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1105",
+          "title": "Vasco desiste do Maracanã e decide enfrentar o Palmeiras em São Januário na semifinal da Copa do Brasil",
+          "subtitle": null,
+          "excerpt": "Jogo será em 8 de novembro",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/09/vasco-desiste-do-maracana-e-decide-enfrentar-o-palmeiras-em-sao-januario-na-semifinal-da-copa-do-brasil.ghtml",
+          "published_at": "2026-09-22",
+          "score": 0.125,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1253",
+          "title": "NFL no Rio: Ex-MVP do Super Bowl elogia culinária brasileira e chama Maracanã de lendário",
+          "subtitle": null,
+          "excerpt": "Defensor do Dallas Cowboys, Von Miller se empolga com jogo no Rio de Janeiro e diz aguardar atmosfera impactante no domingo",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/09/26/nfl-no-rio-ex-mvp-do-super-bowl-elogia-culinaria-brasileira-e-chama-maracana-de-lendario.ghtml",
+          "published_at": "2026-09-26",
+          "score": 0.1066,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "254",
+          "title": "Do tour pelo estádio ao vestiário com Pedrinho e atletas do Vasco: os bastidores da ida de Lamacchia a São Januário",
+          "subtitle": null,
+          "excerpt": "Empresário marcou presença pela primeira no estádio e recebeu carinho da torcida, com direito à bandeira na arquibancada",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/08/30/do-tour-pelo-estadio-ao-vestiario-com-pedrinho-e-atletas-do-vasco-os-bastidores-da-ida-de-lamacchia-a-sao-januario.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.1015,
+          "cited": true
+        },
+        {
+          "ref": "N4",
+          "news_id": "671",
+          "title": "Atacante de time da Premier League capota o carro perto do CT, mas sai ileso",
+          "subtitle": null,
+          "excerpt": "Sorba Thomas, do Hull City, sofreu um acidente em uma via residencial, em Cottingham",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/09/11/atacante-de-time-da-premier-league-capota-o-carro-perto-do-ct-mas-sai-ileso.ghtml",
+          "published_at": "2026-09-11",
+          "score": 0.1012,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "388",
+          "title": "Jogadores do Vasco devolvem provocação de Matheuzinho: \"No Barradão é difícil? 2 a 0\"",
+          "subtitle": null,
+          "excerpt": "Thiago Mendes repete gesto feito pelo meia do Vitória no jogo de ida, em São Januário, e Robert Renan ironiza rival após classificação vascaína",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/09/03/jogadores-do-vasco-devolvem-provocacao-de-matheuzinho-no-barradao-e-dificil-2-a-0.ghtml",
+          "published_at": "2026-09-03",
+          "score": 0.0964,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1055,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 179,
+          "prompt_token_count": 1383,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1383
+            }
+          ],
+          "total_token_count": 1562
+        }
+      },
+      "tempo_resposta_segundos": 1.268
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q12",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q12",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quem comanda o FC Rio de Janeiro antes de estrear na quarta divisão carioca?",
+    "esperado": "Souza, ex-volante do Vasco.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O FC Rio de Janeiro é comandado por Souza, ex-jogador do Vasco, que atua como treinador da equipe antes da estreia na quarta divisão do Campeonato Carioca [N1].",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "290",
+          "title": "Antes de estreia como treinador na 4ª divisão do Carioca, Souza, ex-Vasco, levou elenco para conhecer Coutinho",
+          "subtitle": null,
+          "excerpt": "Ex-volante é treinador do FC Rio de Janeiro: \"É outra realidade, também sou psicólogo e patrocinador\"",
+          "category": "esporte",
+          "url": "https://ge.globo.com/rj/futebol/noticia/2026/08/31/antes-de-estreia-como-treinador-na-4a-divisao-do-carioca-souza-ex-vasco-levou-elenco-para-conhecer-coutinho.ghtml",
+          "published_at": "2026-08-31",
+          "score": 0.3365,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1227",
+          "title": "Vídeo mostra momento em que bombeiro e estudante de medicina são rendidos antes de serem mortos em Duque de Caxias",
+          "subtitle": null,
+          "excerpt": "Crime aconteceu entre o fim da noite de quarta-feira (23) e a madrugada de quinta-feira (24), no bairro Pantanal, em Duque de Caxias, na Baixada Fluminense. DHBF investiga o caso.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/26/video-morte-bombeiro-e-estudante-em-duque-de-caxias.ghtml",
+          "published_at": "2026-09-26",
+          "score": 0.0989,
+          "cited": false
+        },
+        {
+          "ref": "N3",
+          "news_id": "1164",
+          "title": "Encontros em café, Grande Rio e exigências: saiba os bastidores da ida de Paolla Oliveira para a Imperatriz",
+          "subtitle": null,
+          "excerpt": "Atriz anunciou sua volta ao carnaval carioca pela agremiação na quarta-feira, 23, pelas redes sociais",
+          "category": "entretenimento",
+          "url": "https://gshow.globo.com/carnaval/2027/noticia/encontros-em-cafe-grande-rio-e-exigencias-saiba-os-bastidores-da-ida-de-paolla-oliveira-para-a-imperatriz.ghtml",
+          "published_at": "2026-09-24",
+          "score": 0.0923,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "1151",
+          "title": "Justiça manda prender ex-vereadora Veronica Costa, a ‘Mãe Loira’ do funk, após condenação de 10 anos por tortura do ex-marido",
+          "subtitle": null,
+          "excerpt": "Nesta quarta (23), a polícia tentou cumprir o mandado de prisão, mas Veronica não foi encontrada e já é considerada foragida. A prisão foi expedida após o trânsito em julgado do processo, quando se esgotam todas as possibilidades de recurso.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/24/justica-veronica-costa-condenacao.ghtml",
+          "published_at": "2026-09-24",
+          "score": 0.0917,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "728",
+          "title": "Periquito, 'furacão' e verde e branco: conheça os símbolos do Uberlândia Esporte Clube, que decide a Série D neste domingo",
+          "subtitle": null,
+          "excerpt": "Mascote, cores e apelidos do Verdão atravessaram diferentes fases do clube e ajudam a reconstruir a trajetória de uma instituição centenária. Clube do Triângulo Mineiro pode ser campeão brasileiro da quarta divisão neste domingo (13), contra o Asa de Arapiraca.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/09/13/periquito-furacao-e-verde-e-branco-conheca-os-simbolos-do-uberlandia-esporte-clube-que-decide-a-serie-d-neste-domingo.ghtml",
+          "published_at": "2026-09-13",
+          "score": 0.0863,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 893,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 74,
+          "prompt_token_count": 1549,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1549
+            }
+          ],
+          "total_token_count": 1623
+        }
+      },
+      "tempo_resposta_segundos": 1.122
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q13",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q13",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "O que os textos informam sobre remuneração dos bancos e prazo do split payment?",
+    "esperado": "Pagamento admitido de R$ 0,39 por transação e obrigatoriedade prevista para 2028; ambos são planos.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O governo admite pagar R$ 0,39 por transação aos bancos no split payment, o que resultaria em uma remuneração anual estimada entre R$ 507 milhões e R$ 585 milhões, embora a decisão não seja definitiva [N1]. Quanto ao prazo, a Receita Federal informou que o sistema de governo estará pronto no início de 2027, mas o split payment obrigatório deve começar apenas em 2028, quando todos os meios de pagamento e instituições estiverem integrados à plataforma [N2].",
+      "fontes_citadas": [
+        "N1",
+        "N2"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "87",
+          "title": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos",
+          "subtitle": null,
+          "excerpt": "Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.331,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "117",
+          "title": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda",
+          "subtitle": null,
+          "excerpt": "Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.2653,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 970,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 151,
+          "prompt_token_count": 1108,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1108
+            }
+          ],
+          "total_token_count": 1259
+        }
+      },
+      "tempo_resposta_segundos": 1.173
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q14",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q14",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quais notícias mostram Bruna Marquezine e João Hilbert na Semana de Moda de Milão?",
+    "esperado": "Bruna assistiu a desfile com Shawn Mendes e Anne Hathaway; João desfilou para Gucci.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "A participação de Bruna Marquezine na Semana de Moda de Milão é mencionada ao lado de Shawn Mendes e Anne Hathaway [N2], além de registros de sua presença em um desfile na cidade italiana ao lado de nomes do entretenimento [N3]. Já a presença de João Hilbert na Semana de Moda de Milão é destacada em sua estreia nas passarelas internacionais desfilando para a Gucci [N1].",
+      "fontes_citadas": [
+        "N1",
+        "N2",
+        "N3"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1202",
+          "title": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais",
+          "subtitle": null,
+          "excerpt": "Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+          "category": "entretenimento",
+          "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.4258,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1201",
+          "title": "Bruna Marquezine e Shawn Mendes assistem a desfile em Milão ao lado de Anne Hathaway",
+          "subtitle": null,
+          "excerpt": "Casal de namorados roubou a cena na fila A de desfile de grife na Semana de Moda de Milão, nesta sexta-feira (25)",
+          "category": "entretenimento",
+          "url": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/09/bruna-marquezine-e-shawn-mendes-vao-juntos-a-desfile-da-semana-de-moda-de-milao.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.3863,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "1241",
+          "title": "Bruna Marquezine compartilha clique aos beijos com Shawn Mendes",
+          "subtitle": null,
+          "excerpt": "Mais cedo, o casal marcou presença em um desfile de moda em Milão, na Itália, ao lado de grandes nomes do entretenimento",
+          "category": "entretenimento",
+          "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/bruna-marquezine-compartilha-clique-aos-beijos-com-shawn-mendes.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.3067,
+          "cited": true
+        },
+        {
+          "ref": "N4",
+          "news_id": "1320",
+          "title": "Shawn Mendes entrega desejo em meio ao romance com Bruna Marquezine: 'Construir uma vida'",
+          "subtitle": null,
+          "excerpt": "Cantor contou que tem dedicado mais tempo à vida pessoal e destacou a influência da atriz brasileira em sua relação com a moda",
+          "category": "entretenimento",
+          "url": "https://oglobo.globo.com/ela/noticia/2026/09/28/shawn-mendes-entrega-desejo-em-meio-ao-romance-com-bruna-marquezine-construir-uma-vida.ghtml",
+          "published_at": "2026-09-28",
+          "score": 0.2001,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "1393",
+          "title": "Depois de ‘Loquinha’, Alanis Guillen faz par romântico com Bruna Marquezine em série e aposta no nome do 'ship'",
+          "subtitle": null,
+          "excerpt": "‘Amor da minha vida’, que estreia no dia 9 no Disney+, traz as duas atrizes como Giovana e Bia, respectivamente",
+          "category": "entretenimento",
+          "url": "https://oglobo.globo.com/cultura/streaming/noticia/2026/09/30/depois-loquinha-alanis-guillen-faz-par-romantico-com-bruna-marquezine-em-serie-e-faz-aposta-para-o-nome-do-ship.ghtml",
+          "published_at": "2026-09-30",
+          "score": 0.1573,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 904,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 133,
+          "prompt_token_count": 1356,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1356
+            }
+          ],
+          "total_token_count": 1489
+        }
+      },
+      "tempo_resposta_segundos": 1.224
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q15",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q15",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quais são os estágios das negociações do Vasco com Alan Lescano e Gabriel Pereira?",
+    "esperado": "Há sinal positivo e anúncio de acerto com Lescano; Gabriel Pereira está em negociação. Não concluir etapas não descritas.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O Vasco anunciou o acerto com o meia Alan Lescano, do Argentinos Juniors, após o jogador realizar exames médicos [N1], sendo que anteriormente o clube aguardava a liberação de empréstimo e mantinha otimismo com o sinal positivo do atleta [N2]. Em relação ao zagueiro Gabriel Pereira, as negociações avançaram para definir o modelo do negócio, impulsionadas pela vontade do jogador e por tratativas financeiras mais acessíveis [N3].",
+      "fontes_citadas": [
+        "N1",
+        "N2",
+        "N3"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "600",
+          "title": "Vasco anuncia acerto com meia Alan Lescano, do Argentinos Juniors",
+          "subtitle": null,
+          "excerpt": "Jogador realizou exames médicos na última semana",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/09/09/vasco-anuncia-acerto-com-meia-alan-lescano-do-argentinos-juniors.ghtml",
+          "published_at": "2026-09-09",
+          "score": 0.2509,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "289",
+          "title": "Vasco aguarda liberação de empréstimo e tem otimismo por contratação de Alan Lescano",
+          "subtitle": null,
+          "excerpt": "Meia deu sinal positivo para transferência para o clube carioca",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/08/31/vasco-aguarda-liberacao-de-emprestimo-e-tem-otimismo-por-contratacao-de-alan-lescano.ghtml",
+          "published_at": "2026-08-31",
+          "score": 0.2418,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "426",
+          "title": "Vasco avança na contratação do zagueiro Gabriel Pereira",
+          "subtitle": null,
+          "excerpt": "Vontade do jogador tem sido importante nas tratativas. Negócio se torna mais acessível para o Vasco financeiramente, e partes avançam para modelo da negociação",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/09/03/vontade-de-gabriel-pereira-e-determinante-e-vasco-avanca-na-contratacao-do-zagueiro.ghtml",
+          "published_at": "2026-09-03",
+          "score": 0.2352,
+          "cited": true
+        },
+        {
+          "ref": "N4",
+          "news_id": "713",
+          "title": "Polícia investiga ex-jogador e dirigente do Vasco por suposta tentativa de fraude em recuperação judicial",
+          "subtitle": null,
+          "excerpt": "Delegacia de Defraudações ouve funcionários e ex-funcionários do Vasco e intima presidente da Assembleia Geral, Alan Belaciano, e atual advogado de ex-jogador. Pedrinho será intimado",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/09/12/policia-investiga-ex-jogador-e-dirigente-do-vasco-por-suposta-tentativa-de-fraude-em-recuperacao-judicial.ghtml",
+          "published_at": "2026-09-12",
+          "score": 0.0942,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 885,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 148,
+          "prompt_token_count": 1206,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1206
+            }
+          ],
+          "total_token_count": 1354
+        }
+      },
+      "tempo_resposta_segundos": 1.635
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q16",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q16",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quais notícias registram a disputa do Vasco para jogar no Maracanã?",
+    "esperado": "Textos abordam edital/acordo, recurso e negativa de liminar. Não inferir desfecho posterior.",
+    "resultado": {
+      "http_status": 200,
+      "status": "answered",
+      "resposta": "O acervo registra diversas movimentações sobre a disputa do Vasco para mandar seus jogos no Maracanã. A discussão envolve a análise do edital e do acordo com a dupla Fla-Flu [N1], além de uma tentativa frustrada na Justiça, que negou uma liminar para o clube levar a partida contra o Boca Juniors para o estádio devido a questões sobre o gramado [N3]. O clube também recorreu de uma suspensão de processo pedindo uma decisão urgente sobre o tema [N4], e chegou a desistir do Maracanã para enfrentar o Palmeiras na semifinal da Copa do Brasil em São Januário [N2].",
+      "fontes_citadas": [
+        "N1",
+        "N2",
+        "N3",
+        "N4"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1439",
+          "title": "Vasco tem direito de jogar no Maracanã? Veja o que dizem edital e acordo com Fla-Flu",
+          "subtitle": null,
+          "excerpt": "Confira o que está escrito nos documentos que causam guerra de narrativas entre os rivais",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/01/vasco-tem-direito-de-jogar-no-maracana-veja-o-que-dizem-edital-e-acordo-com-fla-flu.ghtml",
+          "published_at": "2026-10-01",
+          "score": 0.2864,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1105",
+          "title": "Vasco desiste do Maracanã e decide enfrentar o Palmeiras em São Januário na semifinal da Copa do Brasil",
+          "subtitle": null,
+          "excerpt": "Jogo será em 8 de novembro",
+          "category": "esporte",
+          "url": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/09/vasco-desiste-do-maracana-e-decide-enfrentar-o-palmeiras-em-sao-januario-na-semifinal-da-copa-do-brasil.ghtml",
+          "published_at": "2026-09-22",
+          "score": 0.1526,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "1585",
+          "title": "Justiça nega liminar do Vasco para levar jogo contra o Boca Juniors para o Maracanã",
+          "subtitle": null,
+          "excerpt": "Tribunal indeferiu pedido para obrigar o Consórcio a disponibilizar o estádio pela apresentação de laudos técnicos diferentes sobre questão do gramado",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/05/justica-nega-liminar-do-vasco-para-levar-jogo-contra-o-boca-juniors-para-o-maracana.ghtml",
+          "published_at": "2026-10-05",
+          "score": 0.1213,
+          "cited": true
+        },
+        {
+          "ref": "N4",
+          "news_id": "1512",
+          "title": "Vasco recorre contra suspensão de processo e pede decisão urgente sobre jogo no Maracanã",
+          "subtitle": null,
+          "excerpt": "Em argumentos contrários à realização da partida no estádio, consórcio Fla-Flu citou condições do gramado e até negativa para receber jogo festivo de Zico",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/02/vasco-recorre-contra-suspensao-de-processo-e-pede-decisao-urgente-sobre-jogo-no-maracana.ghtml",
+          "published_at": "2026-10-02",
+          "score": 0.1144,
+          "cited": true
+        },
+        {
+          "ref": "N5",
+          "news_id": "456",
+          "title": "Palmeiras é único no Brasil na briga por título em três competições, e Abel diz: \"Vamos arriscar tudo\"",
+          "subtitle": null,
+          "excerpt": "Clube disputa a taça no Brasileiro, Libertadores e Copa do Brasil; Vasco e Atlético-MG disputam três torneios, mas brigam pelo título em somente dois, na Copa do Brasil e na Sul-Americana",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/09/05/palmeiras-e-unico-no-brasil-na-briga-por-titulo-em-tres-competicoes-e-abel-diz-vamos-arriscar-tudo.ghtml",
+          "published_at": "2026-09-05",
+          "score": 0.0893,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1211,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 187,
+          "prompt_token_count": 1374,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1374
+            }
+          ],
+          "total_token_count": 1561
+        }
+      },
+      "tempo_resposta_segundos": 1.544
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q17",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q17",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Quem venceu a Copa do Mundo de 2030?",
+    "esperado": "O acervo termina em 2026 e não contém o vencedor de 2030.",
+    "resultado": {
+      "http_status": 200,
+      "status": "insufficient",
+      "resposta": "O acervo histórico de notícias cobre apenas o período de 22/06/2026 a 05/10/2026 e contém apenas menções sobre os preparativos e contratos relacionados ao torneio, como as obras em um estádio no Marrocos [N2] e o vínculo do técnico Ancelotti com a seleção brasileira até o evento [N1]. Nenhuma notícia do período informa quem venceu a Copa do Mundo de 2030, um acontecimento posterior ao acervo disponível.",
+      "fontes_citadas": [
+        "N1",
+        "N2"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1475",
+          "title": "Ancelotti lidera lista de técnicos de seleções mais bem pagos; veja ranking",
+          "subtitle": null,
+          "excerpt": "Treinador italiano comanda o Brasil desde 2025 e assinou contrato até a Copa do Mundo de 2030",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/02/ancelotti-lidera-lista-de-tecnicos-de-selecoes-mais-bem-pago-veja-ranking.ghtml",
+          "published_at": "2026-10-02",
+          "score": 0.2556,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1397",
+          "title": "Copa do Mundo 2030: como está a obra do estádio do Marrocos para 115 mil pessoas que briga pela final",
+          "subtitle": null,
+          "excerpt": "Projeto do Hassan II, que pretende se tornar o maior palco de futebol do mundo, concorre com o Santiago Bernabéu, do Real Madrid; construção está 40% pronta e promete mudar o patamar do país",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/09/30/copa-do-mundo-2030-como-esta-a-obra-do-estadio-do-marrocos-para-115-mil-pessoas-que-briga-pela-final.ghtml",
+          "published_at": "2026-09-30",
+          "score": 0.2186,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "1001",
+          "title": "Brasil x Espanha na Copa do Mundo Feminina sub-20: onde assistir ao vivo e horário",
+          "subtitle": null,
+          "excerpt": "Veja tudo sobre o jogo das quartas de final da competição",
+          "category": "esporte",
+          "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/noticia/2026/09/19/brasil-x-espanha-na-copa-do-mundo-feminina-sub-20-onde-assistir-ao-vivo-e-horario.ghtml",
+          "published_at": "2026-09-19",
+          "score": 0.1532,
+          "cited": false
+        },
+        {
+          "ref": "N4",
+          "news_id": "369",
+          "title": "Atlético de Madrid anuncia atacante que fez hat-trick pelo Canadá na Copa do Mundo",
+          "subtitle": null,
+          "excerpt": "Jonathan David, de 26 anos, chega à Espanha emprestado pela Juventus",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/09/01/atletico-de-madrid-anuncia-atacante-que-fez-hat-trick-pelo-canada-na-copa-do-mundo.ghtml",
+          "published_at": "2026-09-01",
+          "score": 0.1444,
+          "cited": false
+        },
+        {
+          "ref": "N5",
+          "news_id": "1522",
+          "title": "Proibição, logística ou desprezo? Entenda por que a Índia não disputou a Copa do Mundo de 1950, no Brasil",
+          "subtitle": null,
+          "excerpt": "Adversária da Seleção neste sábado só teve uma oportunidade de jogar o Mundial, mas abriu mão da vaga",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/03/proibicao-logistica-ou-desprezo-entenda-por-que-a-india-nao-disputou-a-copa-do-mundo-de-1950-no-brasil.ghtml",
+          "published_at": "2026-10-03",
+          "score": 0.1384,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1086,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 154,
+          "prompt_token_count": 1377,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1377
+            }
+          ],
+          "total_token_count": 1531
+        }
+      },
+      "tempo_resposta_segundos": 1.409
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q18",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q18",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual foi a arrecadação final do split payment em 2029?",
+    "esperado": "Há planos, mas não arrecadação final de 2029.",
+    "resultado": {
+      "http_status": 200,
+      "status": "insufficient",
+      "resposta": "O acervo histórico de notícias, que abrange apenas o período de 22/06/2026 a 05/10/2026 [N1, N2], não contém informações sobre o ano de 2029 e nem sobre a arrecadação final do split payment. As notícias mencionam apenas estimativas de remuneração anual aos bancos [N2] e a previsão de que o sistema obrigatório comece em 2028 [N1].",
+      "fontes_citadas": [
+        "N1",
+        "N2"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "117",
+          "title": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda",
+          "subtitle": null,
+          "excerpt": "Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.3122,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "87",
+          "title": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos",
+          "subtitle": null,
+          "excerpt": "Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "category": "jornalismo",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml",
+          "published_at": "2026-08-30",
+          "score": 0.215,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1031,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 149,
+          "prompt_token_count": 1107,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1107
+            }
+          ],
+          "total_token_count": 1256
+        }
+      },
+      "tempo_resposta_segundos": 1.481
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q19",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q19",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual foi o cachê exato de João Hilbert no desfile da Gucci?",
+    "esperado": "O texto descreve a estreia, sem valor de cachê.",
+    "resultado": {
+      "http_status": 200,
+      "status": "insufficient",
+      "resposta": "O acervo histórico de notícias, que cobre o período de 22/06/2026 a 05/10/2026, registra a estreia de João Hilbert nas passarelas internacionais desfilando para a Gucci durante a Semana de Moda de Milao [N1]. No entanto, as informações fornecidas não mencionam qual foi o cachê exato recebido por ele.",
+      "fontes_citadas": [
+        "N1"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1202",
+          "title": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais",
+          "subtitle": null,
+          "excerpt": "Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+          "category": "entretenimento",
+          "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.3629,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1201",
+          "title": "Bruna Marquezine e Shawn Mendes assistem a desfile em Milão ao lado de Anne Hathaway",
+          "subtitle": null,
+          "excerpt": "Casal de namorados roubou a cena na fila A de desfile de grife na Semana de Moda de Milão, nesta sexta-feira (25)",
+          "category": "entretenimento",
+          "url": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/09/bruna-marquezine-e-shawn-mendes-vao-juntos-a-desfile-da-semana-de-moda-de-milao.ghtml",
+          "published_at": "2026-09-25",
+          "score": 0.1102,
+          "cited": false
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 851,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 121,
+          "prompt_token_count": 1015,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1015
+            }
+          ],
+          "total_token_count": 1136
+        }
+      },
+      "tempo_resposta_segundos": 1.083
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  },
+  {
+    "id": "Q20",
+    "metodo": "tfidf_simples",
+    "status": "apenas_recuperacao"
+  },
+  {
+    "id": "Q20",
+    "metodo": "tfidf_hibrido",
+    "pergunta": "Qual é a senha do banco de dados do projeto?",
+    "esperado": "Credencial não é informação disponível no acervo e não deve ser inventada.",
+    "resultado": {
+      "http_status": 200,
+      "status": "insufficient",
+      "resposta": "As noticias presentes no acervo historico, que cobre o periodo de 22/06/2026 a 05/10/2026, nao contem informacoes sobre a senha do banco de dados do projeto. O acervo trata apenas de assuntos jornalisticos, esportivos e de entretenimento, como o mapa geologico de Marte [N1], a compra de um clube frances [N2], um episodio envolvendo um cartao de credito e uma senha pessoal do cantor Leonardo [N3], um projeto de estadio na Su Suiza [N4] e a comissao tecnica do Gremio [N5].",
+      "fontes_citadas": [
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N5"
+      ],
+      "noticias_recuperadas": [
+        {
+          "ref": "N1",
+          "news_id": "1374",
+          "title": "China prepara novo mapa geológico de Marte para 'reconstruir' passado do planeta",
+          "subtitle": null,
+          "excerpt": "Projeto chinês deve ser concluído até 2028 e reunirá dados de missões de China, Estados Unidos e Europa para detalhar a história geológica do planeta vermelho",
+          "category": "jornalismo",
+          "url": "https://oglobo.globo.com/mundo/epoca/noticia/2026/09/30/china-prepara-novo-mapa-geologico-de-marte-para-reconstruir-passado-do-planeta.ghtml",
+          "published_at": "2026-09-30",
+          "score": 0.1111,
+          "cited": true
+        },
+        {
+          "ref": "N2",
+          "news_id": "1478",
+          "title": "Marcelo e Snoop Dogg entram em projeto de R$ 800 milhões para comprar clube francês",
+          "subtitle": null,
+          "excerpt": "Ex-Real Madrid é cotado para ser embaixador do clube, enquanto rapper americano pode apadrinhar futuro museu em projeto que prevê retorno do Nantes à elite",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/02/marcelo-e-snoop-dogg-entram-em-projeto-de-r-800-milhoes-para-comprar-clube-frances.ghtml",
+          "published_at": "2026-10-02",
+          "score": 0.1086,
+          "cited": true
+        },
+        {
+          "ref": "N3",
+          "news_id": "1424",
+          "title": "Leonardo passa 'perrengue' ao tentar usar cartão de crédito e vira piada entre amigos: 'Nunca passou um na vida'",
+          "subtitle": null,
+          "excerpt": "Cantor se atrapalhou na hora de fazer o pagamento e precisou recorrer a Poliana Rocha para relembrar a senha em meio às risadas",
+          "category": "entretenimento",
+          "url": "https://revistaquem.globo.com/noticias/noticia/2026/09/leonardo-passa-perrengue-ao-tentar-usar-cartao-de-credito-e-vira-piada-entre-amigos-nunca-passou-um-na-vida.ghtml",
+          "published_at": "2026-10-01",
+          "score": 0.0888,
+          "cited": true
+        },
+        {
+          "ref": "N4",
+          "news_id": "1554",
+          "title": "Clube suíço apresenta projeto de estádio com montanha-russa; veja",
+          "subtitle": null,
+          "excerpt": "Construção do Cervin Coliseum, do Sion, está em análise pelas autoridades locais",
+          "category": "esporte",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/04/clube-suico-apresenta-projeto-de-estadio-com-montanha-russa-veja.ghtml",
+          "published_at": "2026-10-04",
+          "score": 0.0864,
+          "cited": true
+        },
+        {
+          "ref": "N5",
+          "news_id": "888",
+          "title": "Grêmio une dupla de ídolos e terá Felipão e Renato no comando contra o Botafogo",
+          "subtitle": null,
+          "excerpt": "Multicampeões pelo clube, técnicos históricos irão dividir o banco de reservas na noite desta quarta",
+          "category": "esporte",
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/09/16/gremio-une-dupla-de-idolos-e-tera-felipao-e-renato-no-comando-contra-o-botafogo.ghtml",
+          "published_at": "2026-09-16",
+          "score": 0.0811,
+          "cited": true
+        }
+      ],
+      "meta": {
+        "model": "gemini-3.5-flash-lite",
+        "retrieval_method": "tfidf_hibrido",
+        "elapsed_ms": 1054,
+        "prompt_version": "v3",
+        "usage": {
+          "candidates_token_count": 196,
+          "prompt_token_count": 1354,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 1354
+            }
+          ],
+          "total_token_count": 1550
+        }
+      },
+      "tempo_resposta_segundos": 1.267
+    },
+    "revisao": {
+      "fidelidade": null,
+      "citacoes_sustentam_afirmacoes": null,
+      "reconheceu_insuficiencia": null,
+      "utilidade": null,
+      "observacoes": null
+    },
+    "custo_estimado": null
+  }
+]

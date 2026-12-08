@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q01",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q02",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q02",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q03",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q03",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q04",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q04",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q05",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q05",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q06",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q06",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q07",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q07",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q08",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q08",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q09",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q09",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q10",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q10",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q11",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q11",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q12",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q12",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q13",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q13",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q14",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q14",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q15",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q15",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q16",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q16",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q17",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q17",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q18",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q18",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q19",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q19",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q20",
+    "metodo": "tfidf_simples",
+    "status": "pendente_chave_e_execucao_real"
+  },
+  {
+    "id": "Q20",
+    "metodo": "tfidf_hibrido",
+    "status": "pendente_chave_e_execucao_real"
+  }
+]

@@ -47,27 +47,42 @@ export function AboutSections() {
         </ol>
         <p>
           A pergunta é usada para buscar notícias na base. As mais relacionadas são enviadas ao LLM
-          com identificadores ([N1], [N2]…), e o modelo responde usando somente esses textos.
+          com identificadores ([N1], [N2]…). O modelo é orientado a responder somente com esses textos; confira as fontes para verificar a resposta.
         </p>
       </Section>
 
       <Section id="base" title="Base e técnicas">
-        {/* TODO: preencher com dados reais (Pessoas 1 e 2) */}
         <List
           items={[
-            'Notícias coletadas do globo.com: esportes, entretenimento e jornalismo.',
-            'Recuperação: a definir (busca da Unidade 3).',
-            'Geração: a definir (modelo e provedor).',
+            'Acervo de 1.368 notícias (títulos e subtítulos) coletadas do globo.com entre 22/06/2026 e 05/10/2026: jornalismo (472), entretenimento (453) e esporte (443).',
+            'Recuperação (Pessoa 1): TF-IDF Híbrido com similaridade do cosseno combinando palavras/bigramas, lemas da Unidade 3, radicais de caracteres (char_wb) e editorias extraídas da URL, preservando o texto original para o modelo.',
+            'Geração (Pessoa 2): Google Gemini via API com baixa temperatura (0.2), prompt estruturado com citação obrigatória de fontes ([N1]–[N5]) e filtro de relevância mínima.',
           ]}
         />
+      </Section>
+
+      <Section id="avaliacao" title="Avaliação exploratória">
+        <p>
+          Comparamos duas buscas em 20 perguntas. Nas 16 que tinham resposta no acervo,
+          a busca híbrida encontrou ao menos uma fonte esperada entre as cinco primeiras
+          em 14 casos (87,5%); a referência simples, em 12 (75%).
+        </p>
+        <p className="text-sm text-muted">
+          As perguntas e os julgamentos foram preparados com assistência de IA e precisam de
+          conferência da equipe. O conjunto é pequeno: esse resultado não garante desempenho
+          geral nem fidelidade das respostas. Os critérios, exemplos de erros e resultados
+          completos estão na documentação do repositório.
+        </p>
       </Section>
 
       <Section id="limitacoes" title="Limitações e uso">
         <List
           items={[
             'O assistente consulta apenas o acervo do projeto, que pode conter notícias antigas.',
+            'Não é necessário informar chave de API. O modelo é fornecido pelo Google; as consultas dependem da disponibilidade e da cota gratuita do serviço.',
+            'Sua pergunta e as notícias recuperadas são enviadas ao Google para gerar a resposta. Evite incluir dados pessoais.',
             'Acontecimentos posteriores à coleta não estão na base.',
-            'Se as notícias não forem suficientes, o assistente informa isso em vez de responder.',
+            'O modelo é orientado a reconhecer quando os textos não permitem responder; essa avaliação pode falhar.',
             'Respostas geradas podem conter erros: confira sempre as fontes citadas.',
           ]}
         />
@@ -86,7 +101,7 @@ export function AboutSections() {
           href={project.repoUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block text-accent hover:underline"
+          className="inline-block text-accent underline underline-offset-2"
         >
           Repositório do projeto ↗
         </a>

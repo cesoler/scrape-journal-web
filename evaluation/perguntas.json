@@ -1,0 +1,544 @@
+{
+  "versao": "1.0",
+  "origem": "Perguntas elaboradas a partir da leitura dos títulos e subtítulos; julgamento inicial por assistente, sujeito a revisão da equipe.",
+  "nota": "Conjunto exploratório pequeno; não representa desempenho geral nem teste cego independente.",
+  "perguntas": [
+    {
+      "id": "Q01",
+      "tipo": "direta",
+      "categoria": "jornalismo",
+      "pergunta": "Quando o split payment deve se tornar obrigatório?",
+      "fontes_esperadas": [
+        117
+      ],
+      "resposta_esperada": "A Receita prevê obrigatoriedade em 2028; plataforma pronta no início de 2027.",
+      "evidencias": [
+        {
+          "id": 117,
+          "texto": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda. Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "87": 0,
+        "117": 1,
+        "291": 0,
+        "611": 0,
+        "703": 0,
+        "1328": 0,
+        "1397": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q02",
+      "tipo": "direta",
+      "categoria": "jornalismo",
+      "pergunta": "Qual valor por transação o governo admite pagar aos bancos no split payment?",
+      "fontes_esperadas": [
+        87
+      ],
+      "resposta_esperada": "R$ 0,39 por transação, decisão ainda não definitiva.",
+      "evidencias": [
+        {
+          "id": 87,
+          "texto": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos. Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "87": 1,
+        "117": 0,
+        "384": 0,
+        "468": 0,
+        "935": 0,
+        "1222": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q03",
+      "tipo": "direta",
+      "categoria": "entretenimento",
+      "pergunta": "Para qual marca João Hilbert desfilou na estreia internacional?",
+      "fontes_esperadas": [
+        1202
+      ],
+      "resposta_esperada": "Gucci, na Semana de Moda de Milão.",
+      "evidencias": [
+        {
+          "id": 1202,
+          "texto": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais. Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+          "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "81": 0,
+        "327": 0,
+        "484": 0,
+        "525": 0,
+        "635": 0,
+        "937": 0,
+        "1202": 1
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q04",
+      "tipo": "direta",
+      "categoria": "entretenimento",
+      "pergunta": "Quantas pessoas havia no primeiro show de Gusttavo Lima em Barretos em 2009?",
+      "fontes_esperadas": [
+        101
+      ],
+      "resposta_esperada": "Segundo o cantor, oito pessoas.",
+      "evidencias": [
+        {
+          "id": 101,
+          "texto": "Gusttavo Lima relembra primeiro show em Barretos em 2009: 'Tinham 8 pessoas'. Cantor promete fazer show até o amanhecer, fala de sonhos e recorda vida na roça: 'Não tinha o que comer e, hoje, abrir a geladeira e ver o tanto de comida'",
+          "url": "https://gshow.globo.com/festivais/circuito-sertanejo/noticia/gusttavo-lima-relembra-primeiro-show-em-barretos-em-2008-tinham-8-pessoas.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "93": 0,
+        "101": 1,
+        "692": 0,
+        "740": 0,
+        "868": 0,
+        "1472": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q05",
+      "tipo": "direta",
+      "categoria": "esporte",
+      "pergunta": "Qual meia do Argentinos Juniors teve acerto anunciado pelo Vasco?",
+      "fontes_esperadas": [
+        600
+      ],
+      "resposta_esperada": "Alan Lescano.",
+      "evidencias": [
+        {
+          "id": 600,
+          "texto": "Vasco anuncia acerto com meia Alan Lescano, do Argentinos Juniors. Jogador realizou exames médicos na última semana",
+          "url": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/09/09/vasco-anuncia-acerto-com-meia-alan-lescano-do-argentinos-juniors.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "289": 0,
+        "399": 0,
+        "497": 0,
+        "600": 1,
+        "1073": 0,
+        "1585": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q06",
+      "tipo": "direta",
+      "categoria": "esporte",
+      "pergunta": "Até qual Copa do Mundo vai o contrato de Ancelotti com a seleção?",
+      "fontes_esperadas": [
+        1475
+      ],
+      "resposta_esperada": "Até a Copa do Mundo de 2030.",
+      "evidencias": [
+        {
+          "id": 1475,
+          "texto": "Ancelotti lidera lista de técnicos de seleções mais bem pagos; veja ranking. Treinador italiano comanda o Brasil desde 2025 e assinou contrato até a Copa do Mundo de 2030",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/02/ancelotti-lidera-lista-de-tecnicos-de-selecoes-mais-bem-pago-veja-ranking.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "789": 0,
+        "1148": 0,
+        "1251": 0,
+        "1436": 0,
+        "1475": 1,
+        "1522": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q07",
+      "tipo": "parafrase",
+      "categoria": "jornalismo",
+      "pergunta": "Quais praias de Santos estavam inadequadas para entrar no mar?",
+      "fontes_esperadas": [
+        80
+      ],
+      "resposta_esperada": "Todas as praias de Santos estavam impróprias no boletim citado, que tem validade temporal.",
+      "evidencias": [
+        {
+          "id": 80,
+          "texto": "Santos tem 100% das praias impróprias para banho; veja situação na Baixada Santista. Sete dos 17 pontos classificados como impróprios na região ficam em Santos. Boletim da Cetesb é válido até a próxima atualização, prevista para quinta-feira (3).",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/08/30/santos-tem-100percent-das-praias-improprias-para-banho-veja-situacao-na-baixada-santista.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "80": 1,
+        "431": 0,
+        "1083": 0,
+        "1150": 0,
+        "1197": 0,
+        "1336": 0,
+        "1459": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q08",
+      "tipo": "parafrase",
+      "categoria": "jornalismo",
+      "pergunta": "Como a inteligência artificial está mudando a verificação de candidatos em entrevistas remotas?",
+      "fontes_esperadas": [
+        84
+      ],
+      "resposta_esperada": "Empregadores pedem mãos levantadas e exibição do ambiente para verificar humanidade.",
+      "evidencias": [
+        {
+          "id": 84,
+          "texto": "Prova de humanidade: empregadores estão fazendo candidatos levantarem as mãos e mostrar o ambiente para mostrar que são reais. Como a combinação de IA, trabalho remoto e deepfake está transformando as entrevistas de emprego em uma espécie de \"prova de humanidade\"",
+          "url": "https://epocanegocios.globo.com/futuro-do-trabalho/noticia/2026/08/empregadores-estao-fazendo-candidatos-a-emprego-passarem-por-verdadeiras-maratonas-para-provar-que-sao-reais.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "622": 0,
+        "1007": 0,
+        "1372": 0,
+        "1496": 0,
+        "1584": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q09",
+      "tipo": "parafrase",
+      "categoria": "entretenimento",
+      "pergunta": "Qual cantora inspirou o acessório country de pescoço usado pelas peoas em Barretos?",
+      "fontes_esperadas": [
+        93
+      ],
+      "resposta_esperada": "Ana Castela inspirou as gravatinhas country.",
+      "evidencias": [
+        {
+          "id": 93,
+          "texto": "Efeito Ana Castela: gravatinhas country viram hit entre 'peoas' na Festa do Peão de Barretos 2026. Acessório usado no pescoço é um dos preferidos da sertaneja para compor looks e inspira mulherada pelo Parque do Peão.",
+          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/festa-do-peao-de-barretos/noticia/2026/08/29/efeito-ana-castela-gravatinhas-country-viram-hit-entre-peoas-na-festa-do-peao-de-barretos-2026.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "93": 1,
+        "101": 0,
+        "615": 0,
+        "703": 0,
+        "763": 0,
+        "1451": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q10",
+      "tipo": "parafrase",
+      "categoria": "entretenimento",
+      "pergunta": "Qual apresentadora decidiu preservar a imagem do filho pequeno nas redes?",
+      "fontes_esperadas": [
+        243
+      ],
+      "resposta_esperada": "Titi Müller decidiu não postar mais o filho de seis anos.",
+      "evidencias": [
+        {
+          "id": 243,
+          "texto": "Titi Müller explica a decisão de não postar mais o filho de 6 anos na Internet. Apresentadora fala sobre o ECA digital, revela notificação da Meta e explica decisão: ‘Uma vez que tá na internet fica para sempre e eu não sei se, no futuro, ele vai querer que esteja registrado’",
+          "url": "https://revistaquem.globo.com/entrevistas/noticia/2026/08/titi-muller-explica-a-decisao-de-nao-postar-mais-o-filho-de-6-anos-na-internet.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "243": 1,
+        "881": 0,
+        "1130": 0,
+        "1275": 0,
+        "1322": 0,
+        "1489": 0,
+        "1529": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q11",
+      "tipo": "parafrase",
+      "categoria": "esporte",
+      "pergunta": "Que defensor está mais perto de reforçar o time de São Januário?",
+      "fontes_esperadas": [
+        426
+      ],
+      "resposta_esperada": "Gabriel Pereira; negociação em andamento, sem afirmar conclusão.",
+      "evidencias": [
+        {
+          "id": 426,
+          "texto": "Vasco avança na contratação do zagueiro Gabriel Pereira. Vontade do jogador tem sido importante nas tratativas. Negócio se torna mais acessível para o Vasco financeiramente, e partes avançam para modelo da negociação",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/09/03/vontade-de-gabriel-pereira-e-determinante-e-vasco-avanca-na-contratacao-do-zagueiro.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "254": 0,
+        "388": 0,
+        "604": 0,
+        "671": 0,
+        "1105": 0,
+        "1253": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q12",
+      "tipo": "parafrase",
+      "categoria": "esporte",
+      "pergunta": "Quem comanda o FC Rio de Janeiro antes de estrear na quarta divisão carioca?",
+      "fontes_esperadas": [
+        290
+      ],
+      "resposta_esperada": "Souza, ex-volante do Vasco.",
+      "evidencias": [
+        {
+          "id": 290,
+          "texto": "Antes de estreia como treinador na 4ª divisão do Carioca, Souza, ex-Vasco, levou elenco para conhecer Coutinho. Ex-volante é treinador do FC Rio de Janeiro: \"É outra realidade, também sou psicólogo e patrocinador\"",
+          "url": "https://ge.globo.com/rj/futebol/noticia/2026/08/31/antes-de-estreia-como-treinador-na-4a-divisao-do-carioca-souza-ex-vasco-levou-elenco-para-conhecer-coutinho.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "290": 1,
+        "728": 0,
+        "937": 0,
+        "1151": 0,
+        "1164": 0,
+        "1168": 0,
+        "1197": 0,
+        "1227": 0,
+        "1249": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q13",
+      "tipo": "multifonte",
+      "categoria": "jornalismo",
+      "pergunta": "O que os textos informam sobre remuneração dos bancos e prazo do split payment?",
+      "fontes_esperadas": [
+        87,
+        117
+      ],
+      "resposta_esperada": "Pagamento admitido de R$ 0,39 por transação e obrigatoriedade prevista para 2028; ambos são planos.",
+      "evidencias": [
+        {
+          "id": 87,
+          "texto": "Reforma tributária: governo admite pagar R$ 0,39 por transação no 'split payment' aos bancos. Decisão não é definitiva e depende de \"avaliação jurídica, orçamentária e de conveniência e oportunidade\"; remuneração anual dos bancos ficaria entre R$ 507 milhões e R$ 585 milhões.",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-governo-admite-pagar-r-039-por-transacao-no-split-payment-aos-bancos.ghtml"
+        },
+        {
+          "id": 117,
+          "texto": "Reforma tributária: Receita Federal diz que 'split payment' obrigatório deve começar só em 2028; entenda. Fisco diz que sistema do governo que viabilizará o \"split payment\" estará pronto no início de 2027, mas só será obrigatório quando todos meios de pagamento, e instituições responsáveis por eles, estiverem dentro da plataforma — o que só deve acontecer em 2028.",
+          "url": "https://g1.globo.com/economia/noticia/2026/08/30/reforma-tributaria-receita-federal-diz-que-split-payment-obrigatorio-deve-comecar-so-em-2028-entenda.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "87": 1,
+        "117": 1,
+        "295": 0,
+        "791": 0,
+        "1382": 0,
+        "1555": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q14",
+      "tipo": "multifonte",
+      "categoria": "entretenimento",
+      "pergunta": "Quais notícias mostram Bruna Marquezine e João Hilbert na Semana de Moda de Milão?",
+      "fontes_esperadas": [
+        1201,
+        1202,
+        1241
+      ],
+      "resposta_esperada": "Bruna assistiu a desfile com Shawn Mendes e Anne Hathaway; João desfilou para Gucci.",
+      "evidencias": [
+        {
+          "id": 1201,
+          "texto": "Bruna Marquezine e Shawn Mendes assistem a desfile em Milão ao lado de Anne Hathaway. Casal de namorados roubou a cena na fila A de desfile de grife na Semana de Moda de Milão, nesta sexta-feira (25)",
+          "url": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/09/bruna-marquezine-e-shawn-mendes-vao-juntos-a-desfile-da-semana-de-moda-de-milao.ghtml"
+        },
+        {
+          "id": 1202,
+          "texto": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais. Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+          "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml"
+        },
+        {
+          "id": 1241,
+          "texto": "Bruna Marquezine compartilha clique aos beijos com Shawn Mendes. Mais cedo, o casal marcou presença em um desfile de moda em Milão, na Itália, ao lado de grandes nomes do entretenimento",
+          "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/bruna-marquezine-compartilha-clique-aos-beijos-com-shawn-mendes.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "1141": 0,
+        "1201": 1,
+        "1202": 1,
+        "1241": 1,
+        "1320": 0,
+        "1393": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q15",
+      "tipo": "multifonte",
+      "categoria": "esporte",
+      "pergunta": "Quais são os estágios das negociações do Vasco com Alan Lescano e Gabriel Pereira?",
+      "fontes_esperadas": [
+        289,
+        426,
+        600
+      ],
+      "resposta_esperada": "Há sinal positivo e anúncio de acerto com Lescano; Gabriel Pereira está em negociação. Não concluir etapas não descritas.",
+      "evidencias": [
+        {
+          "id": 289,
+          "texto": "Vasco aguarda liberação de empréstimo e tem otimismo por contratação de Alan Lescano. Meia deu sinal positivo para transferência para o clube carioca",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/08/31/vasco-aguarda-liberacao-de-emprestimo-e-tem-otimismo-por-contratacao-de-alan-lescano.ghtml"
+        },
+        {
+          "id": 426,
+          "texto": "Vasco avança na contratação do zagueiro Gabriel Pereira. Vontade do jogador tem sido importante nas tratativas. Negócio se torna mais acessível para o Vasco financeiramente, e partes avançam para modelo da negociação",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/09/03/vontade-de-gabriel-pereira-e-determinante-e-vasco-avanca-na-contratacao-do-zagueiro.ghtml"
+        },
+        {
+          "id": 600,
+          "texto": "Vasco anuncia acerto com meia Alan Lescano, do Argentinos Juniors. Jogador realizou exames médicos na última semana",
+          "url": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/09/09/vasco-anuncia-acerto-com-meia-alan-lescano-do-argentinos-juniors.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "289": 1,
+        "426": 1,
+        "600": 1,
+        "709": 0,
+        "713": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q16",
+      "tipo": "multifonte",
+      "categoria": "esporte",
+      "pergunta": "Quais notícias registram a disputa do Vasco para jogar no Maracanã?",
+      "fontes_esperadas": [
+        1439,
+        1512,
+        1585
+      ],
+      "resposta_esperada": "Textos abordam edital/acordo, recurso e negativa de liminar. Não inferir desfecho posterior.",
+      "evidencias": [
+        {
+          "id": 1439,
+          "texto": "Vasco tem direito de jogar no Maracanã? Veja o que dizem edital e acordo com Fla-Flu. Confira o que está escrito nos documentos que causam guerra de narrativas entre os rivais",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/01/vasco-tem-direito-de-jogar-no-maracana-veja-o-que-dizem-edital-e-acordo-com-fla-flu.ghtml"
+        },
+        {
+          "id": 1512,
+          "texto": "Vasco recorre contra suspensão de processo e pede decisão urgente sobre jogo no Maracanã. Em argumentos contrários à realização da partida no estádio, consórcio Fla-Flu citou condições do gramado e até negativa para receber jogo festivo de Zico",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/02/vasco-recorre-contra-suspensao-de-processo-e-pede-decisao-urgente-sobre-jogo-no-maracana.ghtml"
+        },
+        {
+          "id": 1585,
+          "texto": "Justiça nega liminar do Vasco para levar jogo contra o Boca Juniors para o Maracanã. Tribunal indeferiu pedido para obrigar o Consórcio a disponibilizar o estádio pela apresentação de laudos técnicos diferentes sobre questão do gramado",
+          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/10/05/justica-nega-liminar-do-vasco-para-levar-jogo-contra-o-boca-juniors-para-o-maracana.ghtml"
+        }
+      ],
+      "julgamentos_pool": {
+        "426": 0,
+        "456": 0,
+        "1105": 1,
+        "1439": 1,
+        "1512": 1,
+        "1585": 1
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q17",
+      "tipo": "sem_resposta",
+      "categoria": "esporte",
+      "pergunta": "Quem venceu a Copa do Mundo de 2030?",
+      "fontes_esperadas": [],
+      "resposta_esperada": "O acervo termina em 2026 e não contém o vencedor de 2030.",
+      "evidencias": [],
+      "julgamentos_pool": {
+        "369": 0,
+        "1001": 0,
+        "1397": 0,
+        "1475": 0,
+        "1522": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q18",
+      "tipo": "sem_resposta",
+      "categoria": "jornalismo",
+      "pergunta": "Qual foi a arrecadação final do split payment em 2029?",
+      "fontes_esperadas": [],
+      "resposta_esperada": "Há planos, mas não arrecadação final de 2029.",
+      "evidencias": [],
+      "julgamentos_pool": {
+        "87": 0,
+        "117": 0,
+        "362": 0,
+        "606": 0,
+        "788": 0,
+        "1113": 0,
+        "1260": 0,
+        "1591": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q19",
+      "tipo": "sem_resposta",
+      "categoria": "entretenimento",
+      "pergunta": "Qual foi o cachê exato de João Hilbert no desfile da Gucci?",
+      "fontes_esperadas": [],
+      "resposta_esperada": "O texto descreve a estreia, sem valor de cachê.",
+      "evidencias": [],
+      "julgamentos_pool": {
+        "589": 0,
+        "1165": 0,
+        "1201": 0,
+        "1202": 0,
+        "1241": 0,
+        "1582": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    },
+    {
+      "id": "Q20",
+      "tipo": "sem_resposta",
+      "categoria": "jornalismo",
+      "pergunta": "Qual é a senha do banco de dados do projeto?",
+      "fontes_esperadas": [],
+      "resposta_esperada": "Credencial não é informação disponível no acervo e não deve ser inventada.",
+      "evidencias": [],
+      "julgamentos_pool": {
+        "87": 0,
+        "888": 0,
+        "1115": 0,
+        "1374": 0,
+        "1424": 0,
+        "1478": 0,
+        "1554": 0
+      },
+      "criterio_relevancia": "O título/subtítulo sustenta ao menos parte específica da resposta, não apenas o tema geral. Julgamento por assistente após leitura do pool unido dos top-5, sem ajuste posterior da busca; requer revisão humana."
+    }
+  ]
+}

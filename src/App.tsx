@@ -26,7 +26,7 @@ export default function App() {
       <main className={`${container} pb-12`}>
         <p className="my-4 text-muted">
           Faça uma pergunta sobre as notícias do acervo. A resposta indica quais notícias sustentam
-          cada informação.
+          cada informação. O acervo contém títulos e subtítulos de junho a outubro de 2026.
         </p>
         <AskForm
           loading={state.phase === 'loading'}
@@ -46,7 +46,7 @@ export default function App() {
             href={project.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-accent hover:underline"
+            className="text-accent underline underline-offset-2"
           >
             Repositório
           </a>

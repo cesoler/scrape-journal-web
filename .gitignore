@@ -27,3 +27,22 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# Python / backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Publicação e ferramentas locais
+.vercel/
+.browser-tools/
+
+# Pacote de entrega gerado a partir dos arquivos públicos
+entrega/*.zip
+
+# Arquivos temporários do Word
+~$*.docx

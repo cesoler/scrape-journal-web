@@ -1,0 +1,20 @@
+{
+  "url": "https://scrape-journal-web.vercel.app",
+  "publico_sem_login": true,
+  "miniatura_status": 200,
+  "miniatura_tipo": "image/png",
+  "health_status": 200,
+  "health": {
+    "status": "ok",
+    "total_noticias": 1368,
+    "periodo_inicio": "2026-06-22",
+    "periodo_fim": "2026-10-05",
+    "retrieval_method": "tfidf_hibrido",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v4",
+    "api_key_configurada": true
+  },
+  "deploy_id": "dpl_BheYrRLuqiK4B5gG2XP12r83ap9Y",
+  "git_remoto_sincronizado": false,
+  "motivo_git": "Conta conectada com permissão de leitura, sem push."
+}

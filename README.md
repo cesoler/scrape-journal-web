@@ -1,94 +1,166 @@
-# scrape-journal-web
+# Scrape Journal — assistente de notícias com fontes
 
-Interface web do assistente com RAG do **scrape-journal** (Unidade 4).
-Pergunta → busca → notícias → LLM → resposta com fontes.
+Aplicação da modalidade B da Mostra Virtual de PLN. A pessoa pergunta sobre um acervo histórico, o sistema recupera notícias e o Google Gemini produz uma síntese com referências clicáveis. O visitante **não precisa informar chave de API**: a configuração fica exclusivamente no servidor.
 
-React 19 + TypeScript + Vite. Estilo com Tailwind CSS v4 + CVA (`class-variance-authority`).
+- Aplicação: https://scrape-journal-web.vercel.app
+- Repositório oficial: https://github.com/cesoler/scrape-journal-web
+- Coleta e etapas anteriores: https://github.com/cesoler/scrape-journal
+- Material de inscrição: [entrega/inscricao.txt](entrega/inscricao.txt)
+- Avaliação: [docs/AVALIACAO.md](docs/AVALIACAO.md), com dados e execuções em `evaluation/`.
 
-## Executar
+## Equipe
+
+| Integrante | Frente |
+| --- | --- |
+| Maria Eduarda Nascimento | Base e recuperação |
+| Helena Maria da Luz | LLM e prompts |
+| Carlos Eduardo Soler | Interface, integração e publicação |
+| Pedro Scarelli | Avaliação e documentação |
+
+## Dados e funcionamento
+
+A base `backend/base.csv` contém **1.368 notícias** coletadas de portais do grupo Globo, com publicações entre **22/06/2026 e 05/10/2026**: jornalismo (472), entretenimento (453) e esporte (443). A auditoria encontrou zero campos vazios e zero duplicatas por ID, URL ou texto bruto. Todos os registros têm URL e data. O texto disponível é **título + subtítulo**, com média de 222,8 caracteres; não há corpo completo das reportagens.
+
+O CSV é um retrato estático exportado das atividades anteriores. A aplicação não consulta o coletor nem busca notícias recentes na internet. O arquivo original é preservado; a preparação conserva o ID e a URL e descarta apenas entradas sem texto original/ID ou repetidas. Textos processados nunca substituem o original no contexto do modelo.
+
+```text
+Pergunta → recuperação TF-IDF → até 5 notícias com texto original
+         → Google Gemini → validação do formato e referências → resposta + fontes
+```
+
+A busca `tfidf_simples` usa unigramas do campo `texto_processado` exportado da Unidade 3, sem enriquecimento de metadados. É uma referência lexical, não uma reprodução integral do notebook antigo. A busca `tfidf_hibrido` combina 50% palavras/bigramas, 25% lemas enriquecidos e 25% n-gramas de caracteres; usa editoria da URL, categoria e expansão lexical fixa. Mantivemos o híbrido como padrão após a avaliação exploratória.
+
+Apenas notícias com similaridade de pelo menos **0,08** entram no contexto. O modelo recebe regras separadas da pergunta e das notícias e retorna JSON com `status`, `answer` e `cited_refs`. O servidor verifica formato, referências existentes e correspondência entre lista e citações. Uma recusa continua `insufficient` mesmo quando cita fontes. Essa validação **não comprova a sustentação semântica** de cada afirmação: isso exige avaliação qualitativa.
+
+## Resultados medidos
+
+Conjunto de 20 perguntas: seis diretas, seis paráfrases, quatro com múltiplas fontes e quatro sem resposta. Nas 16 perguntas respondíveis:
+
+| Medida | TF-IDF simples | TF-IDF híbrido |
+| --- | ---: | ---: |
+| Pelo menos uma referência esperada entre as 5 primeiras | 12/16 (75%) | 14/16 (87,5%) |
+| Cobertura média das referências esperadas | 75% | 87,5% |
+| P@5 média no pool anotado | 25% | 27,5% |
+
+As perguntas e os julgamentos foram elaborados/revisados por assistente a partir dos textos originais; precisam de conferência da equipe. A precisão usa o pool unido dos dois top-5. A cobertura usa referências esperadas, não um levantamento exaustivo de todas as notícias relevantes. O conjunto é pequeno e exploratório; os números não comprovam melhoria geral nem fidelidade do LLM. Resultados da geração e da verificação pública são registrados separadamente em `evaluation/` e no relatório.
+
+Na rodada final de geração (V4), as 20 consultas públicas retornaram resposta da API: 14 com resposta e seis com informação insuficiente. As quatro perguntas negativas foram reconhecidas; duas perguntas respondíveis ficaram sem resposta porque a busca não encontrou a fonte esperada. A revisão qualitativa assistida aprovou fidelidade estrita em 18/20 respostas e detectou acréscimo de prenome não fornecido nos textos em duas respostas. Esse problema continua registrado como limitação, sem declarar fidelidade perfeita. A latência média observada nessa rodada foi de 1,194 s, sem incluir as pausas entre consultas. A comparação com V3 e seus denominadores está no relatório.
+
+## Quadro de tecnologias
+
+| Camada | Tecnologia | Uso |
+| --- | --- | --- |
+| Coleta anterior | TypeScript, Puppeteer, PostgreSQL | Formação do acervo no scrape-journal |
+| Preparação e busca | Python, pandas, NumPy, scikit-learn | Auditoria, TF-IDF e similaridade do cosseno |
+| Geração | Google Gemini API, google-genai, requests | Síntese com saída estruturada e referências |
+| API | http.server e Vercel Python Functions | Endpoints compartilhados entre execução local e pública |
+| Interface | React, TypeScript, Vite, Tailwind CSS | Pergunta, resposta, fontes e estados de erro |
+| Verificação | unittest, Oxlint, Playwright, axe-core | Contratos, compilação, navegador e acessibilidade automática |
+| Hospedagem | Vercel | Interface estática e funções Python |
+
+## Executar localmente
+
+Pré-requisitos: Python 3.12 e Node.js 24 com npm. Não é necessário configurar o PostgreSQL para usar esta aplicação.
 
 ```bash
-npm install
-cp .env.example .env.local   # opcional
-npm run dev                  # http://localhost:5173
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp backend/.env.example backend/.env
+npm ci
 ```
 
-Outros scripts: `npm run build`, `npm run preview`, `npm run lint`.
+Preencha `GEMINI_API_KEY` em `backend/.env` com uma chave de projeto gratuito do [Google AI Studio](https://aistudio.google.com/apikey), sem ativar faturamento. Não coloque credenciais em variáveis `VITE_`, que são públicas.
 
-## Mock x back real
+```bash
+# Terminal 1 — backend
+python backend/server.py
 
-Enquanto o back não existe, as respostas vêm de `src/api/mock.ts` (notícias fictícias).
+# Terminal 2 — interface com proxy para o backend
+npm run dev
+```
 
-| Variável | Uso |
-| --- | --- |
-| `VITE_USE_MOCK` | `false` chama o back real. Ausente/outro valor = mock. |
-| `VITE_API_BASE_URL` | URL do back em produção. Vazio = mesma origem (`/api`). |
-| `API_PROXY_TARGET` | Destino do proxy `/api` no `npm run dev` (padrão `http://localhost:3000`). |
+Abra http://localhost:5173. Para servir a versão compilada com o próprio servidor Python:
 
-Cenários do mock, conforme a pergunta:
+```bash
+npm run build
+python backend/server.py
+```
 
-- contém `erro`: falha da API (LLM indisponível);
-- contém `2030`: notícias encontradas, mas insuficientes;
-- nenhuma palavra conhecida (ex.: "receita de bolo"): nenhuma notícia encontrada;
-- caso contrário (ex.: "contratações no futebol"): resposta com fontes.
+Nesse caso, abra http://localhost:3000. O modo fictício é opcional em desenvolvimento (`VITE_USE_MOCK=true` em `.env.local`) e fica desabilitado em qualquer build de produção.
 
-**Chaves de API nunca ficam no front.** Toda variável `VITE_*` vai para o navegador. A chave do LLM fica só no back.
+## Configuração
 
-## Contrato com o back
+| Variável | Local | Padrão / finalidade |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | Servidor | Segredo do Google, obrigatório para gerar respostas |
+| `GEMINI_MODEL` | Servidor | `gemini-3.5-flash-lite` |
+| `PROMPT_VERSION` | Servidor | `v4`; `v1`, `v2` e `v3` preservados para comparação |
+| `RETRIEVAL_METHOD` | Servidor | `tfidf_hibrido` ou `tfidf_simples` |
+| `PORT` / `HOST` | Servidor local | `3000` / `0.0.0.0` |
+| `CORS_ALLOW_ORIGIN` | Servidor | `*`; Vercel usa a mesma origem para interface e API |
+| `VITE_API_BASE_URL` | Interface | Vazio: `/api` no mesmo domínio |
+| `API_PROXY_TARGET` | Vite local | `http://localhost:3000` |
+| `VITE_USE_MOCK` | Desenvolvimento | Só o valor `true` ativa dados fictícios em desenvolvimento |
 
-Definido em `src/api/types.ts` (proposta, a combinar com o time).
+Modelo configurado com temperatura 0,2, até 1.200 tokens de saída e timeout de 30 segundos, inclusive no SDK. Não há tentativas automáticas de repetir chamadas ao modelo. Uso gratuito depende da disponibilidade e da cota do projeto Google; não há garantia de atendimento contínuo. Nenhum recurso pago deve ser ativado para esta entrega.
 
-`POST /api/ask`
+## API
+
+`GET /api/health` mostra estado da API, quantidade de notícias, período, modelo, método e presença de configuração da chave, sem revelar a credencial. Esse endpoint não testa a validade da chave nem chama o modelo.
+
+`POST /api/ask` recebe:
 
 ```json
-{ "question": "Quais notícias falam sobre contratações no futebol?", "top_k": 5 }
+{"question":"Para qual marca João Hilbert desfilou na estreia internacional?","top_k":5}
 ```
 
-Resposta `200`:
+`question` precisa ser texto com 1–500 caracteres após remover espaços nas pontas; `top_k` deve ser inteiro de 1 a 10 (padrão 5). A resposta contém `status` (`answered`, `insufficient`, `no_results`), `answer`, `sources` e `meta`. Cada fonte inclui ID original, referência local (`N1` etc.), título, trecho, categoria, data, URL, similaridade e indicação de citação. A similaridade não é uma probabilidade de a resposta estar correta.
 
-```json
-{
-  "status": "answered",
-  "answer": "A base registra a contratação de um atacante [N1] e a renovação de um volante [N2].",
-  "sources": [
-    {
-      "ref": "N1",
-      "news_id": "123",
-      "title": "Clube anuncia contratação de atacante",
-      "subtitle": "Jogador assina contrato de três anos",
-      "excerpt": "O clube confirmou…",
-      "category": "esportes",
-      "url": "https://…",
-      "published_at": "2025-10-14",
-      "score": 0.82,
-      "cited": true
-    }
-  ],
-  "meta": { "model": "…", "retrieval_method": "…", "elapsed_ms": 1840 }
-}
+Erros usam `error.code` e `error.message`; falhas do LLM também incluem as `sources` recuperadas para leitura direta. Códigos: `INVALID_QUESTION`, `SEARCH_FAILED`, `LLM_UNAVAILABLE`, `INVALID_RESPONSE`, `INTERNAL`. As exceções e credenciais não são devolvidas ao navegador.
+
+## Publicar na Vercel gratuita
+
+`vercel.json` configura build Vite e funções Python `api/ask.py` e `api/health.py`, que reaproveitam o mesmo servidor e índice da execução local. O CSV é incluído no pacote; o índice fica em memória e pode ser reutilizado enquanto a instância estiver ativa. Inicializações novas recalculam o índice.
+
+1. Importe o repositório oficial na Vercel ou envie os arquivos locais com a CLI autenticada. Framework: Vite; raiz: diretório deste projeto; Node: 24; build: `npm run build`; saída: `dist`.
+2. Use uma conta/plano gratuito e não ative complementos pagos.
+3. Configure `GEMINI_API_KEY` como segredo em Production; configure também Preview se quiser testar uma prévia. `PROMPT_VERSION=v4` e `RETRIEVAL_METHOD=tfidf_hibrido` são os padrões.
+4. Faça nova publicação após mudar variáveis de ambiente.
+5. Confira `/api/health` e uma consulta real. O teste deve ser feito também sem login na Vercel, para confirmar o acesso público.
+
+A publicação desta entrega é enviada diretamente da cópia local pelo acesso conectado à Vercel. Isso não envia automaticamente as alterações ao GitHub; o código local e a versão hospedada devem ser mantidos sincronizados em publicações futuras.
+
+## Verificar e reproduzir
+
+```bash
+npm run build
+npm run lint
+python -m unittest discover -s tests -v
+python evaluation/avaliar.py --output evaluation/resultados
 ```
 
-`status`: `answered` | `insufficient` (notícias não sustentam resposta) | `no_results` (busca vazia).
+Para geração real sem copiar a chave da Vercel para sua máquina:
 
-Erro (`4xx`/`5xx`):
-
-```json
-{ "error": { "code": "LLM_UNAVAILABLE", "message": "O modelo está indisponível no momento." } }
+```bash
+python evaluation/avaliar.py --llm --endpoint https://scrape-journal-web.vercel.app --output evaluation/execucao-publica
 ```
 
-Códigos: `LLM_UNAVAILABLE`, `SEARCH_FAILED`, `INVALID_QUESTION`, `INTERNAL`.
+Essa opção avalia a recuperação dos dois métodos localmente e a geração do método híbrido no servidor público. Com `--llm` sem `--endpoint`, usa a chave local e gera para ambos os métodos. São chamadas reais, sujeitas à cota; as revisões qualitativas não são preenchidas automaticamente como se fossem julgamentos humanos. Use nova pasta para preservar uma execução anterior.
 
-## Estrutura
+Para a verificação visual automatizada, com o servidor local em execução e a interface compilada:
 
-```
-src/
-  api/         contrato (types), client HTTP, mock, erros
-  hooks/       useAsk: estado da consulta (idle/loading/success/error)
-  components/  formulário, resposta com citações, cards de fontes, seções institucionais
-    ui/        primitivos (Button, Card, Badge, Notice); variantes CVA em ui/variants.ts
-  lib/cn.ts    clsx + tailwind-merge
-  index.css    Tailwind + tokens de cor (@theme), com tema escuro
-  config/      nome do projeto, integrantes, link do repositório, exemplos
+```bash
+npx playwright install chromium
+npm run test:ui
 ```
 
-Dados da equipe e link do repositório: `src/config/project.ts`.
+`TEST_BASE_URL` permite verificar o site público. O teste registra telas reais, ausência de rolagem horizontal em 390 e 1440 px, erros JavaScript e verificações automáticas WCAG A/AA. Também usa respostas de teste isoladas para conferir os estados da interface; elas não são resultados de geração do modelo.
+
+## Limitações e uso de IA
+
+Os textos curtos limitam os detalhes possíveis. Busca lexical pode falhar em paráfrases sem palavras em comum; notícias parecidas não necessariamente respondem à pergunta. O limiar é uma heurística e não foi calibrado como probabilidade. As respostas e a classificação de insuficiência são geradas por modelo e podem errar. Confira sempre o texto e a data das fontes.
+
+As perguntas e notícias recuperadas são enviadas ao Google. Evite incluir informações pessoais. A chave permanece no servidor e não é solicitada ao visitante. O acervo é material jornalístico de terceiros; IDs e links permitem conferir sua origem e não transferem direitos sobre o conteúdo.
+
+O projeto usa Google Gemini para síntese com fontes. Houve assistência de IA na implementação, correções, documentação, elaboração de perguntas e revisão qualitativa. Prompts V1, V2, V3 e V4 estão preservados em `backend/gerador_rag.py`; detalhes de evolução, procedimentos e limites constam em [docs/USO_DE_IA.md](docs/USO_DE_IA.md).

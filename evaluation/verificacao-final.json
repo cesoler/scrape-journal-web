@@ -1,0 +1,15 @@
+{
+  "data_local": "2026-12-06",
+  "servidor_testes": {
+    "executados": 17,
+    "aprovados": 17,
+    "chamadas_llm": "simuladas nos testes unitários"
+  },
+  "frontend_build": "aprovado",
+  "frontend_lint": "aprovado",
+  "navegador_publico": "evaluation/verificacao-ui/relatorio.json",
+  "geracao_real_v3": "evaluation/execucao-publica",
+  "geracao_real_v4": "evaluation/execucao-publica-v4",
+  "publicacao": "evaluation/publicacao.json",
+  "revisao_semantica": "assistida por IA; não substitui conferência independente da equipe"
+}

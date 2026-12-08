@@ -1,6 +1,6 @@
 /**
  * Contrato entre o front e o back (Pessoa 1 + Pessoa 2).
- * Proposta inicial — ajustar quando o formato for combinado com o time.
+ * Contrato compartilhado com backend/server.py.
  *
  * POST /api/ask
  *   body:     AskRequest
@@ -8,7 +8,7 @@
  *   4xx/5xx:  ApiErrorBody
  */
 
-export type Category = 'esportes' | 'entretenimento' | 'jornalismo'
+export type Category = 'esporte' | 'entretenimento' | 'jornalismo'
 
 export interface AskRequest {
   question: string
@@ -52,12 +52,16 @@ export interface AskResponse {
     model?: string
     retrieval_method?: string
     elapsed_ms?: number
+    prompt_version?: string
+    usage?: Record<string, unknown> | null
   }
 }
 
 export interface ApiErrorBody {
+  sources?: Source[]
+  meta?: AskResponse['meta']
   error: {
-    code: 'LLM_UNAVAILABLE' | 'SEARCH_FAILED' | 'INVALID_QUESTION' | 'INTERNAL'
+    code: 'LLM_UNAVAILABLE' | 'SEARCH_FAILED' | 'INVALID_QUESTION' | 'INVALID_RESPONSE' | 'INTERNAL'
     message: string
   }
 }

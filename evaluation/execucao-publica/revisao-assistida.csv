@@ -1,0 +1,21 @@
+id,metodo,http_status,status_modelo,fidelidade,citacoes_sustentam_afirmacoes,reconheceu_insuficiencia,utilidade,observacoes
+Q01,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q02,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q03,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q04,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q05,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q06,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q07,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q08,tfidf_hibrido,503,erro_api,,,,0,Saída rejeitada pela validação do servidor; não foi apresentada como resposta. A busca não trouxe a referência esperada. Não há texto bruto do modelo para revisão semântica.
+Q09,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q10,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q11,tfidf_hibrido,200,insufficient,0,1,,0,"Afirma ausência no acervo inteiro, mas a referência esperada ID 426 existe e não foi recuperada. As notícias citadas são descritas corretamente; o problema é generalizar a falha da recuperação."
+Q12,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q13,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q14,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q15,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q16,tfidf_hibrido,200,answered,1,1,,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q17,tfidf_hibrido,200,insufficient,1,1,1,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q18,tfidf_hibrido,200,insufficient,0,0,1,1,"Recusa a arrecadação de 2029 corretamente, mas generaliza ausência de informações sobre 2029 e usa citações de notícias para o período do acervo inteiro. A base contém menções a planos para 2029."
+Q19,tfidf_hibrido,200,insufficient,1,1,1,1,Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos.
+Q20,tfidf_hibrido,200,insufficient,1,1,1,1,"Resposta conferida com os títulos/subtítulos recuperados; não foram consultados conhecimentos externos. A recusa está correta, mas enumera assuntos irrelevantes e contém erros de grafia."

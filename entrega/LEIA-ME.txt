@@ -1,0 +1,20 @@
+ENTREGA — MODALIDADE B (APLICAÇÃO WEB)
+
+Aplicação: https://scrape-journal-web.vercel.app
+Texto para copiar no formulário: inscricao.txt
+Imagem para anexar: miniatura.png
+Imagem também disponível em: https://scrape-journal-web.vercel.app/miniatura.png
+
+Não é necessário fornecer chave de API para visitar a aplicação. O fornecedor do LLM é Google.
+
+O resumo informa resultados exploratórios da recuperação, sem prometer desempenho geral.
+A revisão qualitativa das respostas está identificada como assistida por IA e pode ser conferida pela equipe.
+
+O código final está na pasta local scrape-journal-web. O pacote scrape-journal-web-final.zip
+contém código, base, testes, documentação, avaliações e material de inscrição, sem chaves,
+sem ambiente virtual e sem dependências instaladas.
+
+A conta GitHub conectada tem somente leitura no repositório cesoler/scrape-journal-web.
+Por isso, as alterações foram publicadas diretamente na Vercel e não enviadas ao GitHub.
+Uma pessoa com permissão de escrita deve enviar o código final ao repositório oficial.
+Isso não impede acessar a aplicação pública.

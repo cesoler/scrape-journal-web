@@ -38,3 +38,11 @@
     @apply bg-bg text-fg antialiased;
   }
 }
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  a { overflow-wrap: anywhere; }
+}

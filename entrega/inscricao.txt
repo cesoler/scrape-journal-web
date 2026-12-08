@@ -1,0 +1,26 @@
+LINK PARA ACESSAR A DEMONSTRAÇÃO
+https://scrape-journal-web.vercel.app
+
+1) TÍTULO DO TRABALHO
+Scrape Journal: consulta a um acervo de notícias com geração de respostas e fontes
+
+2) MEMBROS DA EQUIPE
+Maria Eduarda Nascimento
+Helena Maria da Luz
+Carlos Eduardo Soler
+Pedro Scarelli
+
+3) RESUMO
+O Scrape Journal permite consultar em linguagem natural um acervo de 1.368 notícias de portais do grupo Globo, nas categorias jornalismo, entretenimento e esporte, com publicações de junho a outubro de 2026. Os dados incluem títulos, subtítulos, categorias, datas e links, sem o corpo integral das reportagens. Após auditoria e preparação dos textos, a aplicação recupera notícias por TF-IDF e similaridade do cosseno e envia os textos originais ao Google Gemini para gerar uma síntese com fontes verificáveis. Em avaliação exploratória com 20 perguntas, a recuperação híbrida encontrou ao menos uma fonte esperada em 14 das 16 perguntas respondíveis (87,5%), ante 12 (75%) da referência simples. Na rodada final, as quatro perguntas sem resposta foram reconhecidas como insuficientes. A revisão assistida por IA identificou acréscimos de informação externa em duas respostas, mostrando que citações válidas não garantem fidelidade completa. Os resultados são restritos à amostra e não demonstram superioridade geral. O acervo histórico e os textos curtos limitam o detalhamento das respostas.
+
+4) PALAVRAS-CHAVE
+Processamento de Linguagem Natural; Recuperação de Informação; RAG.
+
+5) IMAGEM MINIATURA
+Arquivo miniatura.png, nesta mesma pasta, com captura da aplicação.
+
+6) MODALIDADE B — APLICAÇÃO WEB
+O visitante não precisa informar chave de API para o LLM. O fornecedor é Google (Gemini API). A chave é configurada pela equipe exclusivamente no servidor. O uso está sujeito à disponibilidade e aos limites da cota gratuita do fornecedor.
+
+REPOSITÓRIO OFICIAL
+https://github.com/cesoler/scrape-journal-web

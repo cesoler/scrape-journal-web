@@ -1,0 +1,88 @@
+{
+  "url": "https://scrape-journal-web.vercel.app/",
+  "executado_em": "2026-12-06T21:20:13.199Z",
+  "pergunta": "Para qual marca João Hilbert desfilou na estreia internacional?",
+  "resposta": {
+    "status": "answered",
+    "answer": "João Hilbert desfilou para a Gucci durante a sua estreia nas passarelas internacionais na Semana de Moda de Milão [N1].",
+    "sources": [
+      {
+        "ref": "N1",
+        "news_id": "1202",
+        "title": "João Hilbert, filho de Fernanda Lima e Rodrigo Hilbert, estreia nas passarelas internacionais",
+        "subtitle": null,
+        "excerpt": "Modelo desfilou para a Gucci durante a Semana de Moda de Milão",
+        "category": "entretenimento",
+        "url": "https://gq.globo.com/celebridades/noticia/2026/09/joao-hilbert-filho-de-fernanda-lima-e-rodrigo-hilbert-estreia-nas-passarelas-internacionais.ghtml",
+        "published_at": "2026-09-25",
+        "score": 0.417,
+        "cited": true
+      },
+      {
+        "ref": "N2",
+        "news_id": "525",
+        "title": "Mourinho pede cautela para estreia de Endrick na temporada: \"Pode jogar no máximo 10min\"",
+        "subtitle": null,
+        "excerpt": "Atacante se recuperou de lesão e será relacionado para a estreia do Real Madrid na Champions",
+        "category": "esporte",
+        "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/times/real-madrid/noticia/2026/09/07/mourinho-pede-cautela-para-estreia-de-endrick-na-temporada-pode-jogar-no-maximo-10min.ghtml",
+        "published_at": "2026-09-07",
+        "score": 0.1377,
+        "cited": false
+      },
+      {
+        "ref": "N3",
+        "news_id": "484",
+        "title": "Ivete Sangalo beija muito o namorado, Tiago Maia, em show; assista",
+        "subtitle": null,
+        "excerpt": "Cantora se apresentou em Portugal, neste sábado (5), com estreia da turnê 'Clareou' em terras internacionais; vídeo",
+        "category": "entretenimento",
+        "url": "https://revistaquem.globo.com/noticias/noticia/2026/09/ivete-sangalo-troca-beijos-com-o-namorado-thiago-maia-em-intervalo-de-show.ghtml",
+        "published_at": "2026-09-06",
+        "score": 0.0901,
+        "cited": false
+      },
+      {
+        "ref": "N4",
+        "news_id": "635",
+        "title": "Da falência na 4ª divisão da Itália ao luxo na Champions: entenda o projeto que transformou o Como",
+        "subtitle": null,
+        "excerpt": "Com o ex-jogador e técnico Cesc Fàbregas no comando do time, clube italiano aposta forte na área comercial para continuar crescendo; estreia na Liga dos Campeões será contra o RB Leipzig",
+        "category": "esporte",
+        "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/noticia/2026/09/10/da-falencia-na-4a-divisao-da-italia-ao-luxo-na-champions-entenda-o-projeto-que-transformou-o-como.ghtml",
+        "published_at": "2026-09-10",
+        "score": 0.0877,
+        "cited": false
+      },
+      {
+        "ref": "N5",
+        "news_id": "327",
+        "title": "Torcida do Monaco esgota ingressos em quatro minutos para o confronto com o PSG",
+        "subtitle": null,
+        "excerpt": "Jogo de sexta-feira marca o reencontro de Filipe Luís com o algoz do Flamengo na final da Copa Intercontinental",
+        "category": "esporte",
+        "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/noticia/2026/09/01/torcida-do-monaco-esgota-ingressos-em-quatro-minutos-para-o-confronto-com-o-psg.ghtml",
+        "published_at": "2026-09-01",
+        "score": 0.0834,
+        "cited": false
+      }
+    ],
+    "meta": {
+      "model": "gemini-3.5-flash-lite",
+      "retrieval_method": "tfidf_hibrido",
+      "elapsed_ms": 732,
+      "prompt_version": "v3",
+      "usage": {
+        "candidates_token_count": 56,
+        "prompt_token_count": 1341,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1341
+          }
+        ],
+        "total_token_count": 1397
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "total_noticias": 1368,
+  "categorias": {
+    "jornalismo": 472,
+    "entretenimento": 453,
+    "esporte": 443
+  },
+  "periodo_inicio": "2026-06-22 19:00:09.743000+00:00",
+  "periodo_fim": "2026-10-05 17:29:29.731000+00:00",
+  "noticias_com_link": 1368,
+  "tamanho_medio_texto_caracteres": 222.8,
+  "sha256_csv": "405064f400e688755f165c17f52399ca9d00c50e9c876b6b2bcc5dbbbf8fab3e",
+  "linhas_csv": 1368,
+  "linhas_descartadas": 0,
+  "campos": [
+    "id",
+    "canonical_url",
+    "categories",
+    "origin",
+    "published_at",
+    "texto_bruto",
+    "texto_limpo",
+    "tokens",
+    "tokens_normalizados",
+    "tokens_sem_stopwords",
+    "lemas",
+    "stems",
+    "texto_processado"
+  ],
+  "vazios_por_campo": {
+    "id": 0,
+    "canonical_url": 0,
+    "categories": 0,
+    "origin": 0,
+    "published_at": 0,
+    "texto_bruto": 0,
+    "texto_limpo": 0,
+    "tokens": 0,
+    "tokens_normalizados": 0,
+    "tokens_sem_stopwords": 0,
+    "lemas": 0,
+    "stems": 0,
+    "texto_processado": 0
+  },
+  "duplicatas": {
+    "id": 0,
+    "canonical_url": 0,
+    "texto_bruto": 0
+  },
+  "texto_original_preservado": true,
+  "corpo_completo_disponivel": false
+}

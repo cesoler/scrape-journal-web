@@ -1,0 +1,48 @@
+{
+  "nota": "Mesmas perguntas de desenvolvimento, antes/depois de ajuste de prompt. Julgamentos assistidos por IA, sem avaliação humana independente e sem inferência de significância. Latência inclui rede, não inclui a pausa deliberada entre consultas. Tokens de chamadas fora dessas rodadas não entram na soma.",
+  "resultados": {
+    "v3": {
+      "consultas": 20,
+      "estados": {
+        "answered": 14,
+        "erro_api": 1,
+        "insufficient": 5
+      },
+      "respostas_http_200": 19,
+      "fidelidade_estrita_aprovada": 17,
+      "fidelidade_estrita_avaliavel": 19,
+      "citacoes_aprovadas": 18,
+      "citacoes_avaliaveis": 19,
+      "insuficiencia_negativas": 4,
+      "negativas": 4,
+      "respondiveis_com_answered": 14,
+      "respondiveis": 16,
+      "latencia_media_cliente_segundos": 1.197,
+      "latencia_mediana_cliente_segundos": 1.172,
+      "tokens_totais_informados": 26377,
+      "consultas_com_uso_informado": 19,
+      "custo_monetario": null
+    },
+    "v4": {
+      "consultas": 20,
+      "estados": {
+        "answered": 14,
+        "insufficient": 6
+      },
+      "respostas_http_200": 20,
+      "fidelidade_estrita_aprovada": 18,
+      "fidelidade_estrita_avaliavel": 20,
+      "citacoes_aprovadas": 16,
+      "citacoes_avaliaveis": 18,
+      "insuficiencia_negativas": 4,
+      "negativas": 4,
+      "respondiveis_com_answered": 14,
+      "respondiveis": 16,
+      "latencia_media_cliente_segundos": 1.194,
+      "latencia_mediana_cliente_segundos": 1.159,
+      "tokens_totais_informados": 31849,
+      "consultas_com_uso_informado": 20,
+      "custo_monetario": null
+    }
+  }
+}
