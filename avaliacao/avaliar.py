@@ -99,7 +99,7 @@ def avaliar_busca(output_dir=None):
                 "relevantes_no_top5": " ".join(str(i) for i in ids if i in set(q["relevantes"])),
                 "p_at_5": fmt(p5), "hit_at_5": "" if hit is None else hit, "rr": fmt(rr),
                 "score_top1": f"{res[0]['similaridade']:.4f}" if res else "",
-                "top5_titulos": " | ".join(r["titulo"][:70] for r in res),
+                "top5_titulos": " | ".join(r["titulo"][:70].rstrip() for r in res),
             })
 
     with open(output_dir / "resultados_busca.csv", "w", newline="", encoding="utf-8") as f:
