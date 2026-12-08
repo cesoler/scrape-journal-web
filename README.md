@@ -206,6 +206,6 @@ O projeto usa Google Gemini para síntese com fontes. Houve assistência de IA n
 - Enviar os commits locais ao repositório oficial para disponibilizar código, documentação e resultados à equipe.
 - Publicar a versão integrada na Vercel para incluir o novo tratamento de restrição de saldo HTTP 402; esta integração local não executa uma nova publicação.
 - Conferir os julgamentos assistidos com a equipe. Se a geração for reavaliada com as 22 perguntas, salvar a nova rodada separadamente e não substituir as métricas históricas por números sem nova revisão.
-- Preencher o campo do link do repositório no documento Word e fazer a submissão na plataforma da disciplina com o link público e a miniatura. O campo foi mantido em branco conforme solicitado.
+- Conferir e realizar a submissão na plataforma da disciplina com o link público e a miniatura. O documento Word local já contém o link do repositório preenchido pela equipe.
 
 O quadro de abordagens da Unidade 4 e as conclusões agora também constam neste README. Não é necessário criar pôster, slides ou roteiro para a entrega atual da modalidade B sem apresentação.

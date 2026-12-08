@@ -14,7 +14,12 @@ O código final está na pasta local scrape-journal-web. O pacote scrape-journal
 contém código, base, testes, documentação, avaliações e material de inscrição, sem chaves,
 sem ambiente virtual e sem dependências instaladas.
 
-A conta GitHub conectada tem somente leitura no repositório cesoler/scrape-journal-web.
-Por isso, as alterações foram publicadas diretamente na Vercel e não enviadas ao GitHub.
-Uma pessoa com permissão de escrita deve enviar o código final ao repositório oficial.
-Isso não impede acessar a aplicação pública.
+Atualização de 07/12/2026: foram feitos fetch e pull, resolvidos os conflitos e
+integrada a avaliação de 22 perguntas da Pessoa 4. Os resultados históricos foram
+preservados; o reteste de recuperação atual está em avaliacao/execucoes/.
+O Word local já contém o link do repositório preenchido pela equipe.
+
+A integração está salva em commits locais. Esta atualização não fez push ao GitHub
+nem uma nova publicação na Vercel. O envio dos commits e a publicação do ajuste
+HTTP 402 permanecem como próximos passos; a aplicação pública existente continua
+com o prompt V4. A geração das 22 perguntas ainda não foi reexecutada nessa versão.
